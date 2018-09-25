@@ -15,8 +15,7 @@
 
 ### undefined method `add_show_tools_partial` for CatalogController:Class
 
-![Screen_Shot_2018-07-13_at_8.35.36_AM.png](uploads/Screen_Shot_2018-07-13_at_8.35.36_AM.png)
-
+![Screen_Shot_2018-07-13_at_8.35.36_AM](uploads/Screen_Shot_2018-07-13_at_8.35.36_AM.png)
 
 Fixed by adding `include Blacklight::DefaultComponentConfiguration` to catalog_controller.rb
 per release notes: https://github.com/projectblacklight/blacklight/releases/tag/v7.0.0.rc1
@@ -61,7 +60,7 @@ bin/rails:3:in `<main>'
 Tasks: TOP => db:migrate
 (See full trace by running task with --trace)
 ```
-![Screen_Shot_2018-07-13_at_8.30.05_AM](/uploads/9ae149c8d728fb7c2b5b24dac836965c/Screen_Shot_2018-07-13_at_8.30.05_AM.png)
+![Screen_Shot_2018-07-13_at_8.30.05_AM](uploads/Screen_Shot_2018-07-13_at_8.30.05_AM.png)
 
 ### Undefined variable: "$padding-xs-horizontal".
 
