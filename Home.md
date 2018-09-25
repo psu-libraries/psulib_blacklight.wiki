@@ -1,7 +1,7 @@
 # psulib_blacklight documentation
 
 *  [Development Setup]()
-*  [How to use webpacker]()
+*  [How to use webpacker](How-To-Use-Webpacker)
 *  [Git Branching Workflow]()
 *  [Upgrading Ruby version using rbenv]()
 *  [Upgrading to Blacklight v7.0.0.rc1]()
