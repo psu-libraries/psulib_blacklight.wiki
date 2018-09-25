@@ -4,7 +4,7 @@
 *  [How To Use Webpacker](How-To-Use-Webpacker)
 *  [Git Branching Workflow](Git-Branching-Workflow)
 *  [Upgrading Ruby version using rbenv](Upgrading-Ruby-Version-Using-rbenv)
-*  [Upgrading to Blacklight v7.0.0.rc1](Upgrading-to-Blacklight-v7.0.0.rc1)
+*  [Upgrading To Blacklight v7.0.0.rc1](Upgrading-To-Blacklight-v7.0.0.rc1)
 *  [Install MySQL on CentOS 7](Install-MySQL-on-CentOS-7)
 *  [MySQL on Development]()
 *  [Install rspec-rails]()
