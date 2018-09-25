@@ -1,3 +1,5 @@
+1. Install `rbenv` (see https://github.com/rbenv/rbenv)
+
 1.  Check available 2.5.x versions:
 
     `$ egrep "^\s+2\.5\.\d+$" <(rbenv install -l) | tail -1`
