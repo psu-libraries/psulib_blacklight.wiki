@@ -8,5 +8,5 @@
 *  [Install MySQL on CentOS 7](Install-MySQL-on-CentOS-7)
 *  [MySQL on development](MySQL-on-development)
 *  [Install rspec-rails](Install-rspec-rails)
-*  [Solr Notes]()
+*  [Solr Notes](Solr-Notes)
 *  [Bookmarks]()
