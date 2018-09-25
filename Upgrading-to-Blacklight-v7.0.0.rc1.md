@@ -15,7 +15,8 @@
 
 ### undefined method `add_show_tools_partial` for CatalogController:Class
 
-[[/uploads/Screen_Shot_2018-07-13_at_8.35.36_AM]]
+![test](uploads/Screen_Shot_2018-07-13_at_8.35.36_AM)
+
 
 Fixed by adding `include Blacklight::DefaultComponentConfiguration` to catalog_controller.rb
 per release notes: https://github.com/projectblacklight/blacklight/releases/tag/v7.0.0.rc1
