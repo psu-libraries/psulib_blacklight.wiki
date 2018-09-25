@@ -1,6 +1,6 @@
 # psulib_blacklight documentation
 
-*  [Development Setup]()
+*  [Development Setup](https://github.com/psu-libraries/psulib_blacklight/blob/master/README.md)
 *  [How to use webpacker](How-To-Use-Webpacker)
 *  [Git Branching Workflow]()
 *  [Upgrading Ruby version using rbenv]()
