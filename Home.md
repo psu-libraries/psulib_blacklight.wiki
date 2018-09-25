@@ -2,7 +2,7 @@
 
 *  [Development Setup](https://github.com/psu-libraries/psulib_blacklight/blob/master/README.md)
 *  [How to use webpacker](How-To-Use-Webpacker)
-*  [Git Branching Workflow]()
+*  [Git Branching Workflow](Git-Branching-Workflow)
 *  [Upgrading Ruby version using rbenv]()
 *  [Upgrading to Blacklight v7.0.0.rc1]()
 *  [Install MySQL on CentOS 7]()
