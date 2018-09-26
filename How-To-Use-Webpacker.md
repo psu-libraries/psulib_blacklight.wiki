@@ -6,34 +6,34 @@ Instructions to use Webpacker for Blacklight 7 to compile javascript assets, as 
 1.  If Node.js and NPM are not already installed on your machine, this might help http://blog.teamtreehouse.com/install-node-js-npm-mac (basically, use `homebrew`)
 
 1.  Check your Node.js version and upgrade if required since Webpacker requires Node.js >= 6.0.0. Currently my local versions are as below:
-```
-$ npm -v
-6.1.0
-```
-```
-$ node -v
-v10.6.0
-```
+
+    ```
+    $ npm -v
+    6.1.0
+    ```
+ 
+    ```
+    $ node -v
+    v10.6.0
+    ```
 
 1.  [Install Yarn](https://yarnpkg.com/lang/en/docs/install/#mac-stable)
-```
-$ brew install yarn
-```
+    ```
+    $ brew install yarn
+    ```
 
 1.  To [Install Webpacker](https://github.com/rails/webpacker#installation) just ran the below since it is already added in the `Gemfile`. If it wasn't in the `Gemfile`, you could run `gem add webpacker`
-```
-$ bundle
-$ bundle exec rails webpacker:install
-```
-TODO: we should be clear about what `bundle exec rails webpacker:install` does.
-
+    ```
+    $ bundle
+    $ bundle exec rails webpacker:install
+    ```
+    _TODO: we should be clear about what `bundle exec rails webpacker:install` does._
 
 1.  To install all the dependencies listed within `package.json` in the local `node_modules` folder, just run
-```
-$ yarn install
-```
-
-from the root of the project to install the blacklight-frontend npm package. Note that running `yarn` is the same as `yarn install`. Also, new dependencies can be added with `yarn add package` OR `npm install package --save` (see https://yarnpkg.com/lang/en/docs/cli/install/). Both do the same thing. I think we should just use `yarn add` to avoid mixing tools. Packages for `yarn` can be found at https://yarnpkg.com/en/packages.
+    ```
+    $ yarn install
+    ```
+    from the root of the project to install the blacklight-frontend npm package. Note that running `yarn` is the same as `yarn install`. Also, new dependencies can be added with `yarn add package` OR `npm install package --save` (see https://yarnpkg.com/lang/en/docs/cli/install/). Both do the same thing. I think we should just use `yarn add` to avoid mixing tools. Packages for `yarn` can be found at https://yarnpkg.com/en/packages.
  
 # Regular day-to-day use
 
@@ -92,4 +92,4 @@ This is what solved the above issue for me:
 `$ yarn install`  
 `$ rails webpacker:install`  
 
-Note from @cdm32: I just ran `yarn install` in that case and it worked for me. But, yeah, if there's an underlying issue with `brew`, that could be a problem.
+_Note from @cdm32: I just ran `yarn install` in that case and it worked for me. But, yeah, if there's an underlying issue with `brew`, that could be a problem._
