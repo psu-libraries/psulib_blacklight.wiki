@@ -26,7 +26,7 @@ You can also create a feature branch using the command line. To do this you need
 1.  `$ git commit -m "closes #issue_number, your comment, mention @user_name"` (note: write a commit message like you would the body of a brief email to the team about the change)
 1.  `$ git push origin <name-of-feature-or-issue>`
 1.  Create a [Pull Request](https://help.github.com/articles/creating-a-pull-request) via Github.
-1.  Banu (backup Charlie) merges to `develop`, tests it out, merges to `master`, closes Merge Request, close Issue.
+1.  Banu (backup Charlie) merges to `develop`, tests it out, merges to `master`, closes Pull Request, close Issue.
 
 
 *Important: Please keep merge requests (i.e., the code you are requesting to be merged into the code base) BRIEF. The more complex your merge request is the more likely the Lead Developer will be forced to reject it. If it does involve a lot of complexity, please let the Lead Developer know ahead of time while you're building.*
