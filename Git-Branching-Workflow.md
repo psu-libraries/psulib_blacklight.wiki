@@ -20,16 +20,17 @@ You can also create a feature branch using the command line. To do this you need
 1.  `$ git fetch --all` (technically you only really need to do this the first time you checkout `origin/develop`)
 1.  `$ git checkout origin`
 1.  `$ git pull origin develop`
-1.  `$ git checkout -b <#issuenumber-name-of-feature-or-issue>`
+1.  `$ git checkout -b <#issuenumber-name-of-feature-or-issue>`.   
+    Use `#123-issue-title` format for branch names.
 1.  Make changes to your code
 1.  `$ git add` (any changed files you want to stage for your commit)
 1.  `$ git commit -m "closes #issue_number, your comment, mention @user_name"` (note: write a commit message like you would the body of a brief email to the team about the change)
 1.  `$ git push origin <name-of-feature-or-issue>`
-1.  Create a [Pull Request](https://help.github.com/articles/creating-a-pull-request) via Github.
+1.  Create a [Pull Request](https://help.github.com/articles/creating-a-pull-request) via Github. Note to put the standard GitHub text _"closes #42"_ in the title of the pull request. This lets GitHub know that the pull request should close your issue when it is successfully merged. You can also reference issues across different repos for the same effect like _"closes owner/repo#123"_.
 1.  Banu (backup Charlie) merges to `develop`, tests it out, merges to `master`, closes Pull Request, close Issue.
 
 
-*Important: Please keep merge requests (i.e., the code you are requesting to be merged into the code base) BRIEF. The more complex your merge request is the more likely the Lead Developer will be forced to reject it. If it does involve a lot of complexity, please let the Lead Developer know ahead of time while you're building.*
+*Important: Please keep pull requests (i.e., the code you are requesting to be merged into the code base) BRIEF. The more complex your merge request is the more likely the Lead Developer will be forced to reject it. If it does involve a lot of complexity, please let the Lead Developer know ahead of time while you're building.*
 
 ## Tagged release branches (tbd)
 
