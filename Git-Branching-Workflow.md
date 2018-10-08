@@ -20,12 +20,12 @@ You can also create a feature branch using the command line. To do this you need
 1.  `$ git fetch --all` (technically you only really need to do this the first time you checkout `origin/develop`)
 1.  `$ git checkout origin`
 1.  `$ git pull origin develop`
-1.  `$ git checkout -b <name-of-feature-or-issue>`
+1.  `$ git checkout -b <#issuenumber-name-of-feature-or-issue>`
 1.  Make changes to your code
 1.  `$ git add` (any changed files you want to stage for your commit)
 1.  `$ git commit -m "closes #issue_number, your comment, mention @user_name"` (note: write a commit message like you would the body of a brief email to the team about the change)
 1.  `$ git push origin <name-of-feature-or-issue>`
-1.  Do a Merge Request via GitLab. (<a href="https://docs.gitlab.com/ee/gitlab-basics/add-merge-request.html">How to create a Merge Request</a>)
+1.  Create a [Pull Request](https://help.github.com/articles/creating-a-pull-request) via Github.
 1.  Banu (backup Charlie) merges to `develop`, tests it out, merges to `master`, closes Merge Request, close Issue.
 
 
