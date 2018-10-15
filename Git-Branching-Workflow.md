@@ -26,7 +26,7 @@ You can also create a feature branch using the command line. To do this you need
 1.  `$ git add` (any changed files you want to stage for your commit)
 1.  `$ git commit -m "closes #issue_number, your comment, mention @user_name"` (note: write a commit message like you would the body of a brief email to the team about the change)
 1.  `$ git push origin <name-of-feature-or-issue>`
-1.  Create a [Pull Request](https://help.github.com/articles/creating-a-pull-request) via Github. Note to put the standard GitHub text _"closes #42"_ in the title of the pull request. This lets GitHub know that the pull request should close your issue when it is successfully merged. You can also reference issues across different repos for the same effect like _"closes owner/repo#123"_.
+1.  Create a [Pull Request](https://help.github.com/articles/creating-a-pull-request) via Github. Note to put the standard GitHub text _"closes #42"_ in the title of the pull request. This lets GitHub know that the pull request should close your issue when it is successfully merged. You can also reference issues across different repos for the same effect like _"closes owner/repo#123"_. Also check [waffle.io's recommended workflow using PRs](https://help.waffle.io/automatic-work-tracking/auto-work-tracking-basics/recommended-workflow-using-pull-requests-automatic-work-tracking).
 1.  Banu (backup Charlie) merges to `develop`, tests it out, merges to `master`, closes Pull Request, close Issue.
 
 
