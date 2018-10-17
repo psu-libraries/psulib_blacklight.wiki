@@ -31,9 +31,9 @@ Instructions to use Webpacker for Blacklight 7 to compile javascript assets, as 
 
 1.  To install all the dependencies listed within `package.json` in the local `node_modules` folder, just run
     ```
-    $ yarn install
+    $ yarn install --integrity
     ```
-    from the root of the project to install the blacklight-frontend npm package. Note that running `yarn` is the same as `yarn install`. Also, new dependencies can be added with `yarn add package` OR `npm install package --save` (see https://yarnpkg.com/lang/en/docs/cli/install/). Both do the same thing. I think we should just use `yarn add` to avoid mixing tools. Packages for `yarn` can be found at https://yarnpkg.com/en/packages.
+    from the root of the project to install the blacklight-frontend npm package. Note that running `yarn` is the same as `yarn install`. Also, new dependencies can be added with `yarn add package` OR `npm install package --save` (see https://yarnpkg.com/lang/en/docs/cli/install/). Both do the same thing. I think we should just use `yarn add` to avoid mixing tools. Packages for `yarn` can be found at https://yarnpkg.com/en/packages. The `--integrity` is needed in order for deployments not to fail (see [#133](../issues/133)).
  
 # Regular day-to-day use
 
