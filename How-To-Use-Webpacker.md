@@ -31,8 +31,10 @@ Instructions to use Webpacker for Blacklight 7 to compile javascript assets, as 
 
 1.  To install all the dependencies listed within `package.json` in the local `node_modules` folder, just run
     ```
-    $ bundle exec rails webpacker:yarn_install
+    $ yarn install
     ```
+
+You could just use `yarn` too, which does the same thing as `yarn install`. Yarn will take the config set in `webpacker.yml`. We have set `check_yarn_integrity: true` which generates integrity digests on our `yarn.lock` file, which will jive well with production deployment which wants to generate these digests too (see `  desc "Compile JavaScript packs using webpack for production with digests"` in `compile.rake` in the webpacker gem.
  
 # Regular day-to-day use
 
