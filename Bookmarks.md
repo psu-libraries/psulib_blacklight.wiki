@@ -27,6 +27,7 @@
 *  https://robots.thoughtbot.com/how-we-test-rails-applications
 *  https://github.com/tulibraries/tul_cob/tree/master/spec
 *  https://github.com/Brown-University-Library/bul-search/tree/master/spec
+*  https://github.com/pulibrary/pul_solr
 
 ## Misc
 * https://github.com/psu-stewardship/scholarsphere/wiki/How-to-Install-on-a-fresh-Mac
