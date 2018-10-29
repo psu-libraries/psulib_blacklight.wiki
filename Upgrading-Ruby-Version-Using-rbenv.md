@@ -21,7 +21,7 @@
 
 1.  Install Ruby:
  
-    `$ rbenv install 2.5.1`
+    `$ rbenv install 2.5.3`
 
 1.  Check all versions:
 
@@ -29,9 +29,9 @@
 
 1.  Set it as global and/or local:
  
-    `$ rbenv global 2.5.1`
+    `$ rbenv global 2.5.3`
 
-    `$ rbenv local 2.5.1`
+    `$ rbenv local 2.5.3`
 
 1.  Need to install bundler for each version of Ruby:
 
