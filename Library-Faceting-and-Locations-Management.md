@@ -25,3 +25,10 @@ Kinds of locations which people have responded to say they use:
 * Locations as collections, SCL and Archives (and special collections at other campuses)
 * Leisure reading collections at locations
 * Specialized maps stuff, e.g. Sanborn collection
+
+# Data Sources
+
+From each item:
+
+949m - library code
+949l - location code
