@@ -11,4 +11,4 @@
 *  [Install rspec-rails](Install-rspec-rails)
 *  [Solr Notes](Solr-Notes)
 *  [Bookmarks](Bookmarks)
-*  [Linting with Niftany](linting-niftany)
+*  [Linting with Niftany](Linting-with-Niftany)
