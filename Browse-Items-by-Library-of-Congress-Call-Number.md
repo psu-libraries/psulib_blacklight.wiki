@@ -18,6 +18,6 @@ Similar to Princeton catalog.
 
 # Examples in Other Catalogs
 
-[https://catalog.princeton.edu/browse/call_numbers?search_field=browse_cn&q=NK9112]
+https://catalog.princeton.edu/browse/call_numbers?search_field=browse_cn&q=NK9112
 
-[https://searchworks.stanford.edu/browse?start=950036&view=gallery]
+https://searchworks.stanford.edu/browse?start=950036&view=gallery
