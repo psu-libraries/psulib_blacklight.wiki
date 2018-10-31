@@ -31,6 +31,13 @@ The first section, with overall information about what can be done with it.
 
 Each of these entries is for a single call number in a single library. It may have more than one item under it, depending on how many copies of that particular call number are available in that library. We may need to parse this in a way that groups libraries together, then groups call numbers.
 
-* `libraryID` - the ID of the library in which the record is located.
+* `libraryID` - the ID of the library in which the record is located. Uses Libraries data.
 * `callNumber` - the call number of the item or set of items.
 * `numberOfCopies` - number of copies.
+
+## ItemInfo
+
+* `ItemID` - may be needed in order determine if a thing is on course reserve or for other back-end processing
+* `currentLocationID` - where the item currently is. Uses Locations data.
+* `homeLocationID` - where the item belongs if it's checked out. Uses Locations data.
+* `chargeable` - true/false. whether item can be checked out?
