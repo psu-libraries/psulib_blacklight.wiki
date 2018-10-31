@@ -1,0 +1,27 @@
+For each record, the catalog should display a list of its attached items with their locations, call numbers, and availabilities. This may be collapsed on the search results page.
+
+This data an be obtained using Sirsi's Web Services. Using the catkey returns an XML response which can then be parsed for display. 
+
+# Display
+
+Possible: break down item location by library. Display in box per library which contains a link to that library's information/hours.
+
+Do we have enough information to link to floor maps?
+
+# Web Services Field Definitions
+
+Broken down by response section to identify the critical fields for displaying availability. [This is a first draft and we may need to document more items for display or behind-the-scenes logic.]
+
+## TitleInfo
+
+The first section, with overall information about what can be done with it.
+
+TitleAvailabilityInfo/totalCopiesAvailable - test whether == 0 or > 0 to determine whether we say the item is available.
+
+TitleAvailabilityInfo/holdable - test whether "true" or "false" to determine behavior of request/hold.
+
+TitleAvailabilityInfo/bookable - (determine exactly what this means -- just equipment and rooms? If so, are we displaying these?)
+
+## CallInfo
+
+Each of these entries is for a single call number in a single library. It may have more than one item under it, depending on how many copies of that particular call number are available in that library.
