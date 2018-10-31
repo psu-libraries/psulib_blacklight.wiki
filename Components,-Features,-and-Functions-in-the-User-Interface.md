@@ -8,6 +8,10 @@ An overview of how we will handle faceting and searching to limit results by lib
 
 # Availability Display
 
+# My Account
+
 # Holds and ILL
 
 # Aeon
+
+# Course Reserves
