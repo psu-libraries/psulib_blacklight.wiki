@@ -6,7 +6,7 @@ An overview of how we will handle faceting and searching to limit results by lib
 
 # Advanced Search
 
-# Browse Items
+# Browse Items By Call Number
 
 # Nearby on Shelf
 
