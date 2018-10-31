@@ -6,6 +6,8 @@ An overview of how we will handle faceting and searching to limit results by lib
 
 # Advanced Search
 
+We will use the advanced search functionality [with some the following fields](https://github.com/psu-libraries/psulib_blacklight/wiki/Advanced-Search).
+
 # Browse Items By Call Number
 
 We will want a way to group and view items ordered by their call number. [More details on function and expectations](https://github.com/psu-libraries/psulib_blacklight/wiki/Browse-Items-by-Library-of-Congress-Call-Number).
