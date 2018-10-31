@@ -2,11 +2,18 @@ For each record, the catalog should display a list of its attached items with th
 
 This data an be obtained using Sirsi's Web Services. Using the catkey returns an XML response which can then be parsed for display. 
 
-# Display
+# Display / Functionality
 
-Possible: break down item location by library. Display in box per library which contains a link to that library's information/hours.
+The display should provide the user with the following information, generally:
 
-Do we have enough information to link to floor maps?
+- Do we have available copies of the item/items?
+- Where are they located?
+- How can the user easily get to them?
+- (How) can the user put them on hold (especially since they'll often be at other libraries)?
+
+Possible: break down item location by library. Display in box per library which contains a link to that library's information/hours. This may involve grouping multiple CallInfo records which belong to the same library but contain different call #s.
+
+Question: Do we have enough information to link to floor maps?
 
 # Web Services Field Definitions
 
