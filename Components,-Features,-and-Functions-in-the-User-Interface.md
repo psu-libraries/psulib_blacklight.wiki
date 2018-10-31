@@ -6,6 +6,8 @@ An overview of how we will handle faceting and searching to limit results by lib
 
 # Advanced Search
 
+# Nearby on Shelf
+
 # Availability Display
 
 # My Account
