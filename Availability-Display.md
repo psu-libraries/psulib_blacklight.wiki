@@ -16,16 +16,14 @@ Broken down by response section to identify the critical fields for displaying a
 
 The first section, with overall information about what can be done with it.
 
-`TitleAvailabilityInfo/totalCopiesAvailable` - test whether == 0 or > 0 to determine whether we say the item is available.
-
-`TitleAvailabilityInfo/holdable` - test whether "true" or "false" to determine behavior of request/hold.
-
-`TitleAvailabilityInfo/bookable` - (determine exactly what this means -- just equipment and rooms? If so, are we displaying these?)
+* `TitleAvailabilityInfo/totalCopiesAvailable` - test whether == 0 or > 0 to determine whether we say the item is available.
+* `TitleAvailabilityInfo/holdable` - test whether "true" or "false" to determine behavior of request/hold.
+* `TitleAvailabilityInfo/bookable` - (determine exactly what this means -- just equipment and rooms? If so, are we displaying these?)
 
 ## CallInfo
 
 Each of these entries is for a single call number in a single library. It may have more than one item under it, depending on how many copies of that particular call number are available in that library. We may need to parse this in a way that groups libraries together, then groups call numbers.
 
-`libraryID` - the ID of the library in which the record is located.
-`callNumber` - the call number of the item or set of items.
-`numberOfCopies` - number of copies.
+* `libraryID` - the ID of the library in which the record is located.
+* `callNumber` - the call number of the item or set of items.
+* `numberOfCopies` - number of copies.
