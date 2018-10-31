@@ -12,6 +12,12 @@ An overview of how we will handle faceting and searching to limit results by lib
 
 # Availability Display
 
+For each record, the catalog should display a list of its attached items with their locations, call numbers, and availabilities. This may be collapsed on the search results page.
+
+This data an be obtained using Sirsi's Web Services. Using the catkey returns an XML response which can then be parsed for display.
+
+[Availability Display details](https://github.com/psu-libraries/psulib_blacklight/wiki/Availability-Display)
+
 # My Account
 
 # Holds and ILL
