@@ -37,6 +37,8 @@ Each of these entries is for a single call number in a single library. It may ha
 
 ## ItemInfo
 
+Inside CallInfo, one per actual item. So if we have multiple copies of a thing which has one call # and the copies are at the same library, they'll be listed separately here with their ItemID and location information.
+
 * `ItemID` - may be needed in order determine if a thing is on course reserve or for other back-end processing
 * `currentLocationID` - where the item currently is. Uses Locations data.
 * `homeLocationID` - where the item belongs if it's checked out. Uses Locations data.
