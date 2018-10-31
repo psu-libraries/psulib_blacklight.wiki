@@ -12,6 +12,8 @@ We will want a way to group and view items ordered by their call number. [More d
 
 # Nearby on Shelf
 
+We will want to replace our current nearby on shelf functionality by [generating a link to the browse view](https://github.com/psu-libraries/psulib_blacklight/wiki/Nearby-on-Shelf).
+
 # Availability Display
 
 For each record, the catalog should display a list of its attached items with their locations, call numbers, and availabilities. This may be collapsed on the search results page.
