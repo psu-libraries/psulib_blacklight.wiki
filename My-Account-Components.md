@@ -1,3 +1,30 @@
+
+# Required Views/Functions
+
+These don't have to look/function exactly the same as current Cat account. Focus on reducing duplication and streamlining functions like renewing all. Data available through Web Services may restrict what we can offer.
+
+## Checkouts/Renewals
+
+* View list of items checked out (same data as above)
+* Select and renew individual items (if renewals possible)
+* Renew all items checked out (if renewals possible, confirmation message should note what wasn't renewed)
+
+## Holds Management
+
+* View holds which are currently available for pickup
+* Cancel holds which are currently available for pickup
+* View outstanding holds
+* Edit outstanding holds (pickup location & date no longer needed)
+* Cancel outstanding holds
+
+## Update Address
+
+This may be a place where we retain the original form at first and eventually work in a new way of working with the same form.
+
+# Eventual Features
+
+* Use Illiad data to add ILLs to list of items checked out, even if this requires linking back to Illiad to manage them.
+
 # Documenting Current My Account
 
 The *My Account* page allows users to view their checkouts, renew items, view and manage holds, and update their address in the system. In the current Cat, it does not engage at all with Illiad or Medianet but does display PALCI records since they have temporary records created in Sirsi Workflows. The account pages all include a message `** To ensure that your personal data is not seen by others, remember to close this window. **` along with a red Close button.
@@ -65,5 +92,3 @@ Selecting holds then has a complex process by which you can either tick a box to
 ## Update Address
 
 When viewing this page, a link in the blue nav bar brings one to the Update Address page. This specifically updates one's patron record in Symphony.
-
-# Required Features
