@@ -1,3 +1,4 @@
+This will require integration with Symphony's Web Services and PSU's auth.
 
 # Required Views/Functions
 
