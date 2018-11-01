@@ -1,6 +1,6 @@
 (this is only physical course reserves and things in The Cat. We also have Springshare, which we should link to from the Course Reserves page, bu tare not included in this at this point)
 
-If off campus, our course reserves are behind an auth.
+If off-campus, our course reserves are behind an auth.
 
 # Function 
 
