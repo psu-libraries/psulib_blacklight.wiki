@@ -34,4 +34,6 @@ The current My Account allows one to view items checked out, renew items, view/m
 
 # Aeon
 
+Some items can only be used in the Special Collections Library Reading Room and their availability/requests are [managed through Aeon](https://github.com/psu-libraries/psulib_blacklight/wiki/Requesting-Items-with-Aeon) and must be integrated into the new catalog.
+
 # Course Reserves
