@@ -8,11 +8,13 @@ If user is not logged in, prompt login. If eligible for Illiad but doesn't yet h
 
 ## Putting a hold on available items
 
-If there are multiple call number records attached to a bib record, the user should have a chance to use check boxes to select which items they want to put on hold. If some items are checked out, see next section for behavior.
+If there are multiple call number records attached to a bib record, the user should have a chance to use check boxes to select which items they want to put on hold. Example catkey: c135532.
+
+If some items are checked out, see next section for behavior.
 
 ## Additional Info and Exceptions
 
-There will be times where some items are not currently available and others are. In that case, on the page where one selects holds should not display check boxes for those items but instead include a link to ILL.
+There will be times where some items are not currently available and others are. In that case, on the page where one selects holds should not display check boxes for those items but instead include a link to ILL. Right now, these links are displayed on the initial item display but not on the checkbox page after clicking I Want It. Example catkey: c50643
 
 ## Active Holds/My Account
 
