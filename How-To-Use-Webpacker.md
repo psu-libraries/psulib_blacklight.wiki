@@ -94,3 +94,10 @@ This is what solved the above issue for me:
 `$ rails webpacker:install`  
 
 _Note from @cdm32: I just ran `yarn install` in that case and it worked for me. But, yeah, if there's an underlying issue with `brew`, that could be a problem._
+
+# Bootsnap -- LoadError
+
+Bootsnap is a gem used to speed up local development. We have experienced a problem where clearing the cache that bootsnap builds is necessary. Here's how:
+
+* go to the project home, then cd into tmp/cache
+* delete bootsnap-load-path-cache and bootsnap-compile-cache
