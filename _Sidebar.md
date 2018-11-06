@@ -1,5 +1,5 @@
 *  [Home](https://github.com/psu-libraries/psulib_blacklight/wiki)
-*  [Components, Features, and Functions in the User Interface](https://github.com/psu-libraries/psulib_blacklight/wiki/Components,-Features,-and-Functions-in-the-User-Interface)
+*  [Components, Features, and Functions](https://github.com/psu-libraries/psulib_blacklight/wiki/Components,-Features,-and-Functions-in-the-User-Interface)
     *  [Library Faceting and Locations Management](https://github.com/psu-libraries/psulib_blacklight/wiki/Library-Faceting-and-Locations-Management)
     *  [Advanced Search](https://github.com/psu-libraries/psulib_blacklight/wiki/Advanced-Search)
     *  [Browse Items By Library of Congress Call Number](https://github.com/psu-libraries/psulib_blacklight/wiki/Browse-Items-by-Library-of-Congress-Call-Number)
