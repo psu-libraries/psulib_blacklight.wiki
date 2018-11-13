@@ -1,6 +1,7 @@
 # psulib_blacklight documentation
 
 *  [Components, Features, and Functions](https://github.com/psu-libraries/psulib_blacklight/wiki/Components,-Features,-and-Functions-in-the-User-Interface)
+*  [Indexing and Display](#)
 *  [Development Setup](https://github.com/psu-libraries/psulib_blacklight/blob/master/README.md)
     *  [How To Use Webpacker](How-To-Use-Webpacker)
     *  [Git Branching Workflow](Git-Branching-Workflow)
