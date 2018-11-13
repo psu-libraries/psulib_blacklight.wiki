@@ -1,4 +1,4 @@
 # Title Fields
 
-[Title Fields Indexing and Display](https://github.com/psu-libraries/psulib_blacklight/wiki/Title-Fields-Indexing-and-Display)
+An overview of how we will handle [title searching and display](https://github.com/psu-libraries/psulib_blacklight/wiki/Title-Fields-Indexing-and-Display).
 
