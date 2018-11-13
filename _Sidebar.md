@@ -9,6 +9,8 @@
     *  [Holds and ILL](https://github.com/psu-libraries/psulib_blacklight/wiki/Holds-and-ILL)
     *  [Requesting Items with Aeon](https://github.com/psu-libraries/psulib_blacklight/wiki/Requesting-Items-with-Aeon)
     *  [Course Reserves](https://github.com/psu-libraries/psulib_blacklight/wiki/Course-Reserves)
+*  Indexing and Display
+   *  [Title Fields Indexing and Display](https://github.com/psu-libraries/psulib_blacklight/wiki/Title-Fields-Indexing-and-Display)
 *  [Development Setup](https://github.com/psu-libraries/psulib_blacklight/blob/master/README.md)
     *  [How To Use Webpacker](How-To-Use-Webpacker)
     *  [Git Branching Workflow](Git-Branching-Workflow)
