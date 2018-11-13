@@ -9,7 +9,11 @@ Some goals of title indexing:
 Notes for indexing/display:
 
 - In titles, retain punctuation.
-
+- Title display `245abcfgknps` including vernacular. These should be used for the main title on a record page and the linked title in a search result. Vernacular must be displayed in search result snippets
+- Uniform title display `130adfklmnoprs:240adfklmnoprs:730ail` including vernacular. Uniform titles are a common way of referring to a work which can be called many things.
+- Additional titles display `210ab:246iabfgnp:247abcdefgnp:740anp` including vernacular. These include subtitles former titles, and uncontrolled versions of the title.
+- title_tsim 245a - first part of title. Can/should be used for exact matches and for general title index
+- title_display / title_vern_display - 245a. May want to deprecate.
 
 The following comments may be broken down and inserted into traject to guide work and head sections...
 
