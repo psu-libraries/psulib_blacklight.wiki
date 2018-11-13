@@ -10,6 +10,9 @@ Notes for indexing/display:
 
 - In titles, retain punctuation.
 
+
+The following comments may be broken down and inserted into traject to guide work and head sections...
+
 ```
 # Titles
 # 
