@@ -35,7 +35,7 @@ Some goals of title indexing:
 - Vernaculars  
   All titles should have vernacular paired elements. Main title vernacular must be displayed in all places where title is displayed.
 
-### Notes for indexing/display:
+## Notes for indexing/display:
 - In titles, retain punctuation.???
 - title_tsim 245a - first part of title. Can/should be used for exact matches and for general title index
 - title_display / title_vern_display - 245a. May want to deprecate.
