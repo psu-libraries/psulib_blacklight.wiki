@@ -25,6 +25,15 @@ Some goals of title indexing:
 ## Title Fields for Keyword Search
  
 ## Title Search
+- Main Title
+  - `245a` - `title_tsim` first part of title is used for exact matching.
+  - `245ab` - `title_245ab_tsim` title/subtitle has a lower boost than `title_tsim`.
+- Additional Titles 
+  `245abnps:130#{ATOZ}:240abcdefgklmnopqrs:210ab:222ab:242abnp:243abcdefgklmnopqrs:246abcdefgnp:247abcdefgnp`
+- Added Entry Titles 
+  `700gklmnoprst:710fgklmnopqrst:711fgklnpst:730abcdefgklmnopqrst:740anp`
+- Series Title
+  `440anpv:490av`
 
 ## Title Display
 - Main Title display `245abcfgknps` including vernacular.   
@@ -43,7 +52,6 @@ Some goals of title indexing:
 
 ## Notes for indexing/display:
 - In titles, retain punctuation.
-- title_tsim 245a - first part of title. Can/should be used for exact matches and for general title index
 - Added entries `title_added_entry_tsim` are relevant for title searching. In searching limited to title, we include added entries but not related titles. Related titles `title_related_tsim` are included in general keyword search and also display in the record.
 
 
