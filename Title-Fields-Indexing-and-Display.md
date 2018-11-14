@@ -26,13 +26,14 @@ Some goals of title indexing:
 
 ## Title Display
 - Main Title display `245abcfgknps` including vernacular.   
-  These should be used for the main title on a record page and the linked title in a search result. Vernacular must be displayed in search result snippets.
+  This should be used for the main title display on a record page and the linked title in a search result. Vernacular must be displayed in search result snippets.
 - Uniform Title display `130adfklmnoprs:240adfklmnoprs:730ai` including vernacular.   
   Uniform titles are a common way of referring to a work which can be called many things. These should display below Main Title if exist.
 - Additional Titles display `210ab:246iabfgnp:247abcdefgnp` including vernacular.   
   These include abbreviated/sub/alternate/former titles.  
 - Related Title display `700ilktmnoprs3:710ilktmnoprs3:711ilktmnoprs3:730adfgiklmnoprst3:740anp` including vernacular.
-- Vernaculars  
+  These include added entry titles and uncontrolled/alternate titles.
+- Vernaculars
   All titles should have vernacular paired elements. Main title vernacular must be displayed in all places where title is displayed.
 
 ## Notes for indexing/display:
