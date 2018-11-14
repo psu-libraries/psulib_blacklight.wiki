@@ -22,18 +22,28 @@ Some goals of title indexing:
 | 711 | added entry meeting name (same as above) | 
 | 740 | uncontrolled/alternate title | 
   
-## Title Fields for Keyword Search
- 
 ## Title Search
 - Main Title
-  - `245a` - `title_tsim` first part of title is used for exact matching.
+  - `245a` unstemmed - `title_unstem_search` first part of title is used for exact matching
+  - `245a` - `title_tsim`
   - `245ab` - `title_245ab_tsim` title/subtitle has a lower boost than `title_tsim`.
+- Additional Titles
+  - `title_addl_unstem_search`
+  - `title_addl_tsim`
+- Added Entry Titles  
+  `700gklmnoprst:710fgklmnopqrst:711fgklnpst:730abcdefgklmnopqrst:740anp` - `title_added_entry_tsim`
+- Series Title  
+  `440anpv:490av` - `series_title_tsim`
+
+## Title Fields for Keyword Search
+- Main Title 
+  - `245ab` - `title_245ab_tsim` only
 - Additional Titles 
-  `245abnps:130#{ATOZ}:240abcdefgklmnopqrs:210ab:222ab:242abnp:243abcdefgklmnopqrs:246abcdefgnp:247abcdefgnp`
-- Added Entry Titles 
-  `700gklmnoprst:710fgklmnopqrst:711fgklnpst:730abcdefgklmnopqrst:740anp`
-- Series Title
-  `440anpv:490av`
+  - `title_addl_unstem_search`
+  - `title_addl_tsim`  
+- Related Title - `title_related_tsim`
+- Series Title   
+  `440anpv:490av` - `series_title_tsim`
 
 ## Title Display
 - Main Title display `245abcfgknps` including vernacular.   
