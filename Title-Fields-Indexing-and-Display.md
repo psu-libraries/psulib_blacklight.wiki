@@ -57,7 +57,7 @@ Some goals of title indexing:
 - Related Title display `700ilktmnoprs3:710ilktmnoprs3:711ilktmnoprs3:730adfgiklmnoprst3:740anp` including vernacular.
   These include added entry titles and uncontrolled/alternate titles.
 - Series Title display `490avlx3:440anpvx` not including vernacular.
-- Vernaculars
+- Vernaculars  
   All titles (except series) should have vernacular paired elements. Main title vernacular must be displayed in all places where title is displayed.
 
 
