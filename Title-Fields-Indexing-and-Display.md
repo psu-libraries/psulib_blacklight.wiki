@@ -9,7 +9,7 @@ Some goals of title indexing:
 ## Title fields
 
 | marc field | description |
-| --- | :--- |
+| :--- | :--- |
 | 245 | main title | 
 | 130 / 240 / 730 |  uniform title (a standardized form of the title with different intensities) |
 | 210 |  abbreviated title |
