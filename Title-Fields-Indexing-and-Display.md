@@ -40,9 +40,8 @@ Some goals of title indexing:
 - Using `marc_sortable_title`: 245 a and b, with non-filing characters stripped off.
 
 ## Notes for indexing/display:
-- In titles, retain punctuation.???
+- In titles, retain punctuation.
 - title_tsim 245a - first part of title. Can/should be used for exact matches and for general title index
-- title_display / title_vern_display - 245a. May want to deprecate.
 - Added entries `title_added_entry_tsim` are relevant for title searching. In searching limited to title, we include added entries but not related titles. Related titles `title_related_tsim` are included in general keyword search and also display in the record.
 
 
