@@ -26,6 +26,7 @@ Some goals of title indexing:
 - Main Title
   - `245a` unstemmed - `title_unstem_search` first part of title is used for exact matching
   - `245a` - `title_tsim`
+  - `245ab` unstemmed - `title_245ab_unstem_search`
   - `245ab` - `title_245ab_tsim` title/subtitle has a lower boost than `title_tsim`.
 - Additional Titles
   - `title_addl_unstem_search`
