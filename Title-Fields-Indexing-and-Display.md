@@ -60,6 +60,8 @@ Some goals of title indexing:
 ## Title Sort
 - Using `marc_sortable_title`: 245 a and b, with non-filing characters stripped off.
 
+## Title Spell
+
 ## Notes for indexing/display:
 - In titles, retain punctuation.
 - Added entries `title_added_entry_tsim` are relevant for title searching. In searching limited to title, we include added entries but not related titles. Related titles `title_related_tsim` are included in general keyword search and also display in the record.
