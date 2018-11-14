@@ -31,9 +31,9 @@ Some goals of title indexing:
   - `title_addl_unstem_search`
   - `title_addl_tsim`
 - Added Entry Titles  
-  `700gklmnoprst:710fgklmnopqrst:711fgklnpst:730abcdefgklmnopqrst:740anp` - `title_added_entry_tsim`
+  - `700gklmnoprst:710fgklmnopqrst:711fgklnpst:730abcdefgklmnopqrst:740anp` - `title_added_entry_tsim`
 - Series Title  
-  `440anpv:490av` - `series_title_tsim`
+  - `440anpv:490av` - `series_title_tsim`
 
 ## Title Fields for Keyword Search
 - Main Title 
@@ -41,9 +41,10 @@ Some goals of title indexing:
 - Additional Titles 
   - `title_addl_unstem_search`
   - `title_addl_tsim`  
-- Related Title - `title_related_tsim`
+- Related Titles 
+  - `title_related_tsim`
 - Series Title   
-  `440anpv:490av` - `series_title_tsim`
+  - `440anpv:490av` - `series_title_tsim`
 
 ## Title Display
 - Main Title display `245abcfgknps` including vernacular.   
