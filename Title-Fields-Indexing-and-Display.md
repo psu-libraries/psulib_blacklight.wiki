@@ -54,8 +54,10 @@ Some goals of title indexing:
   These include abbreviated/sub/alternate/former titles.  
 - Related Title display `700ilktmnoprs3:710ilktmnoprs3:711ilktmnoprs3:730adfgiklmnoprst3:740anp` including vernacular.
   These include added entry titles and uncontrolled/alternate titles.
+- Series Title display `490avlx3:440anpvx` not including vernacular.
 - Vernaculars
-  All titles should have vernacular paired elements. Main title vernacular must be displayed in all places where title is displayed.
+  All titles (except series) should have vernacular paired elements. Main title vernacular must be displayed in all places where title is displayed.
+
 
 ## Title Sort
 - Using `marc_sortable_title`: 245 a and b, with non-filing characters stripped off.
