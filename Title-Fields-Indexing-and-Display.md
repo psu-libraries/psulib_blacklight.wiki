@@ -61,7 +61,7 @@ Some goals of title indexing:
 - Using `marc_sortable_title`: 245 a and b, with non-filing characters stripped off.
 
 ## Title Spell
-- `245a` - `title_tsim`
+- Main Title `245a` - `title_tsim`
 
 ## Notes for indexing/display:
 - In titles, retain punctuation.
