@@ -6,7 +6,7 @@
 
 * snake case
 * lowercase
-* In general: `name-of-field_solr_dynamic-suffix` where `name-of-field_solr` is a human-understandable representation of what is being put in
+* In general: `name-of-field_solr-dynamic-suffix` where `name-of-field` is a human-understandable representation of what is being put in
 
 ### Terminology
 
