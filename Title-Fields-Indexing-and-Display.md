@@ -65,5 +65,5 @@ Some goals of title indexing:
 
 ## Notes for indexing/display:
 - In titles, retain punctuation.
-- Added entries `title_added_entry_tsim` are relevant for title searching. In searching limited to title, we include added entries but not related titles. Related titles (`title_related_tsim`) are included in general keyword search and display in the record.
+- Added entries `title_added_entry_tsim` are relevant for title searching. In searching limited to title, we include added entries but not related titles. Related titles (`title_related_tsim`) are included in general keyword search and in the record display.
 - Use line breaks for any multi-valued statements, including the additional vernaculars when present.
