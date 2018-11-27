@@ -48,7 +48,6 @@ Some goals of title indexing:
   - `440anpv:490av` - `series_title_tsim`
 
 ## Title Display
-### Item Level
 - **Item Lead Statement** (no label) display `245abcfgknps` *or* the vernacular title if there is one.   
   This should be used for the main title display on a record page and the linked title in a search result. No label, this is the main heading.
 - **Title** display `245abcfgknps` in the case that the Item Lead Statement is vernacular. In search results and at the item level. 
