@@ -1,0 +1,14 @@
+Each record should include one or more fields relating to its publication, manufacture, distribution, copyright, and which edition this record refers to. Much of the time, it's contextual information to help users verify that the item they're looking at in search results or in item pages is the one the want. For example, it's important to know that the copy of _Night of the Hunter_ which you're looking at is the special edition, or that a textbook is the 11th edition from 2008.
+
+Although this info can be recorded in a number of places and mean a number of things, we're going to start with fairly basic publication info for search result display, add other imprint information in the single item display, index the copyright date if there is one, and index the edition for both search result/single item display
+
+## Publication Fields
+
+## Possible Index Fields
+
+```
+to_field 'publication_display', extract_marc("260abcefg3:264|*1|abc3") # display in search results
+to_field 'overall_imprint_display', extract_marc("260abcefg3:264|*0|abc3:264|*1|abc3:264|*2|abc3:264|*3|abc3") #display on single item page
+to_field 'copyright_display', extract_marc("264|*4|c")
+to_field 'edition_display', extract_marc("250ab3")
+```
