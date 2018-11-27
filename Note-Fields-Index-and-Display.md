@@ -12,43 +12,43 @@
 | 507ab | scale note for graphic material |
 | 508a | Creation/Production Credits Note |
 | 510\| *\|3abcux | Citation/References Note |
-| 510|0*|3abcux:510|1*|3abcux | Indexed By |
-| 510|2*|3abcux | Selectively indexed By |
-| "510|3*|3abcux:510|4*|3abcux | References |
+| 510\|0*\|3abcux:510\|1*\|3abcux | Indexed By |
+| 510\|2*\|3abcux | Selectively indexed By |
+| 510\|3*\|3abcux:510\|4*\|3abcux | References |
 | 511a | Participant/Performer Note |
 | 513ab | Type of Report and Period Covered Note |
 | 515a | Special Numbering |
 | 516a | Type of File/Data |
 | 518adop3 | Data/Place of Event |
-|520 | Abstract |
-| 521| *|3ab:521|8*|3ab:521|3*|3ab:521|4*|3ab | Audience |
-| 521|0*|3ab | Reading Grade |
-| 521|1*|3ab | Interest Age |
-| 521|2*|3ab | Interest Grade |
+| 520 | Abstract |
+| 521\| *\|3ab:521\|8*\|3ab:521\|3*\|3ab:521\|4*\|3ab | Audience |
+| 521\|0*\|3ab | Reading Grade |
+| 521\|1*\|3ab | Interest Age |
+| 521\|2*\|3ab | Interest Grade |
 | 522a | Geographic Coverage |
 | 5243a | Preferred Citation |
 | 525a | Supplement Note |
 | 530abc3 | Other Forms |
 | 533abcdefmn3 | Reproduction Note |
 | 534pabcefklmnotxz3 | Original Version |
-| 535|1*|3abcdg | Location of Originals |
-| 535|2*|3abcdg | Location of Duplicates |
+| 535\|1*\|3abcdg | Location of Originals |
+| 535\|2*\|3abcdg | Location of Duplicates |
 | 536abcdefgh | Funding Information |
 | 538aiu3 | Technical Details |
 | 540abcdu3 | Terms of Use and Reproduction |
-| 541| *|abcdefhn3:541|1*|abcdefhn3 | Source of Acquisition |
-| 542| *|abcdefghijklmnopqrsu3:542|1*|abcdefghijklmnopqrsu3 | Copyright Note |
-| 544|0*|abcden3 | Associated Materials |
-| 544|1*|abcden3:544| *|abcden3 | Related Materials |
-| 545| *|abu:545|1*|abu | Administrative Note |
-| 545|0*|abu | Biographical Note |
+| 541\| *\|abcdefhn3:541\|1*\|abcdefhn3 | Source of Acquisition |
+| 542\| *\|abcdefghijklmnopqrsu3:542\|1*\|abcdefghijklmnopqrsu3 | Copyright Note |
+| 544\|0*\|abcden3 | Associated Materials |
+| 544\|1*\|abcden3:544\| *\|abcden3 | Related Materials |
+| 545\| *\|abu:545\|1*\|abu | Administrative Note |
+| 545\|0*\|abu | Biographical Note |
 | 546ab3 | Language Note |
 | 547a | Title Varies |
 | 550a | Issuing Body |
-| 555| *|abcd3:555|8*|abcd3e | Index Note |
-| 555|0*|abcd3 | Finding Aid Note |
+| 555\| *\|abcd3:555\|8*\|abcd3e | Index Note |
+| 555\|0*\|abcd3 | Finding Aid Note |
 | 556az | Documentation Information |
-| 561| *|au3:561|1*|au3 | Provenance |
+| 561\| *\|au3:561\|1*\|au3 | Provenance |
 | 562abcde3 | Version/Copy ID |
 | 567ab | Methodology Note |
 | 580a | Complexity Note |
