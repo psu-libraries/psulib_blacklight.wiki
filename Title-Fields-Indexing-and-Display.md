@@ -58,7 +58,9 @@ Some goals of title indexing:
 - **Series Title** display `490avlx3:440anpvx` not including vernacular. _Item level only_.
 
 ### Search Results
-
+- **Item Lead Statement** (no label) display `245abcfgknps` *or* the vernacular title if there is one.   
+  This should be used for the main title display on a record page and the linked title in a search result. No label, this is the main heading.
+- **Title** display `245abcfgknps` in the case that the Item Lead Statement is vernacular. In search results and at the item level. 
 
 ## Title Sort
 - Using `marc_sortable_title`: 245 a and b, with non-filing characters stripped off.
