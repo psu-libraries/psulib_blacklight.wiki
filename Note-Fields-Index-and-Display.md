@@ -61,4 +61,50 @@ to_field "preferred_citation_display", extract_marc("5243a")
 
 # 525 - Supplement Note
 to_field "supplement_display", extract_marc("525a")
+
+# 530 - Other Forms
+to_field "other_forms_display", extract_marc("530abc3")
+
+# 533 - Reproduction Note
+to_field "reproduction_note_display", extract_marc("533abcdefmn3")
+
+# 534 - Original Version
+to_field "original_version_note_display", extract_marc("534pabcefklmnotxz3")
+
+# 535 - location of original or duplicates (indicators indicate which)
+to_field "originals_loc_display", extract_marc("535|1*|3abcdg")
+to_field "dup_loc_display", extract_marc("535|2*|3abcdg")
+
+# 536 - Funding Information
+to_field "funding_information_display", extract_marc("536abcdefgh")
+
+# 538 - Technical Details
+to_field "technical_details_display", extract_marc("538aiu3")
+
+# 540 - Terms of Use and Reproduction
+to_field "terms_use_reproduction_display", extract_marc("540abcdu3")
+
+# 541 - Source of Acquisition
+to_field "source_aquisition_display", extract_marc("541| *|abcdefhn3:541|1*|abcdefhn3")
+
+# 542 - Copyright Note
+to_field "copyright_status_display", extract_marc("542| *|abcdefghijklmnopqrsu3:542|1*|abcdefghijklmnopqrsu3")
+
+# 544 - Associated Materials
+to_field "associated_materials_display", extract_marc("544|0*|abcden3")
+to_field "related_materials_display", extract_marc("544|1*|abcden3")
+to_field "other_materials_display", extract_marc("544| *|abcden3")
+
+# 545 - Biographical/Historical Note
+to_field "administrative_history_note_display", extract_marc("545| *|abu:545|1*|abu")
+to_field "biographical_sketch_note_display", extract_marc("545|0*|abu")
+
+# 546 - Language Note
+to_field "language_note_display", extract_marc("546ab3")
+
+# 547 - Title Varies
+to_field "former_title_display", extract_marc("547a")
+
+# 550 - Issuing Body
+to_field "issuing_display", extract_marc("550a")
 ```
