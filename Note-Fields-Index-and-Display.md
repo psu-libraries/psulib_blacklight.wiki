@@ -92,8 +92,7 @@ to_field "copyright_status_display", extract_marc("542| *|abcdefghijklmnopqrsu3:
 
 # 544 - Associated Materials
 to_field "associated_materials_display", extract_marc("544|0*|abcden3")
-to_field "related_materials_display", extract_marc("544|1*|abcden3")
-to_field "other_materials_display", extract_marc("544| *|abcden3")
+to_field "related_materials_display", extract_marc("544|1*|abcden3:544| *|abcden3")
 
 # 545 - Biographical/Historical Note
 to_field "administrative_history_note_display", extract_marc("545| *|abu:545|1*|abu")
