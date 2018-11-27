@@ -16,6 +16,21 @@ Although this info can be recorded in a number of places and mean a number of th
 
 No record should have both a 260 and a 264.
 
+## Publication and Edition Fields for Search
+
+At this point, I'm unsure whether we should include publication and/or edition fields in search.
+
+## Publication and Edition Fields for Display
+
+If there is a 264, there may be more than 1 of them. For the search results, we'll display just whichever statements apply to the publication action. For the overall record, we'll index and display whichever fields exist. We'll also display the copyright.
+
+Display fields/labels:
+
+* [No Label, search results view] - `260abcefg3:264|*1|abc3`
+* **Published** - `260abcefg3:264|*0|abc3:264|*1|abc3:264|*2|abc3:264|*3|abc3`
+* **Edition** - `250ab3`
+* **Copyright Date** - `264|*4|c`
+
 ## Possible Index Fields
 
 ```
