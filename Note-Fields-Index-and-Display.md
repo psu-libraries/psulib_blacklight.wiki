@@ -1,7 +1,6 @@
 
 ## Note Fields
 
-
 | MARC field | description|
 | --- | ---|
 | 5003a:5903a | Note |
@@ -53,11 +52,10 @@
 | 562abcde3 | Version/Copy ID |
 | 567ab | Methodology Note |
 | 580a | Complexity Note |
-| 583| \*|abcdefhijklnouz3:583|1\*|abcdefhijklnouz3 | Action Note |
+| 583\| \*\|abcdefhijklnouz3:583\|1\*|abcdefhijklnouz3 | Action Note |
 | 585a3 | Exhibitions |
 | 586a3 | Awards |
 | 591a | Bound With |
-
 
 ## Sample Indexing Code Field-by-Field
 
