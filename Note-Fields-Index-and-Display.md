@@ -11,7 +11,7 @@
 | 506abcdefu | Restrictions on Access |
 | 507ab | scale note for graphic material |
 | 508a | Creation/Production Credits Note |
-| 510| *|3abcux | Citation/References Note |
+| 510\| *\|3abcux | Citation/References Note |
 | 510|0*|3abcux:510|1*|3abcux | Indexed By |
 | 510|2*|3abcux | Selectively indexed By |
 | "510|3*|3abcux:510|4*|3abcux | References |
