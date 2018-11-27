@@ -1,7 +1,7 @@
 ```
 # Note fields:
 #
-# 500a - Note
+# 500 - Note
 to_field "general_note_display", extract_marc("5003a:5903a")
 
 # 501 - "With"
