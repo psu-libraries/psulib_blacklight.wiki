@@ -107,4 +107,39 @@ to_field "former_title_display", extract_marc("547a")
 
 # 550 - Issuing Body
 to_field "issuing_display", extract_marc("550a")
+
+# 555 - index/finding aid note (indicators vary)
+to_field "index_note_display", extract_marc("555| *|abcd3:555|8*|abcd3e")
+to_field "finding_aid_note_display", extract_marc("555|0*|abcd3")
+
+# 556 - Documentation Information
+to_field "documentation_info_note_display", extract_marc("556az")
+
+# 561 - Provenance
+to_field "provenance_note_display", extract_marc("561| *|au3:561|1*|au3")
+
+# 562 - Version/Copy ID
+to_field "version_copy_id_note_display", extract_marc("562abcde3")
+
+# 567 - Methodology Note
+to_field "methodology_display", extract_marc("567ab")
+
+# 580 - Complexity Note
+to_field "complexity_display", extract_marc("580a")
+
+# 583 - Action Note
+to_field "action_note_display", extract_marc("583| *|abcdefhijklnouz3:583|1*|abcdefhijklnouz3")
+
+# 585 - Exhibitions
+to_field "exhibitions_display", extract_marc("585a3")
+
+# 586 - Awards
+to_field "awards_display", extract_marc("586a3")
+
+# 591 - Bound With
+to_field "bound_with_display", extract_marc("591a")
+
+#
+# For the following notes, the only field to index is "a": 500, 501, 508, 511, 515, 516, 522, 524, 525, 547, 550, 567, 580
+#
 ```
