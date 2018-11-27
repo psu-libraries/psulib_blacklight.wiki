@@ -1,4 +1,9 @@
+This includes the names of people and groups primarily responsible for creating a work and responsible for some kind of contribution to it.
 
+Some of the goals of author/creator indexing:
+
+1. Display all the authors and responsible on item page
+2. Allow users to search for more works by a particular author, either linked from a record or in advanced search/specific field search or in keyword search.
 
 ## Author/Creator Fields
 
@@ -16,7 +21,8 @@ Of note, there will be vernacular elements. These should be paired with the auth
 We will want:
 
 * Exact match search to return all items with this person's name in an author field. (note on exact matches, we'll have to see what happens when there is/isn't a vernacular form of some people's names)
-* A search field to search all author fields (1xx and 700/710/711)
+* A search field to search all author fields (1xx and 700/710/711). We won't subdivide into 1xx vs. 7xx.
+* Author fields all included in keyword search.
 
 ## Author/Creator Display
 
