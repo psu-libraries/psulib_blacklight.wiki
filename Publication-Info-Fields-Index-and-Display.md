@@ -1,8 +1,20 @@
 Each record should include one or more fields relating to its publication, manufacture, distribution, copyright, and which edition this record refers to. Much of the time, it's contextual information to help users verify that the item they're looking at in search results or in item pages is the one the want. For example, it's important to know that the copy of _Night of the Hunter_ which you're looking at is the special edition, or that a textbook is the 11th edition from 2008.
 
-Although this info can be recorded in a number of places and mean a number of things, we're going to start with fairly basic publication info for search result display, add other imprint information in the single item display, index the copyright date if there is one, and index the edition for both search result/single item display
+Although this info can be recorded in a number of places and mean a number of things, we're going to start with fairly basic publication info for search result display, add other imprint information in the single item display, index the copyright date if there is one, and index the edition for both search result/single item display.
 
-## Publication Fields
+## Publication and Edition Fields
+
+| MARC field | indicators | description |
+| --- | --- | --- |
+| 250 | n/a | edition statement |
+| 260 | n/a | original publication statement. later broken out by 264 to handle multiple types of info using indicators |
+| 264 | \*0 | information about how the work was produced |
+| 264 | \*1 | publication statement |
+| 264 | \*2 | information about how the work was distributed |
+| 264 | \*3 | Information about how the work was manufactured |
+| 264 | \*4 | Just the copyright date in subfield c. Of note, this may be in [ ] with c or with a copyright symbol or other prefix, not solely a 4-digit year date |
+
+No record should have both a 260 and a 264.
 
 ## Possible Index Fields
 
