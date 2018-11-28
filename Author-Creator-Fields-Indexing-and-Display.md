@@ -31,9 +31,9 @@ Because title statements include a "statement of responsibility" with main autho
 On item pages:
 
 * **Author** display `100aqbcdkj` including vernacular. On _item_ pages, this should link to a faceted search for that author's exact name.
-* **Corporate Author** display `110abcdfgklnj` including vernacular. On _item_ pages, this should link to a search for that author's exact name.
-* **Conference Author** display `111abcdfgklnpqj` including vernacular. On _item_ pages, this should link to a search for that author's exact name.
-* **Additional Creators** display `700aqbcdjk:710abcdfgjkln:711abcdfgjklnpq` including vernacular. On _item_ pages, this should link to a search for that author's exact name.
+* **Corporate Author** display `110abcdfgklnj` including vernacular. On _item_ pages, this should link to a faceted search for that author's exact name.
+* **Conference Author** display `111abcdfgklnpqj` including vernacular. On _item_ pages, this should link to a faceted search for that author's exact name.
+* **Additional Creators** display `700aqbcdjk:710abcdfgjkln:711abcdfgjklnpq` including vernacular. On _item_ pages, this should link to a faceted search for that author's exact name.
 
 ## Note: relators
 
