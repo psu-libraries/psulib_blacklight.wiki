@@ -16,17 +16,22 @@ Although this info can be recorded in a number of places and mean a number of th
 
 No record should have both a 260 and a 264.
 
-## Publication and Edition Fields for Search
+## Publication fields for Search
 
-At this point, I'm unsure whether we should include publication and/or edition fields in search.
+People may search by publisher name or manufacturer/printer name, e.g. "I want to find all the library juice press books we have." Publishers and manufacturers should be indexed for keyword search. We may also put it in advanced search later.
+
+* [ ] Publisher/Manufacturer - `260b:264|*1|b:260f:264|*3|b` (trim punctuation)
 
 ## Publication and Edition Fields for Display
 
 If there is a 264, there may be more than 1 of them. For the search results, we'll display just whichever statements apply to the publication action. For the overall record, we'll index and display whichever fields exist. We'll also display the copyright.
 
-Display fields/labels:
+Display fields/labels search results view:
 
 * [No Label, search results view] - `260abcefg3:264|*1|abc3`
+
+Display fields/labels item view:
+
 * **Published** - `260abcefg3:264|*0|abc3:264|*1|abc3:264|*2|abc3:264|*3|abc3`
 * **Edition** - `250ab3`
 * **Copyright Date** - `264|*4|c`
@@ -38,4 +43,17 @@ to_field 'publication_display', extract_marc("260abcefg3:264|*1|abc3") # display
 to_field 'overall_imprint_display', extract_marc("260abcefg3:264|*0|abc3:264|*1|abc3:264|*2|abc3:264|*3|abc3") #display on single item page
 to_field 'copyright_display', extract_marc("264|*4|c")
 to_field 'edition_display', extract_marc("250ab3")
+```
+
+## Other Thoughts
+
+The following MARC fields are split out with nuanced name/description. For now, we're going to do a simpler index/display, but we should keep these on hand as an alternative.
+
+```
+# 264|*0|abc3 - production
+# 264|*1|abc3:260abcefg3 - publication
+# 264|*2|abc3 - distribution
+# 264|*3|abc3 - manufacture
+# 264|*4|c - copyright date
+# 250ab3 - edition statement (trim punctuation)
 ```
