@@ -23,3 +23,13 @@ Of note, while indicators do mean things on each field, they're indicates as n/a
 | 650 | \*3 | National Agricultural Library subject |
 | 650 | \*7 | Other subject, with source specified in subfield 2 |
 | 651 | n/a | geographical name as a subject |
+
+
+## Subject Display Ordering
+
+Subjects will be grouped under the overall heading "Subject" and then ordered in display as follows:
+
+* LCSH display: `650|*0|abcdvxyz`
+* MeSH display: `650|*2|abcdvxyz`
+* LC Children's display: `650|*1|abcdvxyz`
+* Other subjects display: `650|*3|abcdvxyz:650|*6|abcdvxyz:650|*7|abcdvxyz:600abcdfklmnopqrtvxyz:610abfklmnoprstvxyz:611abcdefgklnpqstvxyz:630adfgklmnoprstvxyz:651avxyz`
