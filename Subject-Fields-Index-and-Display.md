@@ -12,7 +12,7 @@ Of note, while indicators do mean things on each field, they're indicates as n/a
 
 | MARC field | indicator | description |
 | --- | --- | --- |
-| 600 | n/a | person's name as a subject |
+| 600 | n/a | person's name as a subject, e.g. a book _about_ Assata Shakur vs. _by_ Assata Shakur |
 | 610 | n/a | corporate name as a subject |
 | 611 | n/a | meeting name as a subject |
 | 630 | n/a | uniform title as a subject |
@@ -25,7 +25,14 @@ Of note, while indicators do mean things on each field, they're indicates as n/a
 | 650 | \*7 | Other subject, with source specified in subfield 2 |
 | 651 | n/a | geographical name as a subject |
 
+Depending on data quality, we may end up making decisions to either include or exclude certain 650|*7| fields depending on their subfield 2.
+
 ## Subject Search
+
+- All indexed subject fields (see MARC fields above) should be included in keyword search.
+- All indexed subject fields should be included in a Subject search on both the main search dropdown and Advanced search page.
+
+Depending on user feedback, we may create limited options in Advanced search for searching by: LCSH, MeSH, Ag, and possibly Children's headings individually. Use cases would be that LCSH are the core canonical subjects for most resources, MeSH would help the medical librarians narrow down their resources, Ag would support our various ag resources, and children's headings have a completely different focus and would assist the education librarians. That said, we'll start with full Subject search and see how people find it.
 
 ## Subject Browse
 
