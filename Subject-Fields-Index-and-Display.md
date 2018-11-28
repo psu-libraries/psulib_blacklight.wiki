@@ -1,10 +1,10 @@
 Subjects are a complex problem because they come from a variety of sources, may involve a variety of layouts, and have quite a few meanings. We will want to achieve the following things in search/display of subjects:
 
 * _Search_: When someone keyword searches a term which appears in a subject, records with that subject will appear.
-* _Search_: Subject-field specific searches full or partial match. e.g. "Quilt" in subject search field would return records with Quiltmakers _and_ those with NAMES Project AIDS Memorial Quilt (and others). On the other hand "African American quiltmakers" would return only records which had all those words in subject, hence just ones with subject African American quiltmakers.
+* _Search_: Subject-field specific searches full or partial match. e.g. `Quilt` in subject search field would return records with `Quiltmakers` _and_ those with `NAMES Project AIDS Memorial Quilt` (and others). On the other hand a subject search of `African American quiltmakers` would return only records which had all those words in subject, hence just ones with subject `African American quiltmakers`.
 * _Search/display_: Clicking on a subject in display would take the user to the exact search for that subject (faceted search w/o sidebar facet display might work here?).
-* _Display_: Subjects are displayed with dashes "--" replacing subfields v, x, y, and z, e.g. a| Aesthetics x| History. becomes "Aesthetics--History"
-* _Display_: Subjects are linked to a search for that subject. Behavior similar to Princeton where one can click "History" in the above example to see all "Aesthetics--History" and "Aesthetics" to see just "Aesthetics." Each subsection links to progressively smaller search.
+* _Display_: Subjects are displayed with dashes "--" replacing subfields v, x, y, and z, e.g. `a| Aesthetics x| History`. becomes `Aesthetics--History`
+* _Display_: Subjects are linked to a search for that subject. Behavior similar to Princeton where one can click `History` in the above example to see all `Aesthetics--History` and `Aesthetics` to see just `Aesthetics.` Each subsection links to progressively smaller search.
 
 ## Subject Fields
 
@@ -24,6 +24,17 @@ Of note, while indicators do mean things on each field, they're indicates as n/a
 | 650 | \*7 | Other subject, with source specified in subfield 2 |
 | 651 | n/a | geographical name as a subject |
 
+## Subject Search
+
+## Subject Browse
+
+Eventually, we will need to be able to supply some kind of "browse subjects." This is different than searching by subject, as it lists linked subjects in alphabetical order. e.g.:
+
+- Aesthetics
+- Aesthetics--History
+- Aesthetics--History--20th century
+
+so that if one clicks on `Aesthetics--History`, one finds oneself on a browse page which includes the term above/below. One can then navigate forward and backward through all indexed subjects. This is not MVP 1. However, whatever we can do now to index that would be helpful. Of note, unlike linked subjects in display, browse uses exact matches to only the terms using the record. An entry with `Aesthetics--History` would _only_ show up under `Aesthetics--History`, not also `Aesthetics` so we don't have to worry about parsing those down.
 
 ## Subject Display Ordering
 
