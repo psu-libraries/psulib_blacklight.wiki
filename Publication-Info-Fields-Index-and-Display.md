@@ -20,7 +20,7 @@ No record should have both a 260 and a 264.
 
 People may search by publisher name or manufacturer/printer name, e.g. "I want to find all the library juice press books we have." Publishers and manufacturers should be indexed for keyword search. We may also put it in advanced search later.
 
-* [ ] Publisher/Manufacturer - `260b:264|*1|b:260f:264|*3|b` (trim punctuation)
+* Publisher/Manufacturer - `260b:264|*1|b:260f:264|*3|b` (trim punctuation)
 
 ## Publication and Edition Fields for Display
 
