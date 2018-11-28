@@ -27,7 +27,7 @@ Of note, while indicators do mean things on each field, they're indicates as n/a
 
 ## Subject Display Ordering
 
-Subjects will be grouped under the overall heading "Subject" and then ordered in display as follows:
+Subjects will be grouped under the overall label "Subject" and then ordered in display as follows:
 
 * LCSH display: `650|*0|abcdvxyz`
 * MeSH display: `650|*2|abcdvxyz`
