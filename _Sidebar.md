@@ -12,6 +12,7 @@
 *  [Indexing and Display](https://github.com/psu-libraries/psulib_blacklight/wiki/Indexing-and-Display)
    *  [Title Fields](https://github.com/psu-libraries/psulib_blacklight/wiki/Title-Fields-Indexing-and-Display)
    *  [Author and Creator Fields](https://github.com/psu-libraries/psulib_blacklight/wiki/Author-Creator-Fields-Indexing-and-Display)
+   *  [Publication and Edition Fields](https://github.com/psu-libraries/psulib_blacklight/wiki/Publication-Info-Fields-Index-and-Display)
    *  [Note Fields](https://github.com/psu-libraries/psulib_blacklight/wiki/Note-Fields-Index-and-Display)
 *  [Development Setup](https://github.com/psu-libraries/psulib_blacklight/blob/master/README.md)
     *  [Development Strategy](Development-Strategy)
