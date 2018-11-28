@@ -5,9 +5,7 @@
 
 ## `fq`
 
-```
-id:6056346 OR id:2431513 OR id:1350394 OR id:12957804 OR id:1839879 OR id:1739750 OR id:2101414 OR id:15000267 OR id:1742385 OR id:1742314 OR id:12761636 OR id:1719185 OR id:14651607 OR id:16621095 OR id:1836205 OR id:16621187 OR id:12744851 OR id:15196486 OR id:12761233 OR id:22077781 OR id:11338033 OR id:22092979 OR id:21841437 OR id:22090542 OR id:22076459 OR id:21837282 OR id:21841438 OR id:21841435 OR id:2045016 OR id:21837545 OR id:5334461 OR id:286971 OR id:6434209 OR id:1954857 OR id:316074 OR id:361299 OR id:1618709 OR id:458856 OR id:4508585 OR id:3696293 OR id:15200946 OR id:21835545 OR id:13217672 OR id:13217692 OR id:3696252 OR id:3199219 OR id:14991763 OR id:3201012
-```
+`id:6056346 OR id:2431513 OR id:1350394 OR id:12957804 OR id:1839879 OR id:1739750 OR id:2101414 OR id:15000267 OR id:1742385 OR id:1742314 OR id:12761636 OR id:1719185 OR id:14651607 OR id:16621095 OR id:1836205 OR id:16621187 OR id:12744851 OR id:15196486 OR id:12761233 OR id:22077781 OR id:11338033 OR id:22092979 OR id:21841437 OR id:22090542 OR id:22076459 OR id:21837282 OR id:21841438 OR id:21841435 OR id:2045016 OR id:21837545 OR id:5334461 OR id:286971 OR id:6434209 OR id:1954857 OR id:316074 OR id:361299 OR id:1618709 OR id:458856 OR id:4508585 OR id:3696293 OR id:15200946 OR id:21835545 OR id:13217672 OR id:13217692 OR id:3696252 OR id:3199219 OR id:14991763 OR id:3201012`
 
 ## `sort`
 
@@ -20,6 +18,4 @@ id:6056346 OR id:2431513 OR id:1350394 OR id:12957804 OR id:1839879 OR id:173975
 
 ## `fl`
 
-```
-id, marc_display_ss, all_text_timv, language_facet_ssim, format, isbn_ssim, material_type_display_ssm, title_tsim, title_245ab_tsim, title_addl_tsim, title_added_entry_tsim, title_related_tsim, title_latin_display_ssm, title_display_ssm, uniform_title_display_ssm, additional_title_display_ssm, related_title_display_ssm, title_ssort, author_tsim, author_addl_tsim, all_authors_facet_sim, author_person_display_ssm, author_corp_display_ssm, author_meeting_display_ssm, addl_author_display_ssm, author_person_vern_display_ssm, author_corp_vern_display_ssm, author_meeting_vern_display_ssm, addl_author_vern_display_ssm, author_ssort, subject_tsim, subject_addl_tsim, subject_topic_facet_ssim, published_display_ssm, published_vern_display_ssm, pub_date_ssim, series_title_tsim, series_title_display_ssm, lc_callnum_display_ssm, lc_1letter_facet_sim, lc_alpha_facet_sim, lc_b4cutter_facet_sim, url_fulltext_display_ssm, url_suppl_display_ssm, all_authors_facet_ssim
-```
+`id, marc_display_ss, all_text_timv, language_facet_ssim, format, isbn_ssim, material_type_display_ssm, title_tsim, title_245ab_tsim, title_addl_tsim, title_added_entry_tsim, title_related_tsim, title_latin_display_ssm, title_display_ssm, uniform_title_display_ssm, additional_title_display_ssm, related_title_display_ssm, title_ssort, author_tsim, author_addl_tsim, all_authors_facet_sim, author_person_display_ssm, author_corp_display_ssm, author_meeting_display_ssm, addl_author_display_ssm, author_person_vern_display_ssm, author_corp_vern_display_ssm, author_meeting_vern_display_ssm, addl_author_vern_display_ssm, author_ssort, subject_tsim, subject_addl_tsim, subject_topic_facet_ssim, published_display_ssm, published_vern_display_ssm, pub_date_ssim, series_title_tsim, series_title_display_ssm, lc_callnum_display_ssm, lc_1letter_facet_sim, lc_alpha_facet_sim, lc_b4cutter_facet_sim, url_fulltext_display_ssm, url_suppl_display_ssm, all_authors_facet_ssim`
