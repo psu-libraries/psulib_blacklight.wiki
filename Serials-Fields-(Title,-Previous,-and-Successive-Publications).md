@@ -1,4 +1,14 @@
+Serials titles are indexed as part of their records. The 780 and 785 fields are used to link previous versions of the serial and successive versions of the serial. These may be exact matches, titles which are split, titles which are merged, etc. For example, some large journals get split into several titles, Phys Rev A, B, C, etc. Some journals are taken over by another group. Some journals change title because they're being run by students and those students get overly-excited about terms like "Forum" vs. "Review."
 
+On each record, these will be linked to a 440/490 serials title search for that title. e.g.
+
+## Preceding and Succeeding Entries and Series Titles
+
+| MARC fields | description |
+| --- | --- |
+| 440/490 | [see Series Title fields](https://github.com/psu-libraries/psulib_blacklight/wiki/Title-Fields-Indexing-and-Display) |
+| 780 | preceding entry - different indicators specify whether the current title fully, partly, etc., continues the previous serial, in this entry |
+| 785 | succeeding entry - different indicators specify whether the listed title fully, partly, etc., continues this current serial |
 
 ```
 # Preceding Entry
