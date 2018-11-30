@@ -1,0 +1,198 @@
+## Search by
+(by display order)
+
+- All Fields (Keywords Search)
+  - id (catkey)
+  - Main Title (245ab)
+  - Additional Titles
+  - Related Titles
+  - Series Title
+  - Subject Topic
+  - Main Subjects
+  - Additional Subjects
+  - Author
+  - Corporate Author
+  - Conference Author
+  - Additional Creators
+  - ISBN
+- Title
+  - Main Title (245ab)
+  - Additional Titles
+  - Added Entry Titles
+  - Series Title
+- Author
+  - Author
+  - Corporate Author
+  - Conference Author
+  - Additional Creators
+- Subject
+  - Subject Topic
+  - Main Subjects
+  - Additional Subjects
+
+## Search results view labels
+(by display order)
+
+- Title (no label)
+  - Vernacular title display if exists (no label, just display form) OR Title / Author ( 245c, no label, just display form)
+all records will have one of these
+- Title
+  - English display title IF there's a vernacular title
+- Format
+  - all records will have  
+  - spelled out or indicated via icon
+- Published (no label, just publication statement)
+  - almost all records will have
+- Edition Statement (no label, just edition statement)
+  - some records will have
+- URL 
+  - 856 to get copy online
+- Availability Display
+
+
+## Single item view labels
+(by display order)
+
+- Title (no label)
+  - Vernacular title display if exists (no label, just display form) OR Title / Author (245c, no label, just display form)
+  - all records will have one of these
+- Title
+  - English display title IF there's a vernacular title
+- Author
+- Corporate Author
+- Conference Author
+- Format
+- Published (260abcefg3:264|*0|abc3:264|*1|abc3:264|*2|abc3:264|*3|abc3)
+- Copyright Date
+- Edition
+- Description (300/340)
+- Language
+- Restrictions on Access
+- Contents
+- Abstract
+- [Serial title info]
+- Continues
+- Continued By
+- Continues in Part
+- Continued in Part By
+- Formed From
+- Asborbs
+- Asborbed By
+- Asborbs in Part
+- Asborbed in Part By
+- eparated From
+- Split Into 
+- Merged to Form
+- Changed Back To
+- Subject (order by): 
+  - Library of Congress Subject
+  - National Library of Medicine Subject
+  - Library of Congress Children's Subject
+  - General Subject
+  - Also the fields in https://github.com/psu-libraries/psulib_traject/issues/23
+- Additional Creators
+- ISBN
+- ISSN
+- Duration
+- Frequency
+- Audience (385)
+- Sound Characteristics
+- Numeric Designation of Musical Work
+- Format of Notated Music
+- Musical Key
+- Medium of Performance
+- Video Characteristics
+- Digital File Characteristics
+- Form of Work
+- Audience Note
+- Note
+- Dissertation Note
+- Bibliography Note
+- With (501)
+- Creation/Production Credits Note
+- Citation/References Note
+- Participant/Performer Note
+- Type of Report and Period Covered Note
+- Special Numbering
+- Type of File/Data
+- Data/Place of Event
+- Geographic Coverage
+- Preferred Citation
+- Supplement Note
+- Other Forms
+- Reproduction Note
+- Original Version
+- Location of Original
+- Location of Duplicates
+- Funding Information
+- Technical Details
+- Terms of Use and Reproduction
+- Source of Acquisition 
+- Copyright Note
+- Associated
+- Administrative History
+- Biographical Note
+- Title Varies
+- Issuing Body
+- Index Note
+- Finding Aid Note
+- Documentation Information
+- Provenance
+- Version/Copy ID
+- Methodology Note
+- Complexity Note
+- Action Note
+- Accumulation/Use
+- Exhibitions
+- Awards
+- Bound With
+- Reviewed/Cited In
+
+Access/availability fields (these may be displayed outside the list):
+
+- URL
+- Availability (use call number to browse nearby on shelf)
+- Catkey / MARC View
+
+
+## Facets 
+(by display order)
+
+- Access (In Library / Online) 
+  - a thing may be both
+- Library (Campus) 
+  - Is it possible to have OR vs. AND. 
+- Format
+- Language
+  - Besides fixed fields, can we include 041$a as results, but not _other_ 041 fields?
+- Publication Year
+- Topic
+- Genre
+- 007 / Media Type
+  - (we'll have to come up with a name for it... but it would be based on the 007... Stanford calls it Media Type and they're one of the few to do it. We have a real request for it for AV-type materials https://searchworks.stanford.edu/?f%5Baccess_facet%5D%5B%5D=At+the+Library ... I think they've got it too high, though, as)
+- Call Number 
+  - How this should behave:
+  - A call number generally begins with 1-3 letters (most often 2). If an object's call number in the 050 begins with the two-letter code HM, it should be under HM and nested under H. Faceting to either H or HM should return this object.
+
+## Sort by
+(by display order)
+
+- relevance 
+  - score desc, pub date desc, title asc
+- year
+  - pub date desc, title asc
+- author
+  - author asc, title asc
+- title
+  - title asc, pub date desc
+
+
+## Email/SMS Body
+
+- Vernacular title/author display if exists
+- Title/author display
+- Published
+- Edition
+- Language
+- Format
+- URL
