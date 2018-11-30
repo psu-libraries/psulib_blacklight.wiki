@@ -17,6 +17,7 @@
    *  [Material Characteristics Fields](https://github.com/psu-libraries/psulib_blacklight/wiki/Material-Characteristics-Fields)
    *  [Subject Fields](https://github.com/psu-libraries/psulib_blacklight/wiki/Subject-Fields-Index-and-Display)
    *  [Note Fields](https://github.com/psu-libraries/psulib_blacklight/wiki/Note-Fields-Index-and-Display)
+   *  [Linking Serials Fields](https://github.com/psu-libraries/psulib_blacklight/wiki/Linking-Serials-Fields-\(Title,-Previous,-and-Successive-Publications\))
    *  [Formats in the CAT](https://github.com/psu-libraries/psulib_blacklight/wiki/Formats-and-Resources-in-The-CAT)
 *  [Development Setup](https://github.com/psu-libraries/psulib_blacklight/blob/master/README.md)
     *  [Development Strategy](Development-Strategy)
