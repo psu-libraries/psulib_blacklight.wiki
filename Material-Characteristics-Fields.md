@@ -2,6 +2,7 @@
 ## Descriptive Fields
 
 | MARC fields | description |
+| --- | --- |
 | 300/340 | Physical description and medium |
 | 380 | Form of the work, e.g. Play |
 | 310/321 | Current publication frequency & former publication frequency |
