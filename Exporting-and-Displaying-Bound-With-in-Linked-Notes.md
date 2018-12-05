@@ -8,14 +8,14 @@ When this comes straight from the The CAT, it will be just a 591a, as $c is not 
 
 ## Displaying
 
-The field should be labeled: *Bound with*
+The field should be labeled: **Bound with**
 
 - When it only contains a subfield a:
   - then display the text of the field
 - When it includes a subfield c:
   - then display the text of the subfield a linked to the catkey contained in the subfield c.
 
-e.g. *Bound with:* [The high-caste Hindu woman / With introduction by Rachel L. Bodley](https://blackcat01qa.libraries.psu.edu/catalog/355035)
+e.g. **Bound with:** [The high-caste Hindu woman / With introduction by Rachel L. Bodley](https://blackcat01qa.libraries.psu.edu/catalog/355035)
 
 ## Indexing
 
