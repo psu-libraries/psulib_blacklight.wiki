@@ -34,6 +34,10 @@ Many possible note fields exist. This page provides a detailed look into [how we
 
 Documents how we will [link together records for previous and successive serial publications](https://github.com/psu-libraries/psulib_blacklight/wiki/Linking-Serials-Fields-(Title,-Previous,-and-Successive-Publications)) using 780/785 and titles.
 
+# Indexing, Displaying, and Linking Bound-Withs
+
+https://github.com/psu-libraries/psulib_blacklight/wiki/Exporting-and-Displaying-Bound-With-in-Linked-Notes
+
 # Formats in the CAT
 
 A preliminary [overview of formats for faceting, format types, and how we can determine them at time of index](https://github.com/psu-libraries/psulib_blacklight/wiki/Formats-and-Resources-in-The-CAT).
