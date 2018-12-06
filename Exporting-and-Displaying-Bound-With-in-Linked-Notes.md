@@ -15,7 +15,7 @@ The field should be labeled: **Bound in**
 - When it includes a subfield c:
   - then display the text of the subfield a linked to the catkey contained in the subfield c.
 
-e.g. **Bound with:** [The high-caste Hindu woman / With introduction by Rachel L. Bodley](https://blackcat01qa.libraries.psu.edu/catalog/355035)
+e.g. **Bound in:** [The high-caste Hindu woman / With introduction by Rachel L. Bodley](https://blackcat01qa.libraries.psu.edu/catalog/355035)
 
 ## Indexing
 
