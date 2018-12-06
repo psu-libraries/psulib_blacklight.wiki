@@ -1,6 +1,6 @@
 ## Format for Exporting Bound-With Information for Linked Notes
 
-Maryam's script to export faux bound-with fields from the catalog will use field 591. Subfield a will contain the display title of the parent object. Subfield c will contain the catkey of the object. For example:
+Maryam's script to export faux bound-with fields from the catalog will use field 591. Subfield a will contain the display title of the `parent object`. Subfield c will contain the catkey of the `parent object`. For example:
 
 ```The high-caste Hindu woman / With introduction by Rachel L. Bodley$c355035```
 
