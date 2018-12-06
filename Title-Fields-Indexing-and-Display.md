@@ -44,6 +44,7 @@ Some goals of title indexing:
   - `title_addl_tsim`  
 - Related Titles 
   - `title_related_tsim`
+     - In cases from 505t slicing ` --`  off
 - Series Title   
   - `440anpv:490av` - `series_title_tsim`
 
