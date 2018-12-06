@@ -8,7 +8,7 @@ When this comes straight from the The CAT, it will be just a 591a, as $c is not 
 
 ## Displaying
 
-The field should be labeled: **Bound with**
+The field should be labeled: **Bound in**
 
 - When it only contains a subfield a:
   - then display the text of the field
