@@ -15,6 +15,7 @@ Some goals of title indexing:
 | 210 |  abbreviated title |
 | 222 | key title | 
 | 242 | translation of title by cataloging agency |
+| 243 | collective uniform title | 
 | 246 | sub/alternate titles |
 | 247 | previous titles |
 | 740 | added entry - uncontrolled/alternate title | 
