@@ -18,7 +18,7 @@ Some goals of title indexing:
 | 243 | collective uniform title | 
 | 246 | sub/alternate titles |
 | 247 | previous titles |
-| 505 subfield t | formatted contents note title |
+| 505 subfield `t` | formatted contents note title |
 | 740 | added entry - uncontrolled/alternate title | 
 | 76x-78x subfield `st` | linking entry fields - uniform title and title |
 | 790-799 | local added entry - personal name / corporate name / meeting name / uniform title |
