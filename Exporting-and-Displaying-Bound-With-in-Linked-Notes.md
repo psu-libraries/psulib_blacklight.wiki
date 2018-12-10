@@ -19,4 +19,4 @@ e.g. **Bound in:** [The high-caste Hindu woman / With introduction by Rachel L. 
 
 ## Indexing
 
-This may mean we need to test for the existence of a subfield c when indexing and index into two different fields based on its occurrence. We need to avoid mixing subfield a from one field with subfield c from another. This may also be very smooth in Blacklight, just a test we need to do on a record with an existing 591 and a generated 591. Maryam will identify a catkey.
+This may mean we need to test for the existence of a subfield c when indexing and index into two different fields based on its occurrence. We need to avoid mixing subfield a from one field with subfield c from another. This may also be very smooth in Blacklight, just a test we need to do on a record with an existing 591 and a generated 591.
