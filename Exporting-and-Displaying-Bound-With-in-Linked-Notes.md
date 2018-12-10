@@ -1,6 +1,6 @@
 ## Format for Exporting Bound-With Information for Linked Notes
 
-Generated bound-with entries from the catalog dump will use field 591. Subfield a will contain the display title of the `parent object`. Subfield c will contain the catkey of the `parent object`. For example:
+Generated bound-with entries from the catalog dump will use field 591. Subfield `a` will contain the display title of the `parent object`. Subfield `c` will contain the catkey of the `parent object`. For example:
 
 ```The high-caste Hindu woman / With introduction by Rachel L. Bodley$c355035```
 
