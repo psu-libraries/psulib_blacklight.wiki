@@ -18,6 +18,7 @@ Some goals of title indexing:
 | 243 | collective uniform title | 
 | 246 | sub/alternate titles |
 | 247 | previous titles |
+| 505t | formatted contents note title |
 | 740 | added entry - uncontrolled/alternate title | 
   
 ## Title Search
