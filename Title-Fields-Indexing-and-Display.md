@@ -17,9 +17,6 @@ Some goals of title indexing:
 | 242 | translation of title by cataloging agency |
 | 246 | sub/alternate titles |
 | 247 | previous titles |
-| 700 | added entry name (not only title-related subfields should be displayed/etc.) | 
-| 710 | added entry corporate names (same as above) |
-| 711 | added entry meeting name (same as above) | 
 | 740 | uncontrolled/alternate title | 
   
 ## Title Search
@@ -45,9 +42,6 @@ Some goals of title indexing:
 - Added Entry Titles 
   - `title_added_entry_tsim` 
      ```
-     700gklmnoprst
-     710fgklmnopqrst
-     711fgklnpst
      730abcdefgklmnopqrst
      740anp
      ``` 
@@ -75,9 +69,6 @@ Some goals of title indexing:
   - `title_related_tsim`
      ```
      505t
-     700lktmnoprs
-     710lktmnoprs
-     711lktmnoprs
      730adfgklmnoprst
      740anp
      760st
@@ -114,7 +105,7 @@ Some goals of title indexing:
 - **Title** display `245abcfgknps` in the case that the Item Lead Statement is vernacular. In search results and at the item level. 
 - **Uniform Title** display `130adfklmnoprs:240adfklmnoprs:730ai` including vernacular. Uniform titles are a common way of referring to a work which can be called many things. _Item level only_.
 - **Additional Titles** display `210ab:246iabfgnp:247abcdefgnp` including vernacular. These include abbreviated/sub/alternate/former titles. _Item level only_.
-- **Related Titles** display `700ilktmnoprs3:710ilktmnoprs3:711ilktmnoprs3:730adfgiklmnoprst3:740anp` including vernacular. These include added entry titles and uncontrolled/alternate titles. _Item level only_.
+- **Related Titles** display `730adfgiklmnoprst3:740anp` including vernacular. These include added entry titles and uncontrolled/alternate titles. _Item level only_.
 - **Series Title** display `490avlx3:440anpvx` not including vernacular. _Item level only_.
 
 ## Title Sort
