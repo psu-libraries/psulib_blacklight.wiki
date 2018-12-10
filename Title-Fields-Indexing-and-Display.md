@@ -31,8 +31,26 @@ Some goals of title indexing:
 - Additional Titles
   - `title_addl_unstem_search`
   - `title_addl_tsim`
-- Added Entry Titles  
-  - `700gklmnoprst:710fgklmnopqrst:711fgklnpst:730abcdefgklmnopqrst:740anp` - `title_added_entry_tsim`
+     ```
+     245abnps
+     130#{ATOZ}
+     240abcdefgklmnopqrs
+     210ab
+     222ab
+     242abnp
+     243abcdefgklmnopqrs
+     246abcdefgnp
+     247abcdefgnp
+     ```
+- Added Entry Titles 
+  - `title_added_entry_tsim` 
+     ```
+     700gklmnoprst
+     710fgklmnopqrst
+     711fgklnpst
+     730abcdefgklmnopqrst
+     740anp
+     ``` 
 - Series Title  
   - `440anpv:490av` - `series_title_tsim`
 
@@ -42,8 +60,50 @@ Some goals of title indexing:
 - Additional Titles 
   - `title_addl_unstem_search`
   - `title_addl_tsim`  
+     ```
+     245abnps
+     130#{ATOZ}
+     240abcdefgklmnopqrs
+     210ab
+     222ab
+     242abnp
+     243abcdefgklmnopqrs
+     246abcdefgnp
+     247abcdefgnp
+     ```
 - Related Titles 
   - `title_related_tsim`
+     ```
+     505t
+     700lktmnoprs
+     710lktmnoprs
+     711lktmnoprs
+     730adfgklmnoprst
+     740anp
+     760st
+     762st
+     765st
+     767st
+     770st
+     772st
+     773st
+     774st
+     775st
+     776st
+     777st
+     780st
+     785st
+     786st
+     787st
+     790lktmnoprs
+     791lktmnoprs
+     792lktmnoprs
+     793adflktmnoprs
+     796lktmnoprs
+     797lktmnoprs
+     798lktmnoprs
+     799alktmnoprs
+     ```
      - In cases from `505t` trailing ` --` should be sliced  off.
 - Series Title   
   - `440anpv:490av` - `series_title_tsim`
