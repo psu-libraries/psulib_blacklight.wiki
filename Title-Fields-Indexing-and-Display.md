@@ -17,7 +17,6 @@ Some goals of title indexing:
 | 242 | translation of title by cataloging agency |
 | 246 | sub/alternate titles |
 | 247 | previous titles |
-| 730 | added entry - uniform title |
 | 740 | added entry - uncontrolled/alternate title | 
   
 ## Title Search
