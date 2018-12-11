@@ -52,3 +52,5 @@ Subjects are grouped under the overall label `Subject` and then ordered in displ
 * MeSH display: `650|*2|abcdvxyz`
 * LC Children's display: `650|*1|abcdvxyz`
 * Other subjects display: `650|*3|abcdvxyz:650|*6|abcdvxyz:650|*7|abcdvxyz:600abcdfklmnopqrtvxyz:610abfklmnoprstvxyz:611abcdefgklnpqstvxyz:630adfgklmnoprstvxyz:647acdgvxyz:648avxyz:651avxyz`
+
+Subjects are indexed as text with a `--` separator replacing v, x, y, and z and creates a hierarchical split for links to search where clicking on `History` in `Aesthetics--History` takes you to a search for the full term but `Aesthetics` is just linked to Aesthetics.
