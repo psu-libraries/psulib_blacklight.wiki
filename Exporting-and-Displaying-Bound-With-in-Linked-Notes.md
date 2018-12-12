@@ -22,4 +22,4 @@ e.g. **Bound in:** [The high-caste Hindu woman / With introduction by Rachel L. 
 
 ## Indexing
 
-This may mean we need to test for the existence of a subfield c when indexing and index into two different fields based on its occurrence. We need to avoid mixing subfield a from one field with subfield c from another. This may also be very smooth in Blacklight, just a test we need to do on a record with an existing 591 and a generated 591.
+We will not be explicitly indexing or boosting this data, it will be captured in the `all_text_timv`. For example, search "John Holmes" and find the record with "John Holmes" in the binding notes at `/catalog/180271`.
