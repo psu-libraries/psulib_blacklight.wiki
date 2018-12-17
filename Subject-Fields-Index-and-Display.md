@@ -10,7 +10,7 @@ Subjects are a complex problem because they come from a variety of sources, may 
 
 ## Subject Fields
 
-Of note, while indicators do mean things on each field, they're indicates as n/a below if we're not using them for now. Similarly, 650 has more indicators which we're not likely to be using.
+Of note, while indicators do mean things on each field, they're listed as n/a below if we're not using them for now. Similarly, 650 has more indicators which we're not likely to be using.
 
 | MARC field | indicator | description |
 | --- | --- | --- |
