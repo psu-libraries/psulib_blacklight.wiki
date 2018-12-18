@@ -1,6 +1,9 @@
-The 300 fields describe the physical characteristics, intellectual characteristics (e.g. musical key), digital characteristics, publication frequency, etc., of the materials being described. We will use these for display. There are certain things which might be good for facets, e.g. Form of Work or Musical Key. But we don't have enough data in these fields to facet.
+The `300` fields describe the physical characteristics, intellectual characteristics (e.g. musical key), digital characteristics, publication frequency, etc., of the materials being described. **We will use these for display**. There are certain things which might be good for facets, e.g. Form of Work or Musical Key. **But we don't have enough data in these fields to facet**.
 
-## Descriptive Fields
+* Display only (not indexing/boosting)
+* Not a facet
+
+## Material Characteristics' Fields
 
 | MARC fields | description |
 | --- | --- |
@@ -21,7 +24,7 @@ The 300 fields describe the physical characteristics, intellectual characteristi
 
 These will be displayed but not linked to anything else. Field 306, duration, will need to be parsed to display as something other than NNNNNN. For example, HH:MM:SS (or NN:NN:NN). 
 
-## Possible Descriptive Display Indexing
+## Material Characteristics Traject Mapping
 
 ```
 ## work physical characteristics
