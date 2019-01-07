@@ -5,20 +5,20 @@ The `300` fields describe the physical characteristics, intellectual characteris
 
 ## Material Characteristics' Fields
 
-| MARC fields | description |
-| --- | --- |
-| `300abcefg3:340abcdefhijkmno` | Physical description and medium |
-| `380a` | Form of the work, e.g. Play |
-| `310ab:321ab` | Current publication frequency & former publication frequency |
-| `385ma` | characteristics of the audience |
-| `306a` | Duration (this field will be one or more NNNNNN and should be interpreted to HH:MM:SS or even a textual way of reading it) |
-| `344abcdefgh` | sound characteristics (all kinds of info about the sound quality) |
-| `383abcde` | Numeric designation of musical work, opus numbers, etc. |
-| `348a` | Format of the notated music |
-| `384a` | Musical key |
-| `382abdenprst` | Medium of performance |
-| `346ab3` | Video file characteristics |
-| `347abcdef3` | Digital file characteristics |
+| MARC fields | description | label |
+| --- | --- | --- |
+| `300abcefg3:340abcdefhijkmno` | Physical description and medium | Physical Description |
+| `380a` | Form of the work, e.g. Play | Form of work |
+| `310ab:321ab` | Current publication frequency & former publication frequency | Publication Frequency |
+| `385ma` | characteristics of the audience | Audience |
+| `306a` | Duration (this field will be one or more NNNNNN and should be interpreted to HH:MM:SS or even a textual way of reading it) | Duration |
+| `344abcdefgh` | sound characteristics (all kinds of info about the sound quality) | Sound Characteristics |
+| `383abcde` | Numeric designation of musical work, opus numbers, etc. | Musical Work Number |
+| `348a` | Format of the notated music | Music Format |
+| `384a` | Musical key |  |
+| `382abdenprst` | Medium of performance |  |
+| `346ab3` | Video file characteristics |  |
+| `347abcdef3` | Digital file characteristics |  |
 
 ## Display
 
