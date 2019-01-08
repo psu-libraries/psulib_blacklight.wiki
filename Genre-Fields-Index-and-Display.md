@@ -18,14 +18,24 @@ To create a sidebar facet labeled "Genre," we will want to index the following f
 
 ```650|*0|v
 655|*0|a
-655|*7|a IF subfield 2 == lcgft OR fast```
+655|*7|a IF subfield 2 == lcgft OR fast
+```
 
 ## Genre Search
 
 We will want to index the full genre content of fields for search (to be included in keyword searching, possibly in an advanced field, but not MVP. For 650, we'll still just stick with LC. Genre is only in subfield v so this doesn't change. We will index all second indicator 7s.
 
-```650|*0|v
+```
+650|*0|v
 655|*0|abcvxyz
-655|*7|abcvxyz```
+655|*7|abcvxyz
+```
 
 ## Genre Display
+
+When we display genres, we'll want to display the full version of only our preferred genres (i.e. limiting based on the values of subfield 2 in 655|*7). This should link to a search, which might operate just on the indexed genre search (our index will include MORE than what's displayed, but should include every value which is displayed). We're leaving the 650v out of display because it will be displayed in Subject.
+
+```
+655|*0|abcvxyz
+655|*7|abcvxyz IF subfield 2 == lcgft OR fast
+```
