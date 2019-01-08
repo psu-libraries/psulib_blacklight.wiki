@@ -17,6 +17,7 @@
    *  [Publication and Edition Fields](https://github.com/psu-libraries/psulib_blacklight/wiki/Publication-Info-Fields-Index-and-Display)
    *  [Material Characteristics Fields](https://github.com/psu-libraries/psulib_blacklight/wiki/Material-Characteristics-Fields)
    *  [Subject Fields](https://github.com/psu-libraries/psulib_blacklight/wiki/Subject-Fields-Index-and-Display)
+   *  [Genre Fields](https://github.com/psu-libraries/psulib_blacklight/wiki/Genre-Fields-Index-and-Display)
    *  [Note Fields](https://github.com/psu-libraries/psulib_blacklight/wiki/Note-Fields-Index-and-Display)
    *  [Linking Serials Fields](https://github.com/psu-libraries/psulib_blacklight/wiki/Linking-Serials-Fields-\(Title,-Previous,-and-Successive-Publications\))
    *  [Indexing, Displaying, and Linking Bound-Withs](https://github.com/psu-libraries/psulib_blacklight/wiki/Exporting-and-Displaying-Bound-With-in-Linked-Notes)
