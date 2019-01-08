@@ -16,7 +16,8 @@ Genres may come from a variety of vocabularies. For the purposes of faceting and
 
 To create a sidebar facet labeled "Genre," we will want to index the following fields, with accompanying conditional. This will parallel our Subject sidebar in many ways, but not overlap.
 
-```650|*0|v
+```
+650|*0|v
 655|*0|a
 655|*7|a IF subfield 2 == lcgft OR fast
 ```
