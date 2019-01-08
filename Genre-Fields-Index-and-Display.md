@@ -14,8 +14,18 @@ Genres may come from a variety of vocabularies. For the purposes of faceting and
 
 ## Genre Faceting
 
+To create a sidebar facet labeled "Genre," we will want to index the following fields, with accompanying conditional. This will parallel our Subject sidebar in many ways, but not overlap.
 
+```650|*0|v
+655|*0|a
+655|*7|a IF subfield 2 == lcgft OR fast```
 
 ## Genre Search
+
+We will want to index the full genre content of fields for search (to be included in keyword searching, possibly in an advanced field, but not MVP. For 650, we'll still just stick with LC. Genre is only in subfield v so this doesn't change. We will index all second indicator 7s.
+
+```650|*0|v
+655|*0|abcvxyz
+655|*7|abcvxyz```
 
 ## Genre Display
