@@ -42,7 +42,11 @@ You could just use `yarn` too, which does the same thing as `yarn install`. Yarn
 
 1.  `$ rails s`
 1.  `$ bin/webpack-dev-server` (does live code reloading, nice!)
-1.  `$ bundle exec solr_wrapper`
+1.  `$ bundle exec rails docker:up`
+
+or just run  
+
+`$ bundle exec foreman start -f Procfile.dev`
 
 ## What goes where
 
