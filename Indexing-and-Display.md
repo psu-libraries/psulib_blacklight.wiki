@@ -26,6 +26,10 @@ Entirely for display at this point, [fields about the characteristics of materia
 
 Subjects are a complex area to tackle. We will [need to index them in several different ways for search and display](https://github.com/psu-libraries/psulib_blacklight/wiki/Subject-Fields-Index-and-Display).
 
+# Genre Fields
+
+We will be [indexing genres](https://github.com/psu-libraries/psulib_blacklight/wiki/Genre-Fields-Index-and-Display) in slightly different ways for item display, faceting, and search. Page lays it out.
+
 # Note Fields
 
 Many possible note fields exist. This page provides a detailed look into [how we'll index/display notes](https://github.com/psu-libraries/psulib_blacklight/wiki/Note-Fields-Index-and-Display)
