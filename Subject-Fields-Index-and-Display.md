@@ -49,6 +49,9 @@ Eventually, we will need to be able to supply some kind of "browse subjects." Th
 
 so that if one clicks on `Aesthetics--History`, one finds oneself on a browse page which includes the term above/below. One can then navigate forward and backward through all indexed subjects. This is not MVP 1. However, whatever we can do now to index that would be helpful. Of note, unlike linked subjects in display, browse uses exact matches to only the terms using the record. An entry with `Aesthetics--History` would _only_ show up under `Aesthetics--History`, not also `Aesthetics` so we don't have to worry about parsing those down.
 
+## Subject Facet
+`650|*0|aa:650|*0|x:650|*1|aa650|*1|x:651|*0|a651|*0|x:600abcdtq:610abt:610x:611abt:611x`
+
 ## Subject Display
 
 Subjects are grouped under the overall label `Subject` and then ordered in display as follows:
