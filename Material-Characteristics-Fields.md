@@ -8,7 +8,7 @@ The `300` fields describe the physical characteristics, intellectual characteris
 | MARC fields | description | label | Multivalued? |
 | --- | --- | --- | --- |
 | `300abcefg3:340abcdefhijkmno` | Physical description and medium | Physical Description | Yes |
-| `380a` | Form of the work, e.g. Play | Form of work | No |
+| `380a` | Form of the work, e.g. Play | Form of work | Yes |
 | `310ab:321ab` | Current publication frequency & former publication frequency | Publication Frequency | Yes |
 | `385ma` | characteristics of the audience | Audience | Yes |
 | `306a` | Duration (this field will be one or more NNNNNN and should be interpreted to HH:MM:SS or even a textual way of reading it) | Duration | Yes |
