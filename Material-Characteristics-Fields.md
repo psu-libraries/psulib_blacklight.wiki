@@ -18,7 +18,7 @@ The `300` fields describe the physical characteristics, intellectual characteris
 | `384a` | Musical key |  | No |
 | `382abdenprst` | Medium of performance |  | No |
 | `346ab3` | Video file characteristics |  | No |
-| `347abcdef3` | Digital file characteristics |  | No |
+| `347abcdef3` | Digital file characteristics |  | Yes |
 
 ## Display
 
