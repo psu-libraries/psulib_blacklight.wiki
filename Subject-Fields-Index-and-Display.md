@@ -16,8 +16,8 @@ Of note, while indicators do mean things on each field, they're listed as n/a be
 | --- | --- | --- | --- |
 | 600 | n/a | abcdfklmnopqrtvxyz | person's name as a subject, e.g. a book _about_ Assata Shakur vs. _by_ Assata Shakur |
 | 610 | n/a | abfklmnoprstvxyz | corporate name as a subject |
-| 611 | n/a | 611abcdefgklnpqstvxyz | meeting name as a subject |
-| 630 | n/a | 630adfgklmnoprstvxyz | uniform title as a subject |
+| 611 | n/a | abcdefgklnpqstvxyz | meeting name as a subject |
+| 630 | n/a | adfgklmnoprstvxyz | uniform title as a subject |
 | 647 | n/a | acdgvxyz | named event, e.g. Eruption of Mount St. Helen's (not its actual name) |
 | 648 | n/a | avxyz | chronological term as a subject |
 | 650 | \*0 | abcdvxyz | Library of Congress subject heading |
