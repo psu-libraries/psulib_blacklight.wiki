@@ -51,7 +51,7 @@ so that if one clicks on `Aesthetics--History`, one finds oneself on a browse pa
 
 ## Subject Facet
 * Subject  
-`650|*0|aa:650|*0|x:650|*1|aa650|*1|x:651|*0|a651|*0|x:600abcdtq:610abt:610x:611abt:611x`
+`650|*0|aa:650|*0|x:650|*1|aa:650|*1|x:651|*0|a:651|*0|x:600abcdtq:610abt:610x:611abt:611x`
 
 ## Subject Display
 
