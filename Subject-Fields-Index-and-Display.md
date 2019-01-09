@@ -4,9 +4,9 @@ Subjects are a complex problem because they come from a variety of sources, may 
   * When someone keyword searches a term which appears in a subject, records with that subject will appear.
   * Subject-field specific searches full or partial match. e.g. `Quilt` in subject search field would return records with `Quiltmakers` _and_ those with `NAMES Project AIDS Memorial Quilt` (and others). On the other hand a subject search of `African American quiltmakers` would return only records which had all those words in subject, hence just ones with subject `African American quiltmakers`.
 * Displaying subjects: 
-  * Subjects are displayed with dashes "--" including subfields v, x, y, and z, e.g. `a| Aesthetics x| History`. becomes `Aesthetics--History` (logistical note, in Blacklight this works out as one em-dash)
-  * Subjects are linked to a search for that subject. Behavior similar to Princeton where one can click `History` in the above example to see all `Aesthetics--History` and `Aesthetics` to see just `Aesthetics.` Each subsection links to progressively smaller search.
-  * Clicking on a subject in display would take the user to the exact search for that subject (faceted search w/o sidebar facet display might work here?).
+  * Subjects are displayed with an em dash "—" including subfields v, x, y, and z, e.g. `a| Aesthetics x| History`. becomes `Aesthetics—History`.
+  * Subjects are linked to a search for that subject. Behavior similar to Princeton where one can click `History` in the above example to see all `Aesthetics—History` and `Aesthetics` to see just `Aesthetics.` Each subsection links to progressively smaller search.
+  * Clicking on a subject in display would take the user to the exact search for that subject (faceted search w/o sidebar facet display).
 
 ## Subject Fields
 
@@ -38,16 +38,21 @@ Fields to be used in subject search:
 
 Depending on user feedback, we may create limited options in Advanced search for searching by: LCSH, MeSH, Ag, and possibly Children's headings individually. Use cases would be that LCSH are the core canonical subjects for most resources, MeSH would help the medical librarians narrow down their resources, Ag would support our various ag resources, and children's headings have a completely different focus and would assist the education librarians. That said, we'll start with full Subject search and see how people find it.
 
+## Subject Fields for Keyword Search
+*  Primary Subject
+    * `subject_tsim` - `600#{ATOU}:610#{ATOU}:611#{ATOU}:630#{ATOU}:650abcde:651ae:653a:654abcde:655abc`
+*  Additional Subject 
+    * `subject_addl_tsim` - `600vwxyz:610vwxyz:611vwxyz:630vwxyz:650vwxyz:651vwxyz:654vwxyz:655vwxyz`
 
 ## Subject Browse
 
 Eventually, we will need to be able to supply some kind of "browse subjects." This is different than searching by subject, as it lists linked subjects in alphabetical order. e.g.:
 
 - Aesthetics
-- Aesthetics--History
-- Aesthetics--History--20th century
+- Aesthetics—History
+- Aesthetics—History—20th century
 
-so that if one clicks on `Aesthetics--History`, one finds oneself on a browse page which includes the term above/below. One can then navigate forward and backward through all indexed subjects. This is not MVP 1. However, whatever we can do now to index that would be helpful. Of note, unlike linked subjects in display, browse uses exact matches to only the terms using the record. An entry with `Aesthetics--History` would _only_ show up under `Aesthetics--History`, not also `Aesthetics` so we don't have to worry about parsing those down.
+so that if one clicks on `Aesthetics—History`, one finds oneself on a browse page which includes the term above/below. One can then navigate forward and backward through all indexed subjects. This is not MVP 1. However, whatever we can do now to index that would be helpful. Of note, unlike linked subjects in display, browse uses exact matches to only the terms using the record. An entry with `Aesthetics—History` would _only_ show up under `Aesthetics—History`, not also `Aesthetics` so we don't have to worry about parsing those down.
 
 ## Subject Facet
 * Subject  
@@ -62,4 +67,4 @@ Subjects are grouped under the overall label `Subject` and then ordered in displ
 * LC Children's display: `650|*1|abcdvxyz`
 * Other subjects display: `650|*3|abcdvxyz:650|*6|abcdvxyz:650|*7|abcdvxyz:600abcdfklmnopqrtvxyz:610abfklmnoprstvxyz:611abcdefgklnpqstvxyz:630adfgklmnoprstvxyz:647acdgvxyz:648avxyz:651avxyz`
 
-Subjects are indexed as text with a `--` separator replacing v, x, y, and z and creates a hierarchical split for links to search where clicking on `History` in `Aesthetics--History` takes you to a search for the full term but `Aesthetics` is just linked to Aesthetics.
+Subjects are indexed as text with a `—` separator replacing v, x, y, and z and creates a hierarchical split for links to search where clicking on `History` in `Aesthetics—History` takes you to a search for the full term but `Aesthetics` is just linked to Aesthetics.
