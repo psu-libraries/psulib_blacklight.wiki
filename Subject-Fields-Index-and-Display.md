@@ -39,9 +39,11 @@ Fields to be used in subject search:
 Depending on user feedback, we may create limited options in Advanced search for searching by: LCSH, MeSH, Ag, and possibly Children's headings individually. Use cases would be that LCSH are the core canonical subjects for most resources, MeSH would help the medical librarians narrow down their resources, Ag would support our various ag resources, and children's headings have a completely different focus and would assist the education librarians. That said, we'll start with full Subject search and see how people find it.
 
 ## Subject Fields for Keyword Search
-*  Primary Subject
+
+*  Primary Subjects
     * `subject_tsim` - `600#{ATOU}:610#{ATOU}:611#{ATOU}:630#{ATOU}:650abcde:651ae:653a:654abcde:655abc`
-*  Additional Subject 
+
+*  Additional Subjects
     * `subject_addl_tsim` - `600vwxyz:610vwxyz:611vwxyz:630vwxyz:650vwxyz:651vwxyz:654vwxyz:655vwxyz`
 
 ## Subject Browse
