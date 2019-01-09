@@ -16,7 +16,7 @@ The `300` fields describe the physical characteristics, intellectual characteris
 | `383abcde` | Numeric designation of musical work, opus numbers, etc. | Musical Work Number | No |
 | `348a` | Format of the notated music | Music Format | No |
 | `384a` | Musical key |  | No |
-| `382abdenprst` | Medium of performance |  | No |
+| `382abdenprst` | Medium of performance |  | Yes |
 | `346ab3` | Video file characteristics |  | No |
 | `347abcdef3` | Digital file characteristics |  | Yes |
 
