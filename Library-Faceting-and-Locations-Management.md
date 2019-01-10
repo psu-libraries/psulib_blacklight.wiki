@@ -27,7 +27,11 @@ Right now, we have far more Locations than are actually practical to display. Be
 
 Kinds of locations which people have responded to say they use:
 
-* Niche locations like Education Library Kits [_question_: shouldn't this be a format or some other thing?]
+* Niche locations like Education Library Kits [_question_: shouldn't this be a format or some other thing?] [_answer_: this particular one may be but it's a kind of location which may not always be kit? e.g. a microscope. it's very similar to Sanborn below]
 * Locations as collections, SCL and Archives (and special collections at other campuses)
 * Leisure reading collections at locations
 * Specialized maps stuff, e.g. Sanborn collection
+
+### Library Groups
+
+These exist in The Cat but we may not do much with them here. However, they may be useful for hierarchical display or for powering something like turning on the annex search.
