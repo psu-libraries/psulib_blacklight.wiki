@@ -1,4 +1,4 @@
-# Definitions
+## Definitions
 
 **Library**: Libraries are the higher-level library, whether Arts & Humanities (located within Pattee) or Pattee generally or campus such as Berks. [_requesting clarity on this_: libraries are all branch and subject libraries plus the buildings of Pattee and Paterno?]
 
@@ -6,14 +6,16 @@
 
 **Library Group**: There are also library groups, such as all UP libraries, or libraries + Annex (see below).
 
-# Libraries
+## How to handle these in Blacklight
+
+### Libraries
 
 * Limit search to Library in sidebar facets
 * Search by Library in Advanced Search
 
 Note: in the current catalog, faceting to library includes Annex materials. Ruth should talk to librarians and access services about usage and figure out how we want to integrate it. As product owner, Ruth is 100% against including without some kind of indicator/way to turn it off, but this could be an autochecked "Annex" box which users can uncheck to turn off.
 
-# Locations
+### Locations
 
 * Search by Location in Advanced Search
 
@@ -26,9 +28,9 @@ Kinds of locations which people have responded to say they use:
 * Leisure reading collections at locations
 * Specialized maps stuff, e.g. Sanborn collection
 
-# Data Sources
+### Data Sources
 
 From each item:
 
-949m - library code
-949l - location code
+`949m` - library code
+`949l` - location code
