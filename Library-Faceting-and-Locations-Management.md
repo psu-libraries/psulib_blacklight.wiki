@@ -10,6 +10,8 @@
 
 ### Libraries
 
+`949m` - library code  
+
 * Limit search to Library in sidebar facets
 * Search by Library in Advanced Search
 
@@ -19,6 +21,8 @@ Note: in the current catalog, faceting to library includes Annex materials. Ruth
 
 * Search by Location in Advanced Search
 
+`949l` - location code  
+
 Right now, we have far more Locations than are actually practical to display. Because Locations are added frequently, we will want to use an _Exclude_ list for this vs. an include list. Exclude things like LOST-FIX, general stacks, etc. 
 
 Kinds of locations which people have responded to say they use:
@@ -27,10 +31,3 @@ Kinds of locations which people have responded to say they use:
 * Locations as collections, SCL and Archives (and special collections at other campuses)
 * Leisure reading collections at locations
 * Specialized maps stuff, e.g. Sanborn collection
-
-### Data Sources
-
-From each item:
-
-`949m` - library code  
-`949l` - location code  
