@@ -23,7 +23,7 @@ Right now, we have far more Locations than are actually practical to display. Be
 
 Kinds of locations which people have responded to say they use:
 
-* Niche locations like Education Library Kits
+* Niche locations like Education Library Kits [_question_: shouldn't this be a format or some other thing?]
 * Locations as collections, SCL and Archives (and special collections at other campuses)
 * Leisure reading collections at locations
 * Specialized maps stuff, e.g. Sanborn collection
@@ -32,5 +32,5 @@ Kinds of locations which people have responded to say they use:
 
 From each item:
 
-`949m` - library code
-`949l` - location code
+`949m` - library code  
+`949l` - location code  
