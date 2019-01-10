@@ -1,6 +1,6 @@
 ## Definitions
 
-**Library**: Libraries are the higher-level library, whether Arts & Humanities (located within Pattee) or Pattee generally or campus such as Berks. [_requesting clarity on this_: libraries are all branch and subject libraries plus the buildings of Pattee and Paterno?]
+**Library**: Libraries are the higher-level library, whether Arts & Humanities (located within Pattee) or Pattee generally (not including the libraries it contains, but things like Pattee 3 Stacks) or campus such as Berks. Groupings of libraries are below.
 
 **Location**: Locations are very specific and may be a floor, a particular shelf, a collection, a drawer, or an administrative code like LOST-FIX.
 
