@@ -7,16 +7,16 @@ The `300` fields describe the physical characteristics, intellectual characteris
 
 | MARC fields | description | label | Multivalued? |
 | --- | --- | --- | --- |
-| `300abcefg3:340abcdefhijkmno` | Physical description and medium | Physical Description | Yes |
+| `300abcefg3:340abcdefhijkmno3` | Physical description and medium | Physical Description | Yes |
 | `380a` | Form of the work, e.g. Play | Form of work | Yes |
 | `310ab:321ab` | Current publication frequency & former publication frequency | Publication Frequency | Yes |
-| `385ma` | characteristics of the audience | Audience | Yes |
+| `385ma3` | characteristics of the audience | Audience | Yes |
 | `306a` | Duration (this field will be one or more NNNNNN and should be interpreted to HH:MM:SS or even a textual way of reading it) | Duration | Yes |
-| `344abcdefgh` | sound characteristics (all kinds of info about the sound quality) | Sound Characteristics | Yes |
+| `344abcdefgh3` | sound characteristics (all kinds of info about the sound quality) | Sound Characteristics | Yes |
 | `383abcde` | Numeric designation of musical work, opus numbers, etc. | Musical Work Number | Yes |
-| `348a` | Format of the notated music | Music Format | Yes |
-| `384a` | Musical key |  | Yes |
-| `382abdenprst` | Medium of performance |  | Yes |
+| `348a3` | Format of the notated music | Music Format | Yes |
+| `384a3` | Musical key |  | Yes |
+| `382abdenprst3` | Medium of performance |  | Yes |
 | `346ab3` | Video file characteristics |  | Yes |
 | `347abcdef3` | Digital file characteristics |  | Yes |
 
