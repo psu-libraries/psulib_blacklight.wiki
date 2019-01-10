@@ -26,6 +26,10 @@ Of note, while indicators do mean things on each field, they're listed as n/a be
 | 650 | \*3 | abcdvxyz | National Agricultural Library subject |
 | 650 | \*7 | abcdvxyz | Other subject, with source specified in subfield 2 |
 | 651 | n/a | avxyz | geographical name as a subject |
+| 653 | n/a | a | uncontrolled index term (index only) |
+| 654 | n/a | abvyz | topical subject from a faceted vocab (index only) |
+
+for 655, see [Genres](https://github.com/psu-libraries/psulib_blacklight/wiki/Genre-Fields-Index-and-Display).
 
 Depending on data quality, we may end up making decisions to either include or exclude certain 650|*7| fields depending on their subfield 2.
 
@@ -41,10 +45,10 @@ Depending on user feedback, we may create limited options in Advanced search for
 ## Subject Fields for Keyword Search
 
 *  Primary Subjects
-    * `subject_tsim` - `600#{ATOU}:610#{ATOU}:611#{ATOU}:630#{ATOU}:650abcde:651ae:653a:654abcde:655abc`
+    * `subject_tsim` - `600abcdfklmnopqrtvxyz:610abfklmnoprstvxyz:611abcdefgklnpqstvxyz:630adfgklmnoprstvxyz:647acdg:648a:650abcd:651a:653a:654ab`
 
 *  Additional Subjects
-    * `subject_addl_tsim` - `600vwxyz:610vwxyz:611vwxyz:630vwxyz:650vwxyz:651vwxyz:654vwxyz:655vwxyz`
+    * `subject_addl_tsim` - `600vxyz:610vxyz:611vxyz:630vxyz:647vxyz:648vxyz:650vxyz:651vxyz:654vyz`
 
 ## Subject Browse
 
