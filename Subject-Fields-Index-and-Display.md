@@ -2,7 +2,7 @@ Subjects are a complex problem because they come from a variety of sources, may 
 
 * Searching subjects: 
   * When someone keyword searches a term which appears in a subject, records with that subject will appear.
-  * Subject-field specific searches full or partial match. e.g. `Quilt` in subject search field would return records with `Quiltmakers` _and_ those with `NAMES Project AIDS Memorial Quilt` (and others). On the other hand a subject search of `African American quiltmakers` would return only records which had all those words in subject, hence just ones with subject `African American quiltmakers`.
+  * Subject-field searches return results with both a full or partial match. e.g. `Quilt` in subject search field would return records with `Quiltmakers` _and_ those with `NAMES Project AIDS Memorial Quilt` (and others). On the other hand a subject search of `African American quiltmakers` would return only records which had all those words in subject, hence just ones with subject `African American quiltmakers`.
 * Displaying subjects: 
   * Subjects are displayed with an em dash "—" including subfields v, x, y, and z, e.g. `a| Aesthetics x| History`. becomes `Aesthetics—History`.
   * Subjects are linked to a search for that subject. Behavior similar to Princeton where one can click `History` in the above example to see all `Aesthetics—History` and `Aesthetics` to see just `Aesthetics.` Each subsection links to progressively smaller search.
