@@ -50,7 +50,7 @@ Depending on user feedback, we may create limited options in Advanced search for
 *  Additional Subjects
     * `subject_addl_tsim` - `600vxyz:610vxyz:611vxyz:630vxyz:647vxyz:648vxyz:650vxyz:651vxyz:654vyz`
 
-## Subject Browse
+## Subject Browse (post Initial Release)
 
 Eventually, we will need to be able to supply some kind of "browse subjects." This is different than searching by subject, as it lists linked subjects in alphabetical order. e.g.:
 
