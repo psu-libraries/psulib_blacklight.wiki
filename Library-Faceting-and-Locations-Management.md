@@ -8,12 +8,29 @@
 
 ## How to handle these in Blacklight
 
-### Libraries
+We will follow the model of IU Cat in breaking things apart by Campus and by Library. e.g. https://iucat.iu.edu/?f%5Blibrary_group%5D%5B%5D=Bloomington&q=&search_field=all_field however we will not use prefixes/suffixes. The 949m library code will power both of them. Campuses will consist of University Park, all commonwealth campuses, Hershey, and Dickinson. Libraries will be all university park libraries, Penn State Law, and the general Pattee stacks (AFAIK Paterno has no general stacks and thus will not appear).
+
+Annex: We need to be able to either search in the Annex OR add Annexed results to our search. Initial plan is to put it in the campus section, since both Campus and Library will use OR faceting vs. AND. Therefore, one should always be able to add "or the Annex." This will likely require more user testing as we move forward.
+
+**Campus:**
+- [Annex? either checkbox or field]
+- UP
+- Commonwealth List
+- Hershey
+- Dickinson
+
+**Library:**
+
+- (use list here University Park Libraries) https://libraries.psu.edu/about/libraries update stuff like microforms and - whatnot (NOT NEWS)
+- Pattee Stacks
+- Penn State Law
+
+### Indexing Libraries
 
 `949m` - library code  
 
-* Limit search to Library in sidebar facets
-* Search by Library in Advanced Search
+* Limit search to Campus or Library in sidebar facets
+* Search by Campus or Library in Advanced Search
 
 Note: in the current catalog, faceting to library includes Annex materials. Ruth should talk to librarians and access services about usage and figure out how we want to integrate it. As product owner, Ruth is 100% against including without some kind of indicator/way to turn it off, but this could be an autochecked "Annex" box which users can uncheck to turn off.
 
