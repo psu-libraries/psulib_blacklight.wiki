@@ -29,40 +29,36 @@ Of note, while indicators do mean things on each field, they're listed as n/a be
 | 653 | n/a | a | uncontrolled index term (index only) |
 | 654 | n/a | abvyz | topical subject from a faceted vocab (index only) |
 
-for 655, see [Genres](https://github.com/psu-libraries/psulib_blacklight/wiki/Genre-Fields-Index-and-Display).
-
-Depending on data quality, we may end up making decisions to either include or exclude certain 650|*7| fields depending on their subfield 2.
+- All subject fields listed above should be used in search
+- All indexed subject fields should be included in a Subject search on both the main search dropdown (See ) and Advanced search page. (See )
+- For 655, see [Genres](https://github.com/psu-libraries/psulib_blacklight/wiki/Genre-Fields-Index-and-Display).
+- Depending on data quality, we may end up making decisions to either include or exclude certain `650|*7|` fields depending on their subfield 2.
 
 ## Subject Search
 
-Fields to be used in subject search:
-
-- All subject fields listed above should be used in search
-- All indexed subject fields should be included in a Subject search on both the main search dropdown and Advanced search page.
-
-Depending on user feedback, we may create limited options in Advanced search for searching by: LCSH, MeSH, Ag, and possibly Children's headings individually. Use cases would be that LCSH are the core canonical subjects for most resources, MeSH would help the medical librarians narrow down their resources, Ag would support our various ag resources, and children's headings have a completely different focus and would assist the education librarians. That said, we'll start with full Subject search and see how people find it.
+* Unstemmed Subject Facet 
+  * `subject_topic_unstem_search`
+* Unstemmed Primary Subjects
+  * `subject_unstem_search`
+* Primary Subjects 
+  * `subject_tsim` - `600abcdfklmnopqrtvxyz:610abfklmnoprstvxyz:611abcdefgklnpqstvxyz:630adfgklmnoprstvxyz:647acdg:648a:650abcd:651a:653a:654ab`
+* Subject Facet 
+  `subject_topic_facet_ssim` - `650|*0|aa:650|*0|x:650|*1|aa:650|*1|x:651|*0|a:651|*0|x:600abcdtq:610abt:610x:611abt:611x`
+* Unstemmed Additional Subjects
+  * `subject_addl_unstem_search`
+* Additional Subjects
+  * `subject_addl_tsim` - `600vxyz:610vxyz:611vxyz:630vxyz:647vxyz:648vxyz:650vxyz:651vxyz:654vyz`
 
 ## Subject Fields for Keyword Search
 
-*  Primary Subjects
-    * `subject_tsim` - `600abcdfklmnopqrtvxyz:610abfklmnoprstvxyz:611abcdefgklnpqstvxyz:630adfgklmnoprstvxyz:647acdg:648a:650abcd:651a:653a:654ab`
+Same fields and mapping with Subject Search.
 
-*  Additional Subjects
-    * `subject_addl_tsim` - `600vxyz:610vxyz:611vxyz:630vxyz:647vxyz:648vxyz:650vxyz:651vxyz:654vyz`
+## Subjects in Advanced Search
 
-## Subject Browse (post Initial Release)
-
-Eventually, we will need to be able to supply some kind of "browse subjects." This is different than searching by subject, as it lists linked subjects in alphabetical order. e.g.:
-
-- Aesthetics
-- Aesthetics—History
-- Aesthetics—History—20th century
-
-so that if one clicks on `Aesthetics—History`, one finds oneself on a browse page which includes the term above/below. One can then navigate forward and backward through all indexed subjects. This is not MVP 1. However, whatever we can do now to index that would be helpful. Of note, unlike linked subjects in display, browse uses exact matches to only the terms using the record. An entry with `Aesthetics—History` would _only_ show up under `Aesthetics—History`, not also `Aesthetics` so we don't have to worry about parsing those down.
+Depending on user feedback, we may create limited options in Advanced search for searching by: LCSH, MeSH, Ag, and possibly Children's headings individually. Use cases would be that LCSH are the core canonical subjects for most resources, MeSH would help the medical librarians narrow down their resources, Ag would support our various ag resources, and children's headings have a completely different focus and would assist the education librarians. That said, we'll start with full Subject search and see how people find it.
 
 ## Subject Facet
-* Subject  
-`650|*0|aa:650|*0|x:650|*1|aa:650|*1|x:651|*0|a:651|*0|x:600abcdtq:610abt:610x:611abt:611x`
+* Subject -  `650|*0|aa:650|*0|x:650|*1|aa:650|*1|x:651|*0|a:651|*0|x:600abcdtq:610abt:610x:611abt:611x`
 
 ## Subject Display
 
@@ -74,3 +70,13 @@ Subjects are grouped under the overall label `Subject` and then ordered in displ
 * Other subjects display: `650|*3|abcdvxyz:650|*6|abcdvxyz:650|*7|abcdvxyz:600abcdfklmnopqrtvxyz:610abfklmnoprstvxyz:611abcdefgklnpqstvxyz:630adfgklmnoprstvxyz:647acdgvxyz:648avxyz:651avxyz`
 
 Subjects are indexed as text with a `—` separator replacing v, x, y, and z and creates a hierarchical split for links to search where clicking on `History` in `Aesthetics—History` takes you to a search for the full term but `Aesthetics` is just linked to Aesthetics.
+
+## Subject Browse (post Initial Release)
+
+Eventually, we will need to be able to supply some kind of "browse subjects." This is different than searching by subject, as it lists linked subjects in alphabetical order. e.g.:
+
+- Aesthetics
+- Aesthetics—History
+- Aesthetics—History—20th century
+
+so that if one clicks on `Aesthetics—History`, one finds oneself on a browse page which includes the term above/below. One can then navigate forward and backward through all indexed subjects. This is not MVP 1. However, whatever we can do now to index that would be helpful. Of note, unlike linked subjects in display, browse uses exact matches to only the terms using the record. An entry with `Aesthetics—History` would _only_ show up under `Aesthetics—History`, not also `Aesthetics` so we don't have to worry about parsing those down.
