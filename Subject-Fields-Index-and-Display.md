@@ -30,7 +30,7 @@ Of note, while indicators do mean things on each field, they're listed as n/a be
 | 654 | n/a | abvyz | topical subject from a faceted vocab (index only) |
 
 - All subject fields listed above should be used in search
-- All indexed subject fields should be included in a Subject search on both the main search dropdown (See ) and Advanced search page. (See )
+- All indexed subject fields should be included in a Subject search on both the main search dropdown (See [Subject Fields for Keyword Search](https://github.com/psu-libraries/psulib_blacklight/wiki/Subject-Fields-Index-and-Display#subject-fields-for-keyword-search)) and Advanced search page. (See [Subjects in Advanced Search]())
 - For 655, see [Genres](https://github.com/psu-libraries/psulib_blacklight/wiki/Genre-Fields-Index-and-Display).
 - Depending on data quality, we may end up making decisions to either include or exclude certain `650|*7|` fields depending on their subfield 2.
 
@@ -58,7 +58,7 @@ Same fields and mappings with [Subject Search](https://github.com/psu-libraries/
 Depending on user feedback, we may create limited options in Advanced search for searching by: LCSH, MeSH, Ag, and possibly Children's headings individually. Use cases would be that LCSH are the core canonical subjects for most resources, MeSH would help the medical librarians narrow down their resources, Ag would support our various ag resources, and children's headings have a completely different focus and would assist the education librarians. That said, we'll start with full Subject search and see how people find it.
 
 ## Subject Facet
-* Subject -  `650|*0|aa:650|*0|x:650|*1|aa:650|*1|x:651|*0|a:651|*0|x:600abcdtq:610abt:610x:611abt:611x`
+* Subject - `650|*0|aa:650|*0|x:650|*1|aa:650|*1|x:651|*0|a:651|*0|x:600abcdtq:610abt:610x:611abt:611x`
 
 ## Subject Display
 
