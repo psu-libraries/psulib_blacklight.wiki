@@ -27,7 +27,7 @@ We index the full genre content of fields for search (to be included in keyword 
 
 For sidebar facet labeled `Genre`, we index the following fields, with accompanying conditional. This will parallel our Subject sidebar facet in many ways, but not overlap.
 
-* Genres - `genre_facet_ssim` 
+* Genre - `genre_facet_ssim` 
   ```
   650|*0|v
   655|*0|a
@@ -38,7 +38,7 @@ For sidebar facet labeled `Genre`, we index the following fields, with accompany
 
 We display the full version of only our preferred genres (i.e. limiting based on the values of subfield 2 in `655|*7`). This should link to a search, which might operate just on the indexed genre search (our index includes MORE than what's displayed, but should include every value which is displayed). We're leaving the 650v out of display because it will be displayed in Subjects.
 
-* Genre - `genre_display_ssim` 
+* Genre(s) - `genre_display_ssim` 
   ```
   655|*0|abcvxyz
   655|*7|abcvxyz IF subfield 2 == lcgft OR fast
