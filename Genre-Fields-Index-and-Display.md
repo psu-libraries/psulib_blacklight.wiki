@@ -10,7 +10,7 @@ Genres may come from a variety of vocabularies. For the purposes of faceting and
 | 655 | \*0 | a | Main genre field, subfield a is primary field. Indicator 2 with value of 0 means it comes from Library of Congress controlled list. To be used for faceting. |
 | 655 | \*0 | abcvxyz | Main genre field. Indicator 2 with value of 0 means it comes from Library of Congress controlled list. All subfields to be used for display and for search indexing. |
 | 655 | \*7 | a | Main genre field, subfield a is primary field. Indicator 2 with value of 7 means it comes from another list. We will want to restrict which of these we use so we don't end up with a wide variety of values and duplication. Use subfield 2 to distinguish. To be used for faceting. |
-| 655 | \*7 | abcvxyz | Main genre field, all subfields. Indicator 2 with value of 7 means it comes from another list. We will want to restrict sources for display (using the values from subfield 2) but not from indexing. |
+| 655 | \*7 | abcvxyz | Main genre field, all subfields. Indicator 2 with value of 7 means it comes from another list. We will want to restrict sources for display (using the values from subfield 2) but not for indexing. |
 
 ## Genre Fields for Keyword Search
 
