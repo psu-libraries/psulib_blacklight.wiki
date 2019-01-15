@@ -30,7 +30,7 @@ Of note, while indicators do mean things on each field, they're listed as n/a be
 | 654 | n/a | abvyz | topical subject from a faceted vocab (index only) |
 
 - All subject fields listed above should be used in search
-- All indexed subject fields should be included in a Subject search on both the main search dropdown (See [Subject Fields for Keyword Search](https://github.com/psu-libraries/psulib_blacklight/wiki/Subject-Fields-Index-and-Display#subject-fields-for-keyword-search)) and Advanced search page. (See [Subjects in Advanced Search]())
+- All indexed subject fields should be included in a Subject search on both the main search dropdown (See [Subject Fields for Keyword Search](https://github.com/psu-libraries/psulib_blacklight/wiki/Subject-Fields-Index-and-Display#subject-fields-for-keyword-search)) and Advanced search page. (See [Subjects in Advanced Search](https://github.com/psu-libraries/psulib_blacklight/wiki/Subject-Fields-Index-and-Display#subjects-in-advanced-search))
 - For 655, see [Genres](https://github.com/psu-libraries/psulib_blacklight/wiki/Genre-Fields-Index-and-Display).
 - Depending on data quality, we may end up making decisions to either include or exclude certain `650|*7|` fields depending on their subfield 2.
 
