@@ -51,7 +51,7 @@ Of note, while indicators do mean things on each field, they're listed as n/a be
 
 ## Subject Fields for Keyword Search
 
-Same fields and mapping with Subject Search.
+Same fields and mappings with [Subject Search](https://github.com/psu-libraries/psulib_blacklight/wiki/Subject-Fields-Index-and-Display#subject-search).
 
 ## Subjects in Advanced Search
 
