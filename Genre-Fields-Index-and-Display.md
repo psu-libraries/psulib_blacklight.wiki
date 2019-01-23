@@ -47,7 +47,7 @@ We index the full genre content of fields for search (to be included in keyword 
 
 We display the full version of only our preferred genres (i.e. limiting based on the values of subfield 2 in `655|*7`). This should link using the genre full facet. We're leaving the 650v out of display because it will be displayed in Subjects.
 
-* `Genre(s)` - `genre_display_ssim` 
+ `Genre(s)` - `genre_display_ssim` 
   ```
   655|*0|abcvxyz
   655|*7|abcvxyz IF subfield 2 == lcgft OR fast
