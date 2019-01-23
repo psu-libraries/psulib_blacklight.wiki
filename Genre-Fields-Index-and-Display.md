@@ -36,7 +36,7 @@ We index the full genre content of fields for search (to be included in keyword 
 
 * For genre links, we index the following fields. This facet is not displayed on the sidebar but only used for genre links 
  
- `genre_full_facet_ssim` 
+  `genre_full_facet_ssim` 
   ```
   650|*0|v
   655|*0|abcvxyz
