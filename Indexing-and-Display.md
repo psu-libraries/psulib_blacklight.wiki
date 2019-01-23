@@ -40,7 +40,7 @@ Documents how we will [link together records for previous and successive serial 
 
 # Indexing, Displaying, and Linking Bound-Withs
 
-https://github.com/psu-libraries/psulib_blacklight/wiki/Exporting-and-Displaying-Bound-With-in-Linked-Notes
+https://github.com/psu-libraries/psulib_blacklight/wiki/Bound-With-in-Linked-Notes
 
 # Formats in the CAT
 
