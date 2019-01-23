@@ -20,7 +20,7 @@
    *  [Genre Fields](https://github.com/psu-libraries/psulib_blacklight/wiki/Genre-Fields-Index-and-Display)
    *  [Note Fields](https://github.com/psu-libraries/psulib_blacklight/wiki/Note-Fields-Index-and-Display)
    *  [Linking Serials Fields](https://github.com/psu-libraries/psulib_blacklight/wiki/Linking-Serials-Fields-\(Title,-Previous,-and-Successive-Publications\))
-   *  [Indexing, Displaying, and Linking Bound-Withs](https://github.com/psu-libraries/psulib_blacklight/wiki/Exporting-and-Displaying-Bound-With-in-Linked-Notes)
+   *  [Indexing, Displaying, and Linking Bound-Withs](https://github.com/psu-libraries/psulib_blacklight/wiki/Bound-With-in-Linked-Notes)
    *  [Formats in the CAT](https://github.com/psu-libraries/psulib_blacklight/wiki/Formats-and-Resources-in-The-CAT)
 *  [Development Setup](https://github.com/psu-libraries/psulib_blacklight/blob/master/README.md)
     *  [Development Strategy](Development-Strategy)
