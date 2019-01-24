@@ -20,21 +20,18 @@ No record should have both a 260 and a 264.
 
 People may search by publisher name or manufacturer/printer name, e.g. "I want to find all the library juice press books we have." Publishers and manufacturers should be indexed for keyword search. We may also put it in advanced search later.
 
-* Publisher/Manufacturer - `260b:264|*1|b:260f:264|*3|b` (trim punctuation)
+* `Publisher/Manufacturer` - `260b:264|*1|b:260f:264|*3|b` (trim punctuation)
 
 ## Publication and Edition Fields for Display
 
-If there is a 264, there may be more than 1 of them. For the search results, we'll display just whichever statements apply to the publication action. For the overall record, we'll index and display whichever fields exist. We'll also display the copyright.
+If there is a 264, there may be more than 1 of them. For the search results, we'll display just whichever statements apply to the publication action. For the overall record, we index and display whichever fields exist. We also display the copyright.
 
-Display fields/labels search results view:
-
-* [No Label, search results view] - `260abcefg3:264|*1|abc3`
-
-Display fields/labels item view:
-
-* **Published** - `260abcefg3:264|*0|abc3:264|*1|abc3:264|*2|abc3:264|*3|abc3`
-* **Edition** - `250ab3`
-* **Copyright Date** - `264|*4|c`
+* Display fields/labels search results view:
+  * [No Label, search results view] - `260abcefg3:264|*1|abc3`
+* Display fields/labels item view:
+  * `Published` - `260abcefg3:264|*0|abc3:264|*1|abc3:264|*2|abc3:264|*3|abc3`
+  * `Edition` - `250ab3`
+  * `Copyright Date` - `264|*4|c`
 
 ## Possible Index Fields
 
