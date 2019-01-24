@@ -62,7 +62,7 @@ all records will have one of these
 - Corporate Author
 - Conference Author
 - Format
-- Published (260abcefg3:264|*0|abc3:264|*1|abc3:264|*2|abc3:264|*3|abc3)
+- Published
 - Copyright Date
 - Edition
 - Description (300/340)
