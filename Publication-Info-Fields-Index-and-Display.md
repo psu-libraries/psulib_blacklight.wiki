@@ -27,7 +27,7 @@ People may search by publisher name or manufacturer/printer name, e.g. "I want t
 If there is a 264, there may be more than 1 of them. For the search results, we'll display just whichever statements apply to the publication action. For the overall record, we index and display whichever fields exist. We also display the copyright.
 
 * Display fields/labels search results view:
-  * [No Label, search results view] - `260abcefg3:264|*1|abc3`
+  * `[No Label, search results view]` - `260abcefg3:264|*1|abc3`
 * Display fields/labels item view:
   * `Published` - `260abcefg3:264|*0|abc3:264|*1|abc3:264|*2|abc3:264|*3|abc3`
   * `Edition` - `250ab3`
