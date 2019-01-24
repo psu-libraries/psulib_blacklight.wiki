@@ -33,15 +33,6 @@ If there is a 264, there may be more than 1 of them. For the search results, we'
   * `Edition` - `250ab3`
   * `Copyright Date` - `264|*4|c`
 
-## Possible Index Fields
-
-```
-to_field 'publication_display', extract_marc("260abcefg3:264|*1|abc3") # display in search results
-to_field 'overall_imprint_display', extract_marc("260abcefg3:264|*0|abc3:264|*1|abc3:264|*2|abc3:264|*3|abc3") #display on single item page
-to_field 'copyright_display', extract_marc("264|*4|c")
-to_field 'edition_display', extract_marc("250ab3")
-```
-
 ## Other Thoughts
 
 The following MARC fields are split out with nuanced name/description. For now, we're going to do a simpler index/display, but we should keep these on hand as an alternative.
