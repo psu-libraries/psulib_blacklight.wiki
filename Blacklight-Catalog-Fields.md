@@ -189,10 +189,12 @@ Access/availability fields (these may be displayed outside the list):
 
 ## Email/SMS Body
 
-- Vernacular title/author display if exists
-- Title/author display
-- Published
-- Edition
+Note: unsure about email subject line.
+
+- Vernacular title/author display if exists - title_vern
+- Title/author display - title_latin_display_ssm
+- Published - overall_imprint_display_ssm
+- Edition - edition_display_ssm
 - Language
 - Format
-- URL
+- Item page URL
