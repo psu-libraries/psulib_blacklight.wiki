@@ -80,7 +80,7 @@ all records will have one of these
 - Asborbed By
 - Asborbs in Part
 - Asborbed in Part By
-- eparated From
+- Separated From
 - Split Into 
 - Merged to Form
 - Changed Back To
