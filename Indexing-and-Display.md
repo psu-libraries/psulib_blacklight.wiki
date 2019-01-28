@@ -22,6 +22,10 @@ We will start with a simplified version of [indexing publication and edition inf
 
 Entirely for display at this point, [fields about the characteristics of materials](https://github.com/psu-libraries/psulib_blacklight/wiki/Material-Characteristics-Fields).
 
+# Language Fields
+
+We will be indexing just the [language fields](https://github.com/psu-libraries/psulib_blacklight/wiki/Language-Fields-Index-and-Display) from 008[35-37]. For displaying human-friendly language info, however, we will use 546 from note field.
+
 # Subjects Fields
 
 Subjects are a complex area to tackle. We will [need to index them in several different ways for search and display](https://github.com/psu-libraries/psulib_blacklight/wiki/Subject-Fields-Index-and-Display).
