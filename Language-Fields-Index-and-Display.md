@@ -32,11 +32,11 @@ And for the sake of completeness, the following fields are offered and can be fo
 
 ## Traject and MARC_Languages
 
-The `marc_languages` function translates the language codes to English names of the languages. This will work for data from the 008[35-37] or 041 subfields, which should all be using the same language codes.
+The `marc_languages` function translates the language codes to English names of the languages. This will work for data from the `008[35-37]` or `041` subfields, which should all be using the same language codes.
 
 ## Language Fields for Facet
 
-Language as indexed from 008[35-37] will be a sidebar facet field.
+Language as indexed from `008[35-37]` is the sidebar facet field.
 
 ## Language Fields for Advanced Search
 
