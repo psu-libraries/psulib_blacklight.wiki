@@ -14,6 +14,6 @@ and drop-down to limit results:
 - Library
 - Language
 - Location (not all locations, see [library faceting and location management](https://github.com/psu-libraries/psulib_blacklight/wiki/Library-Faceting-and-Locations-Management))
-- material type
+- Format (we may rename)
 
 These fields should at least be ones we can combine by an AND or an OR, possible also a NOT.
