@@ -33,6 +33,12 @@ If there is a 264, there may be more than 1 of them. For the search results, we'
   * `Edition` - `edition_display_ssm` - `250ab3`
   * `Copyright Date` - `copyright_display_ssm` - `264|*4|c`
 
+## Publication Year Facet
+4 digit publication year facet uses a similar logic to Traject's `marc_publication_date`:
+* prefers using `008`, but will first resort to `264|*1|c` and then to `260|c` if no date found.
+* If 008 represents a date range, takes the midpoint of the range, only if range is smaller than estimate_tolerance, default 15 years.
+* Ignores dates below min_year (default 500) or above max_year (this year plus 6 years).
+
 ## Other Thoughts
 
 The following MARC fields are split out with nuanced name/description. For now, we're going to do a simpler index/display, but we should keep these on hand as an alternative.
