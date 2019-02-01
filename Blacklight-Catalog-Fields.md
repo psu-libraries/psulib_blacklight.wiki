@@ -96,6 +96,7 @@ all records will have one of these
 - Genres
 - ISBN
 - ISSN
+- Related Titles
 - Duration
 - Publication Frequency
 - Audience (385)
