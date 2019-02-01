@@ -14,11 +14,11 @@ The `300` fields describe the physical characteristics, intellectual characteris
 | `306a` | Duration (this field will be one or more NNNNNN and should be interpreted to HH:MM:SS or even a textual way of reading it) | Duration | Yes |
 | `344abcdefgh3` | sound characteristics (all kinds of info about the sound quality) | Sound Characteristics | Yes |
 | `383abcde` | Numeric designation of musical work, opus numbers, etc. | Musical Work Number | Yes |
-| `348a3` | Format of the notated music | Music Format | Yes |
-| `384a3` | Musical key |  | Yes |
-| `382abdenprst3` | Medium of performance |  | Yes |
-| `346ab3` | Video file characteristics |  | Yes |
-| `347abcdef3` | Digital file characteristics |  | Yes |
+| `348a3` | Format of the notated music | Format of Notated Music | Yes |
+| `384a3` |  | Musical Key | Yes |
+| `382abdenprst3` |  | Medium of Performance | Yes |
+| `346ab3` |  | Video File Characteristics | Yes |
+| `347abcdef3` |  | Digital File Characteristics | Yes |
 
 ## Display
 
