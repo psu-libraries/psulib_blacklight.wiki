@@ -61,6 +61,8 @@ all records will have one of these
 - Author
 - Corporate Author
 - Conference Author
+- Uniform Title
+- Additional Title
 - Format
 - Published
 - Copyright Date
@@ -84,13 +86,14 @@ all records will have one of these
 - Split Into 
 - Merged to Form
 - Changed Back To
+- Additional Creators
 - Subject (order by): 
   - Library of Congress Subject
   - National Library of Medicine Subject
   - Library of Congress Children's Subject
   - General Subject
   - Also the fields in https://github.com/psu-libraries/psulib_traject/issues/23
-- Additional Creators
+- Genres
 - ISBN
 - ISSN
 - Duration
