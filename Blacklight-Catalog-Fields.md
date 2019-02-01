@@ -148,7 +148,8 @@ all records will have one of these
 - Accumulation/Use
 - Exhibitions
 - Awards
-- Bound With
+- Binding Notes
+- Bound In
 - Reviewed/Cited In
 
 Access/availability fields (these may be displayed outside the list):
