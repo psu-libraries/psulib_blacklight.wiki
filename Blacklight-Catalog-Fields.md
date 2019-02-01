@@ -65,7 +65,7 @@ all records will have one of these
 - Published
 - Copyright Date
 - Edition
-- Description (300/340)
+- Physical Description (300/340)
 - Language
 - Restrictions on Access
 - Contents
@@ -94,14 +94,14 @@ all records will have one of these
 - ISBN
 - ISSN
 - Duration
-- Frequency
+- Publication Frequency
 - Audience (385)
 - Sound Characteristics
-- Numeric Designation of Musical Work
+- Musical Work Number
 - Format of Notated Music
 - Musical Key
 - Medium of Performance
-- Video Characteristics
+- Video File Characteristics
 - Digital File Characteristics
 - Form of Work
 - Audience Note
