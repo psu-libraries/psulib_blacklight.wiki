@@ -35,4 +35,10 @@ This field should be a dropdown in Advanced Search.
 
 ## Search Results View
 
+In search results, display format type icon beside material if no thumbnail image. Do not link.
+
 ## Single Item View
+
+Display format as a text field (for now), do not link.
+
+## TBD - Icon matching
