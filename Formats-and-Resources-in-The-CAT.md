@@ -2,12 +2,4 @@ Currently The Cat operates based on the data which can be found in the 949t. How
 
 | Label | Indexing Logic |
 | --- | --- |
-| Archives/Manuscripts | Leader(06) = p
-OR
-Leader(06-07) = ac
-OR
-Leader(06-07) = ta
-OR
-Leader(06-07) = tm
-OR
-949t = ARCHIVES |
+| Archives/Manuscripts | Leader(06) = p OR Leader(06-07) = ac OR Leader(06-07) = ta OR Leader(06-07) = tm OR 949t = ARCHIVES |
