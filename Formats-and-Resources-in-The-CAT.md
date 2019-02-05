@@ -41,4 +41,27 @@ In search results, display format type icon beside material if no thumbnail imag
 
 Display format as a text field (for now), do not link.
 
-## TBD - Icon matching
+## Icon Matching
+
+Draft is just using FontAwesome. We will replace with whatever we actually use.
+
+| Label | Indexing Logic |
+| --- | --- |
+| Archives/Manuscripts | https://fontawesome.com/icons/archive |
+| Audio | https://fontawesome.com/icons/volume-up |
+| Book | https://fontawesome.com/icons/book |
+| Games/Toys |  |
+| Government Document | https://fontawesome.com/icons/file-alt |
+| Image | https://fontawesome.com/icons/image  |
+| Instructional Material | |
+| Journal/Periodical | https://fontawesome.com/icons/book-open? |
+| Juvenile Book | https://fontawesome.com/icons/book |
+| Kit | https://fontawesome.com/icons/microscope |
+| Maps, Atlases, Globes | https://fontawesome.com/icons/map |
+| Musical Score | https://fontawesome.com/icons/book-open |
+| Newspaper | https://fontawesome.com/icons/newspaper |
+| Proceeding/Congress | https://fontawesome.com/icons/book-open |
+| Reporter | https://fontawesome.com/icons/book |
+| Statute | https://fontawesome.com/icons/book |
+| Thesis/Dissertation | https://fontawesome.com/icons/graduation-cap |
+| Video | https://fontawesome.com/icons/video |
