@@ -27,6 +27,8 @@ When this comes straight from the The CAT, it will be just a `591a`, as `$c` is 
 
 ````AY67.N5W7 1922-24 c. 1 (MICROFORM) bound in The World almanac and encyclopedia````
 
+For format, we'll use translation map.
+
 ## Indexing
 
 We will not be explicitly indexing or boosting this data, it will be captured in the `all_text_timv`. For example, search "John Holmes" and find the record with "John Holmes" in the binding notes at `/catalog/180271`.
