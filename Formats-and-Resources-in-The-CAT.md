@@ -17,3 +17,10 @@ We will need to assess each of traject's parameters and either revise, rewrite, 
 | Maps, Atlases, Globes | ( 007(0) == a OR d ) OR ( Leader(06) == e OR f ) |
 | Musical Score | 007(00) == q OR ( Leader(06) == c OR d ) |
 | Newspaper | Leader(07) == s AND 008(21) == n |
+| Proceeding/Congress | Leader(12) OR 008(29) == 1 . Also include/retain traject check of 65x|v for "Congresses" and variations thereupon (mostly typos) |
+| Reporter | 949t == REPORTER |
+| Statute | 949t == STATUTE |
+| Thesis/Dissertation | 502 field present (included in traject) OR Leader(06-07) = am AND 008(24-27) includes "m" |
+| Video | ( 007(00) == m OR v ) OR (Leader(06) == g AND 008(33) == m OR v ) |
+
+
