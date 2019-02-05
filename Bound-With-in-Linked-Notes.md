@@ -12,14 +12,12 @@ When this comes straight from the The CAT, it will be just a `591a`, as `$c` is 
 
 ## Displaying
 
+- The field should be labeled: **Binding notes**
 - When it only contains a subfield `a`:
-  - The field should be labeled: **Binding notes**
   - The value is simple multivalued text
 - When it includes a subfield `c`:
-  - It is assumed a subfield `a` is present
-  - It is assumed to be a single item
-  - The field should be labeled: **Binding notes**
-  - The field value is a linked title, where the link takes you to the title the item is bound in.
+  - It is assumed a subfield `a`,`t`, and `n` are present
+  - The value of the parent  title is linked
 
 > Binding Notes: 591a 591c (591t) bound in 591a
 
