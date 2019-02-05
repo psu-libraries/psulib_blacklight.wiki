@@ -8,3 +8,5 @@ We will need to assess each of traject's parameters and either revise, rewrite, 
 | Audio | 007(00) == s OR ( Leader(06) == i OR j ) |
 | Book | Leader(06-07) == ad OR am OR aa |
 | Games/Toys | (Leader(16) == g OR w) OR (008(33) == g OR w )
+| Government Document | 008(28) == a OR c OR f OR i OR l OR m OR o OR s OR z AND Leader(06) == a AND 26x$b does NOT contain variations of "University Press" (this is built into Traject, so we wouldn’t have to add that logic ourselves) |
+| Image | ( 007(00) == k OR r ) OR Leader(06) == k  |
