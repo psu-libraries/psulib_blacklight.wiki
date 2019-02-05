@@ -1,8 +1,19 @@
 ## Format for Exporting Bound-With Information for Linked Notes
 
-Generated bound-with entries from the catalog dump will use field 591. Subfield `a` will contain the display title of the `parent object`. Subfield `c` will contain the catkey of the `parent object`. For example:
+Generated bound-with entries from the catalog dump will use field 591. 
 
-```The high-caste Hindu woman / With introduction by Rachel L. Bodley$c355035```
+* Subfield `a`: parent title
+* Subfield `c`: parent catkey (`949c`)
+* Subfield `t`: parent format (`949t`)
+* Subfield `n`: parent call number (`949a`)
+
+Will display like:
+
+949a 949c (949t) bound in [title], e.g.
+
+[Example](https://blackcat01qa.libraries.psu.edu/catalog/485144) (in [The CAT](https://cat.libraries.psu.edu/uhtbin/cgisirsi/x/0/0/57/5/0?searchdata1=485144%7BCKEY%7D&searchfield1=GENERAL%5ESUBJECT%5EGENERAL%5E%5E&user_id=WEBSERVER)):
+
+````AY67.N5W7 1922-24 c. 1 (MICROFORM) bound in The World almanac and encyclopedia````
 
 When this comes straight from the The CAT, it will be just a `591a`, as `$c` is not valid in The CAT. This will help us differentiate between functional bound-with notes which should be linked to records and other bound-with notes, which should simply be displayed. `591a` are notes, `591ac` are parent binding item.
 
