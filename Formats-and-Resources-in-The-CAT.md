@@ -1,5 +1,7 @@
 Currently The Cat operates based on the data which can be found in the 949t. However, we will be using a combination of data from the record's leader and some 949ts to assign format types to records. We will have a separate indexing parameter for the physical format of the item, such as microfiche, DVD, etc.
 
+## Indexing
+
 We will need to assess each of traject's parameters and either revise, rewrite, or write a new one for these format types.
 
 | Label | Indexing Logic |
@@ -23,4 +25,14 @@ We will need to assess each of traject's parameters and either revise, rewrite, 
 | Thesis/Dissertation | 502 field present (included in traject) OR Leader(06-07) = am AND 008(24-27) includes "m" |
 | Video | ( 007(00) == m OR v ) OR (Leader(06) == g AND 008(33) == m OR v ) |
 
+## Faceting
 
+This field should continue to display (with updates) in the sidebar faceting of search results. It should be one of the few to display on the front page even before a search term is entered.
+
+## Advanced Search
+
+This field should be a dropdown in Advanced Search.
+
+## Search Results View
+
+## Single Item View
