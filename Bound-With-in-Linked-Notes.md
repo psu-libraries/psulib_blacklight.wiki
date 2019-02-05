@@ -9,7 +9,7 @@ Generated bound-with entries from the catalog dump will use field 591.
 
 Will display like:
 
-949a 949c (949t) bound in [title], e.g.
+> Binding Notes: 591a 591c (591t) bound in 591a
 
 [Example](https://blackcat01qa.libraries.psu.edu/catalog/485144) (in [The CAT](https://cat.libraries.psu.edu/uhtbin/cgisirsi/x/0/0/57/5/0?searchdata1=485144%7BCKEY%7D&searchfield1=GENERAL%5ESUBJECT%5EGENERAL%5E%5E&user_id=WEBSERVER)):
 
