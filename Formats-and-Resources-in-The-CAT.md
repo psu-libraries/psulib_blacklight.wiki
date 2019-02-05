@@ -54,7 +54,7 @@ Draft is just using FontAwesome. We will replace with whatever we actually use.
 | Government Document | https://fontawesome.com/icons/file-alt |
 | Image | https://fontawesome.com/icons/image  |
 | Instructional Material | |
-| Journal/Periodical | https://fontawesome.com/icons/book-open? |
+| Journal/Periodical | https://fontawesome.com/icons/book-open |
 | Juvenile Book | https://fontawesome.com/icons/book |
 | Kit | https://fontawesome.com/icons/microscope |
 | Maps, Atlases, Globes | https://fontawesome.com/icons/map |
