@@ -12,6 +12,8 @@ We will follow the model of IU Cat in breaking things apart by Campus and by Lib
 
 Annex: We need to be able to either search in the Annex OR add Annexed results to our search. Initial plan is to put it in the campus section, since both Campus and Library will use OR faceting vs. AND. Therefore, one should always be able to add "or the Annex." This will likely require more user testing as we move forward.
 
+See the **Library Groups** section at the bottom for codes.
+
 **Campus:**
 - [Annex? either checkbox or field]
 - UP
