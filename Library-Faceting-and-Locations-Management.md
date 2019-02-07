@@ -34,6 +34,56 @@ Annex: We need to be able to either search in the Annex OR add Annexed results t
 
 Note: in the current catalog, faceting to library includes Annex materials. Ruth should talk to librarians and access services about usage and figure out how we want to integrate it. As product owner, Ruth is 100% against including without some kind of indicator/way to turn it off, but this could be an autochecked "Annex" box which users can uncheck to turn off.
 
+```
+ABINGTON: Abington
+ACQ_DSL: 
+ACQUISTNS:
+ALTOONA: Altoona
+BEAVER: Beaver
+BEHREND: Behrend
+BERKS: Berks
+BRANDYWINE: Brandywine
+DSL-CARL: Dickinson School of Law (Carlisle)
+DSL-UP: Dickinson School of Law (UP)
+DUBOIS: Dubois
+FAYETTE: Fayette
+GALLEGHENY: Greater Allegheny
+GREATVLY: Great Valley
+HARRISBURG: Harrisburg
+HAZLETON: Hazleton
+HERSHEY: College of Medicine (Hershey)
+LEHIGHVLY: Lehigh Valley
+MONTALTO: Mont Alto
+NEWKEN: New Kensington
+ONLINE: Online
+SCHUYLKILL: Shuylkill
+SERIAL-SRV: 
+SHENANGO: Shenango
+UP-ANNEX: Annex
+UP-ARCHIT: Architecture & Landscape Architecture Library
+UP-ARTSHUM: Arts & Humanities Library
+UP-BUSINES: Business Library
+UP-EDUBEHV: Social Sciences & Education Library
+UP-EMS: Earth & Mineral Sciences Library
+UP-ENGIN: Engineering Library
+UP-GATEWAY: Global Gateways
+UP-LIFESCI: Life Sciences Library
+UP-MAPS: Maps and Geospatial Information
+UP-MEDICAL: College of Medicine (UP)
+UP-MICRO: Microforms Library
+UP-OFFICE -
+UP-PAMS: Physical & Mathematical Sciences Library
+UP-PAT: Pattee Library and Paterno Library Stacks
+UP-SOCSCI: Social Sciences & Education Library
+UP-SPECCOL: Special Collections Library
+WILKESBAR: Wilkes-Barre
+WORLD: World Campus
+WSCRANTON: Scranton
+XTERNAL: 
+YORK: York
+ZREMOVED: 
+```
+
 ### Locations
 
 * Search by Location in Advanced Search
@@ -51,4 +101,73 @@ Kinds of locations which people have responded to say they use:
 
 ### Library Groups
 
-These exist in The Cat but we may not do much with them here. However, they may be useful for hierarchical display or for powering something like turning on the annex search.
+These exist in The Cat but we may not do much with them here. We may want to build our own following groups:
+
+Campus facet:
+
+```
+ABINGTON: Abington
+ALTOONA: Altoona
+BEAVER: Beaver
+BEHREND: Behrend
+BERKS: Berks
+BRANDYWINE: Brandywine
+DSL-CARL: Dickinson School of Law (Carlisle)
+DUBOIS: Dubois
+FAYETTE: Fayette
+GALLEGHENY: Greater Allegheny
+GREATVLY: Great Valley
+HARRISBURG: Harrisburg
+HAZLETON: Hazleton
+HERSHEY: College of Medicine (Hershey)
+LEHIGHVLY: Lehigh Valley
+MONTALTO: Mont Alto
+NEWKEN: New Kensington
+SCHUYLKILL: Shuylkill
+SERIAL-SRV: 
+SHENANGO: Shenango
+WILKESBAR: Wilkes-Barre
+WORLD: World Campus
+WSCRANTON: Scranton
+YORK: York
+```
+
+UP library facet:
+```
+UP-ARCHIT: Architecture & Landscape Architecture Library
+UP-ARTSHUM: Arts & Humanities Library
+UP-BUSINES: Business Library
+DSL-UP: Dickinson School of Law (UP)
+UP-EMS: Earth & Mineral Sciences Library
+UP-ENGIN: Engineering Library
+UP-GATEWAY: Global Gateways
+UP-LIFESCI: Life Sciences Library
+UP-MAPS: Maps and Geospatial Information
+UP-MEDICAL: College of Medicine (UP)
+UP-MICRO: Microforms Library
+UP-PAMS: Physical & Mathematical Sciences Library
+UP-PAT: Pattee Library and Paterno Library Stacks
+UP-SOCSCI: Social Sciences & Education Library
+UP-EDUBEHV: Social Sciences & Education Library
+UP-SPECCOL: Special Collections Library
+```
+
+Online:
+```
+ONLINE: Online
+```
+
+Annex:
+```
+UP-ANNEX: Annex
+```
+
+Other:
+```
+ACQ_DSL: 
+ACQUISTNS:
+SERIAL-SRV:
+UP-OFFICE:
+XTERNAL: 
+ZREMOVED: 
+```
