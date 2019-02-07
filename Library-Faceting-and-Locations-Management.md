@@ -128,6 +128,7 @@ NEWKEN: New Kensington
 SCHUYLKILL: Shuylkill
 SERIAL-SRV: 
 SHENANGO: Shenango
+???: University Park (do we do ALL UP libraries for this facet?)
 WILKESBAR: Wilkes-Barre
 WORLD: World Campus
 WSCRANTON: Scranton
@@ -157,6 +158,7 @@ UP-SPECCOL: Special Collections Library
 Online:
 ```
 ONLINE: Online
+[Everything else]: In the Library
 ```
 
 Annex:
