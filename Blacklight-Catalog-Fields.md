@@ -169,7 +169,6 @@ Access/availability fields (these may be displayed outside the list):
 - UP Library
 - Format
 - Language
-  - Besides fixed fields, can we include 041$a as results, but not _other_ 041 fields?
 - Publication Year
 - Topic
 - Genre
