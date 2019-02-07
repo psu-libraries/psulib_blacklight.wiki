@@ -50,10 +50,10 @@ Draft is just using FontAwesome. We will replace with whatever we actually use.
 | Archives/Manuscripts | https://fontawesome.com/icons/archive |
 | Audio | https://fontawesome.com/icons/volume-up |
 | Book | https://fontawesome.com/icons/book |
-| Games/Toys |  |
+| Games/Toys | maybe something from Chess? https://fontawesome.com/icons?d=gallery&c=chess |
 | Government Document | https://fontawesome.com/icons/file-alt |
 | Image | https://fontawesome.com/icons/image  |
-| Instructional Material | |
+| Instructional Material | https://fontawesome.com/icons/chalkboard-teacher |
 | Journal/Periodical | https://fontawesome.com/icons/book-open |
 | Juvenile Book | https://fontawesome.com/icons/book |
 | Kit | https://fontawesome.com/icons/microscope |
