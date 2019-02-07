@@ -1,4 +1,4 @@
-MARC records may contain several notes from a wide variety of optional note fields. For example, books in special collections are more likely to be "Bound With" than books elsewhere (see [Bound With details](https://github.com/psu-libraries/psulib_blacklight/wiki/Bound-With-in-Linked-Notes). Archival materials are most likely to have "Biographical Note." Penn State's (and others') dissertations should have the "Dissertation Note," etc.
+MARC records may contain several notes from a wide variety of optional note fields. For example, books in special collections are more likely to be "Bound With" than books elsewhere (see [Bound With details](https://github.com/psu-libraries/psulib_blacklight/wiki/Bound-With-in-Linked-Notes)). Archival materials are most likely to have "Biographical Note." Penn State's (and others') dissertations should have the "Dissertation Note," etc.
 
 These notes are primarily intended for display purposes, to convey more information about the item or record to the end user.
 
