@@ -165,8 +165,8 @@ Access/availability fields (these may be displayed outside the list):
 
 - Access (In Library / Online) 
   - a thing may be both
-- Library (Campus) 
-  - Is it possible to have OR vs. AND. 
+- Campus
+- UP Library
 - Format
 - Language
   - Besides fixed fields, can we include 041$a as results, but not _other_ 041 fields?
