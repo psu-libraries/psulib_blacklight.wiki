@@ -6,7 +6,7 @@ Common/important notes are: 505 (Table of Contents) and 520 (Abstract). We will 
 
 ## Note Fields
 
-In this table, the description comes from the label for that particular form. [Ruth's note: lmk if you want me to spell out any of these further.]
+In this table, the description comes from the label for that particular form.
 
 | MARC field | description|
 | --- | ---|
