@@ -11,16 +11,16 @@ In this table, the description comes from the label for that particular form.
 | MARC field | Label |
 | --- | ---|
 | 5003a:5903a | Note |
-| 501a | "With" |
+| 501a | With |
 | 502abcdgo | Dissertation Note |
 | 504ab | Bibliography Note |
 | 505(???) | Table of Contents |
 | 506abcdefu | Restrictions on Access |
-| 507ab | scale note for graphic material |
+| 507ab | Scale Note for Graphic Material |
 | 508a | Creation/Production Credits Note |
 | 510\| \*\|3abcux | Citation/References Note |
 | 510\|0\*\|3abcux:510\|1\*\|3abcux | Indexed By |
-| 510\|2\*\|3abcux | Selectively indexed By |
+| 510\|2\*\|3abcux | Selectively Indexed By |
 | 510\|3\*\|3abcux:510\|4\*\|3abcux | References |
 | 511a | Participant/Performer Note |
 | 513ab | Type of Report and Period Covered Note |
