@@ -23,7 +23,7 @@ See the **Library Groups** section at the bottom for codes.
 
 **Library:**
 
-- (use list here University Park Libraries) https://libraries.psu.edu/about/libraries update stuff like microforms and - whatnot (NOT NEWS)
+- (use list here University Park Libraries) https://libraries.psu.edu/about/libraries update stuff like microforms and - whatnot
 - Pattee Stacks
 - Penn State Law
 
