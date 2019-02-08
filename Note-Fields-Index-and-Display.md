@@ -14,7 +14,7 @@ In this table, the description comes from the label for that particular form.
 | 501a | With |
 | 502abcdgo | Dissertation Note |
 | 504ab | Bibliography Note |
-| 505(???) | Table of Contents |
+| 505agrt | Table of Contents |
 | 506abcdefu | Restrictions on Access |
 | 507ab | Scale Note for Graphic Material |
 | 508a | Creation/Production Credits Note |
@@ -27,7 +27,7 @@ In this table, the description comes from the label for that particular form.
 | 515a | Special Numbering |
 | 516a | Type of File/Data |
 | 518adop3 | Data/Place of Event |
-| 520 | Summary |
+| 520ab | Summary |
 | 521\| \*\|3ab:521\|8\*\|3ab:521\|3\*\|3ab:521\|4\*\|3ab | Audience Note |
 | 521\|0\*\|3ab | Reading Grade |
 | 521\|1\*\|3ab | Interest Age |
