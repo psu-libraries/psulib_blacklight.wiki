@@ -8,7 +8,7 @@ Common/important notes are: 505 (Table of Contents) and 520 (Abstract). We will 
 
 In this table, the description comes from the label for that particular form.
 
-| MARC field | description|
+| MARC field | Label |
 | --- | ---|
 | 5003a:5903a | Note |
 | 501a | "With" |
