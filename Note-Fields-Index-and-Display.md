@@ -4,14 +4,6 @@ These notes are primarily intended for display purposes, to convey more informat
 
 Common/important notes are: 505 (Table of Contents) and 520 (Abstract). We will want to prioritize these notes and index the 505 in keyword search.
 
-## Search
-
-Currently, include 505 to keyword search.
-
-## Display
-
-Most of these notes will be displayed near the bottom of the record. While there are a _lot_ of possible notes, few records will have more than 3-5 notes. Most will have fewer.
-
 ## Note Fields
 
 In this table, the description comes from the label for that particular form. [Ruth's note: lmk if you want me to spell out any of these further.]
@@ -71,6 +63,14 @@ In this table, the description comes from the label for that particular form. [R
 | 585a3 | Exhibitions |
 | 586a3 | Awards |
 | 591a ([handled separately](https://github.com/psu-libraries/psulib_blacklight/wiki/Bound-With-in-Linked-Notes)!) | Bound With |
+
+## Note Fields Search
+
+Currently, include 505 to keyword search.
+
+## Note Fields Display
+
+Most of these notes will be displayed near the bottom of the record. While there are a _lot_ of possible notes, few records will have more than 3-5 notes. Most will have fewer.
 
 ## Sample Indexing Code Field-by-Field
 
