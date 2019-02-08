@@ -59,7 +59,7 @@ In this table, the description comes from the label for that particular form.
 | 562abcde3 | Version/Copy ID |
 | 567ab | Methodology Note |
 | 580a | Complexity Note |
-| 583\| \*\|abcdefhijklnouz3:583\|1\*|abcdefhijklnouz3 | Action Note |
+| 583\| \*\|abcdefhijklnouz3:583\|1\*\|abcdefhijklnouz3 | Action Note |
 | 585a3 | Exhibitions |
 | 586a3 | Awards |
 | 591a ([handled separately](https://github.com/psu-libraries/psulib_blacklight/wiki/Bound-With-in-Linked-Notes)!) | Bound With |
