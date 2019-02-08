@@ -21,7 +21,7 @@ See the **Library Groups** section at the bottom for codes.
 - Hershey
 - Dickinson
 
-**Library:**
+**University Park Libraries:**
 
 - (use list here University Park Libraries) https://libraries.psu.edu/about/libraries update stuff like microforms and - whatnot
 - Pattee Stacks
@@ -128,7 +128,7 @@ NEWKEN: New Kensington
 SCHUYLKILL: Shuylkill
 SERIAL-SRV: 
 SHENANGO: Shenango
-???: University Park (do we do ALL UP libraries for this facet?)
+???: University Park (Generate our own)
 WILKESBAR: Wilkes-Barre
 WORLD: World Campus
 WSCRANTON: Scranton
@@ -155,10 +155,11 @@ UP-EDUBEHV: Social Sciences & Education Library
 UP-SPECCOL: Special Collections Library
 ```
 
-Online:
+Availability
 ```
 ONLINE: Online
-[Everything else]: In the Library
+all other libraries: In the Library
+acquisitions list: On Order
 ```
 
 Annex:
@@ -166,12 +167,65 @@ Annex:
 UP-ANNEX: Annex
 ```
 
-Other:
+Acquisitions:
+
 ```
-ACQ_DSL: 
-ACQUISTNS:
-SERIAL-SRV:
-UP-OFFICE:
-XTERNAL: 
-ZREMOVED: 
+ACQ_DSL
+ACQUISTNS
+SERIAL-SRV
+```
+
+Other, not indexing:
+```
+UP-OFFICE
+XTERNAL
+ZREMOVED 
+```
+
+Ruth notes:
+```
+library facet
+
+campuses(e.g.): ABINGTON, ALTOONA, BEAVER, BEHREND, UP, WILKSBARRE
+
+university park (e.g.): UP-ARCHIT, UP-ARTSHUM, UP-BUSINES, DSL-UP
+
+advanced search library: everybody
+
+
+Indexing logic:
+
+IF 949m == ONLINE:
+  availability = Online
+ELIF 949m in full list of libraries:
+  availability = In the Library
+ELIF 949m in the acquisitions list:
+  availability = On Order
+
+(note, acquisitions list libraries will ONLY be used for availability. the business function of finding out WHICH branch of acquisitions they're in is a Workflows job. However, we may have items on order/in processing which will show up in the Cat and should display appropraitely)
+
+IF 949m in list campuses:
+  apply translation map & add library facet
+IF 949m in list UP libraries:
+  apply translation map AND add "University Park" both to library facet
+
+e.g.
+BRANDYWINE => library="Brandywine"
+UP-SPECCOL => library=["Special Collections Library", "University Park"]
+
+make unique, since anything with multiple volumes may well have a lot at the same location.
+
+Display logic:
+
+Facet Availability:
+just use availability indexed data
+
+Facet campuses
+ONLY display if Library in list of campuses and/or University Park
+
+Facet University Park Libraries
+ONLY display if library in list of UP libraries
+
+In Advanced Search
+include all campuses + UP Libraries, INCLUDING University Park
 ```
