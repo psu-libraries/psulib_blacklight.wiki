@@ -6,7 +6,7 @@ Common/important notes are: 505 (Table of Contents) and 520 (Abstract). We will 
 
 ## Search
 
-Currently, include 505.
+Currently, include 505 to keyword search.
 
 ## Display
 
