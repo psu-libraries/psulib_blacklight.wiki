@@ -28,7 +28,7 @@ In this table, the description comes from the label for that particular form.
 | 516a | Type of File/Data |
 | 518adop3 | Data/Place of Event |
 | 520 | Summary |
-| 521\| \*\|3ab:521\|8\*\|3ab:521\|3\*\|3ab:521\|4\*\|3ab | Audience |
+| 521\| \*\|3ab:521\|8\*\|3ab:521\|3\*\|3ab:521\|4\*\|3ab | Audience Note |
 | 521\|0\*\|3ab | Reading Grade |
 | 521\|1\*\|3ab | Interest Age |
 | 521\|2\*\|3ab | Interest Grade |
