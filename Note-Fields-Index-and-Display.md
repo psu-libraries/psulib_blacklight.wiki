@@ -35,7 +35,7 @@ In this table, the description comes from the label for that particular form. [R
 | 515a | Special Numbering |
 | 516a | Type of File/Data |
 | 518adop3 | Data/Place of Event |
-| 520 | Abstract |
+| 520 | Summary |
 | 521\| \*\|3ab:521\|8\*\|3ab:521\|3\*\|3ab:521\|4\*\|3ab | Audience |
 | 521\|0\*\|3ab | Reading Grade |
 | 521\|1\*\|3ab | Interest Age |
