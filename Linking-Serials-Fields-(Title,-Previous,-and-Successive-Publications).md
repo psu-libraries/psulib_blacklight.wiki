@@ -13,8 +13,8 @@ Serials titles are indexed as part of their records. The 780 and 785 fields are 
 | 780\|00\|iabdghkmnopqrstuxyz3:780\|02\|iabdghkmnopqrstuxyz3 | Continues |
 | 780\|01\|iabdghkmnopqrstuxyz3:780\|03\|iabdghkmnopqrstuxyz3 | Continues in Part |
 | 780\|04\|iabdghkmnopqrstuxyz3 | Formed From |
-| 780\|05\|iabdghkmnopqrstuxyz3 | Absorbed |
-| 780\|06\|iabdghkmnopqrstuxyz3 | Absorbed in Part |
+| 780\|05\|iabdghkmnopqrstuxyz3 | Absorbs |
+| 780\|06\|iabdghkmnopqrstuxyz3 | Absorbs in Part |
 | 780\|07\|iabdghkmnopqrstuxyz3 | Separated From |
 | 785\|00\|iabdghkmnopqrstuxyz3:785\|02\|iabdghkmnopqrstuxyz3 | Continued By |
 | 785\|01\|iabdghkmnopqrstuxyz3:785\|03\|iabdghkmnopqrstuxyz3 | Continued in Part By |
