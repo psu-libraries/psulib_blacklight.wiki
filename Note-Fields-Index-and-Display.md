@@ -14,14 +14,14 @@ In this table, the description comes from the label for that particular form.
 | 501a | With |
 | 502abcdgo | Dissertation Note |
 | 504ab | Bibliography Note |
-| 505agrt | Table of Contents |
+| 505agrt | Contents |
 | 506abcdefu | Restrictions on Access |
 | 507ab | Scale Note for Graphic Material |
 | 508a | Creation/Production Credits Note |
 | 510\| \*\|3abcux | Citation/References Note |
 | 510\|0\*\|3abcux:510\|1\*\|3abcux | Indexed By |
 | 510\|2\*\|3abcux | Selectively Indexed By |
-| 510\|3\*\|3abcux:510\|4\*\|3abcux | References |
+| 510\|3\*\|3abcux:510\|4\*\|3abcux | Reviewed/Cited In |
 | 511a | Participant/Performer Note |
 | 513ab | Type of Report and Period Covered Note |
 | 515a | Special Numbering |
@@ -47,7 +47,7 @@ In this table, the description comes from the label for that particular form.
 | 542\| \*\|abcdefghijklmnopqrsu3:542\|1\*\|abcdefghijklmnopqrsu3 | Copyright Note |
 | 544\|0\*\|abcden3 | Associated Materials |
 | 544\|1\*\|abcden3:544\| \*\|abcden3 | Related Materials |
-| 545\| \*\|abu:545\|1\*\|abu | Administrative Note |
+| 545\| \*\|abu:545\|1\*\|abu | Administrative History |
 | 545\|0\*\|abu | Biographical Note |
 | 546ab3 | Language Note |
 | 547a | Title Varies |
