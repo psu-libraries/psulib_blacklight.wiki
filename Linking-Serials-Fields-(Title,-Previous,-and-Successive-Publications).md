@@ -10,19 +10,19 @@ Serials titles are indexed as part of their records. The 780 and 785 fields are 
 
 | MARC Fields | Label |
 | --- | --- |
-| 780\|00|iabdghkmnopqrstuxyz3:780\|02|iabdghkmnopqrstuxyz3 | Continues |
-| 780\|01|iabdghkmnopqrstuxyz3:780\|03|iabdghkmnopqrstuxyz3 | Continues in Part |
-| 780\|04|iabdghkmnopqrstuxyz3 | Formed From |
-| 780\|05|iabdghkmnopqrstuxyz3 | Absorbed |
-| 780\|06|iabdghkmnopqrstuxyz3 | Absorbed in Part |
-| 780\|07|iabdghkmnopqrstuxyz3 | Separated From |
-| 785\|00|iabdghkmnopqrstuxyz3:785\|02|iabdghkmnopqrstuxyz3 | Continued By |
-| 785\|01|iabdghkmnopqrstuxyz3:785\|03|iabdghkmnopqrstuxyz3 | Continued in Part By |
-| 785\|04|iabdghkmnopqrstuxyz3 | Absorbed By |
-| 785\|05|iabdghkmnopqrstuxyz3 | Absorbed in Part BY |
-| 785\|06|iabdghkmnopqrstuxyz3 | Split Into |
-| 785\|07|iabdghkmnopqrstuxyz3 | Merged to Form |
-| 785\|08|iabdghkmnopqrstuxyz3 | Changed Back To |
+| 780\|00\|iabdghkmnopqrstuxyz3:780\|02\|iabdghkmnopqrstuxyz3 | Continues |
+| 780\|01\|iabdghkmnopqrstuxyz3:780\|03\|iabdghkmnopqrstuxyz3 | Continues in Part |
+| 780\|04\|iabdghkmnopqrstuxyz3 | Formed From |
+| 780\|05\|iabdghkmnopqrstuxyz3 | Absorbed |
+| 780\|06\|iabdghkmnopqrstuxyz3 | Absorbed in Part |
+| 780\|07\|iabdghkmnopqrstuxyz3 | Separated From |
+| 785\|00\|iabdghkmnopqrstuxyz3:785\|02\|iabdghkmnopqrstuxyz3 | Continued By |
+| 785\|01\|iabdghkmnopqrstuxyz3:785\|03\|iabdghkmnopqrstuxyz3 | Continued in Part By |
+| 785\|04\|iabdghkmnopqrstuxyz3 | Absorbed By |
+| 785\|05\|iabdghkmnopqrstuxyz3 | Absorbed in Part BY |
+| 785\|06\|iabdghkmnopqrstuxyz3 | Split Into |
+| 785\|07\|iabdghkmnopqrstuxyz3 | Merged to Form |
+| 785\|08\|iabdghkmnopqrstuxyz3 | Changed Back To |
 
 
 ## Display Behaviors
