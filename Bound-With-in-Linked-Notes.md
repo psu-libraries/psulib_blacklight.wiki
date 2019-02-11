@@ -19,7 +19,7 @@ When this comes straight from the The CAT, it will be just a `591a`, as `$c` is 
   - It is assumed a subfield `a`,`t`, and `n` are present
   - The value of the parent  title is linked
 
-> Binding Notes: 591n 591c (591t) bound in 591a
+> Binding Notes: 591n (591t) bound in (link to 591c, link text 591a)
 
 [Example](https://blackcat01qa.libraries.psu.edu/catalog/485144) (in [The CAT](https://cat.libraries.psu.edu/uhtbin/cgisirsi/x/0/0/57/5/0?searchdata1=485144%7BCKEY%7D&searchfield1=GENERAL%5ESUBJECT%5EGENERAL%5E%5E&user_id=WEBSERVER)):
 
