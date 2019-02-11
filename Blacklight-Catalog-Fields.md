@@ -39,13 +39,13 @@ all records will have one of these
 - Title
   - English display title IF there's a vernacular title
 - Format
-  - all records will have  
+  - all records will have  
   - spelled out or indicated via icon
 - Published (no label, just publication statement)
   - almost all records will have
 - Edition Statement (no label, just edition statement)
   - some records will have
-- URL 
+- URL 
   - 856 to get copy online
 - Availability Display
 
@@ -69,6 +69,7 @@ all records will have one of these
 - Edition
 - Physical Description (300/340)
 - Language
+- Language Note
 - Restrictions on Access
 - Contents
 - Abstract
@@ -83,11 +84,11 @@ all records will have one of these
 - Asborbs in Part
 - Asborbed in Part By
 - Separated From
-- Split Into 
+- Split Into 
 - Merged to Form
 - Changed Back To
 - Additional Creators
-- Subject (order by): 
+- Subject (order by): 
   - Library of Congress Subject
   - National Library of Medicine Subject
   - Library of Congress Children's Subject
@@ -100,19 +101,23 @@ all records will have one of these
 - Duration
 - Publication Frequency
 - Audience (385)
+- Reading Grade
+- Interest Age
+- Interest Grade
 - Sound Characteristics
 - Musical Work Number
 - Format of Notated Music
 - Musical Key
 - Medium of Performance
 - Video File Characteristics
+- Scale Note for Graphic Material
 - Digital File Characteristics
 - Form of Work
 - Audience Note
 - Note
 - Dissertation Note
 - Bibliography Note
-- With (501)
+- With [501]
 - Creation/Production Credits Note
 - Citation/References Note
 - Participant/Performer Note
@@ -126,12 +131,13 @@ all records will have one of these
 - Other Forms
 - Reproduction Note
 - Original Version
-- Location of Original
+- Location of Originals
 - Location of Duplicates
 - Funding Information
 - Technical Details
 - Terms of Use and Reproduction
-- Source of Acquisition 
+- Source of Acquisition 
+- Related Materials
 - Copyright Note
 - Associated
 - Administrative History
@@ -150,7 +156,10 @@ all records will have one of these
 - Exhibitions
 - Awards
 - Binding Notes
+- Indexed By
+- Selectively Indexed By
 - Reviewed/Cited In
+
 
 Access/availability fields (these may be displayed outside the list):
 
@@ -159,10 +168,10 @@ Access/availability fields (these may be displayed outside the list):
 - Catkey / MARC View
 
 
-## Facets 
+## Facets 
 (by display order)
 
-- Access (In Library / Online) 
+- Access (In Library / Online) 
   - a thing may be both
 - Campus
 - UP Library
@@ -173,14 +182,14 @@ Access/availability fields (these may be displayed outside the list):
 - Genre
 - 007 / Media Type
   - (we'll have to come up with a name for it... but it would be based on the 007... Stanford calls it Media Type and they're one of the few to do it. We have a real request for it for AV-type materials https://searchworks.stanford.edu/?f%5Baccess_facet%5D%5B%5D=At+the+Library ... I think they've got it too high, though, as)
-- Call Number 
+- Call Number 
   - How this should behave:
   - A call number generally begins with 1-3 letters (most often 2). If an object's call number in the 050 begins with the two-letter code HM, it should be under HM and nested under H. Faceting to either H or HM should return this object.
 
 ## Sort by
 (by display order)
 
-- relevance 
+- relevance 
   - score desc, pub date desc, title asc
 - year
   - pub date desc, title asc
