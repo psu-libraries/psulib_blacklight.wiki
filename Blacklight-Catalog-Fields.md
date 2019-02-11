@@ -139,7 +139,7 @@ all records will have one of these
 - Source of Acquisition 
 - Related Materials
 - Copyright Note
-- Associated
+- Associated Materials
 - Administrative History
 - Biographical Note
 - Title Varies
