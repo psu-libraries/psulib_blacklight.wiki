@@ -5,7 +5,7 @@ Generated bound-with entries from the catalog dump will use field 591.
 * Subfield `a`: parent title
 * Subfield `c`: parent catkey (`949c`)
 * Subfield `t`: parent format (`949t`)
-* Subfield `n`: parent call number (`949a`)
+* Subfield `n`: parent call number and copy number indicated by "c." (`949a`)
 
 
 When this comes straight from the The CAT, it will be just a `591a`, as `$c` is not valid in The CAT. This will help us differentiate between functional bound-with notes which should be linked to records and other bound-with notes, which should simply be displayed. `591a` are notes, `591ac` (+`tn`) are parent binding item.
