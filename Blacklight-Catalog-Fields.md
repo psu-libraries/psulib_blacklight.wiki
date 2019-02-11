@@ -72,7 +72,7 @@ all records will have one of these
 - Language Note
 - Restrictions on Access
 - Contents
-- Abstract
+- Summary
 - [Serial title info]
 - Continues
 - Continued By
