@@ -2,7 +2,7 @@ MARC records may contain several notes from a wide variety of optional note fiel
 
 These notes are primarily intended for display purposes, to convey more information about the item or record to the end user.
 
-Common/important notes are: 505 (Table of Contents) and 520 (Abstract). We will want to prioritize these notes and index the 505 in keyword search.
+Common/important notes are: `505` (Table of Contents) and `520` (Abstract). We will want to prioritize these notes and index the 505 in keyword search.
 
 ## Note Fields
 
