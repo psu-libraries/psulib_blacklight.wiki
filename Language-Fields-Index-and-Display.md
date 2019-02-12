@@ -30,13 +30,9 @@ And for the sake of completeness, the following fields are offered and can be fo
 | 041 | m | Language code of original accompanying materials other than librettos |
 | 041 | n | Language code of original libretto |
 
-## Traject and MARC_Languages
-
-The `marc_languages` function translates the language codes to English names of the languages. This will work for data from the `008[35-37]` or `041` subfields, which should all be using the same language codes.
-
 ## Language Fields for Facet
 
-Language as indexed from `008[35-37]` is the sidebar facet field.
+Language as indexed from `008[35-37]` is the sidebar facet field. The language codes are translated to English names of the languages. This will work for data from the `008[35-37]` or `041` subfields, which should all be using the same language codes.
 
 ## Language Fields for Advanced Search
 
@@ -44,4 +40,4 @@ Language won't be a field in Keyword search but will be in Advanced Search.
 
 ## Language Fields for Display
 
-In full-record page, display language labeled as `Language`. Remove default link to faceted search, as only searching by language isn't actually very helpful.
+In single item page, display language facet labeled as `Language`.
