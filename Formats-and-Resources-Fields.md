@@ -25,20 +25,19 @@ We will need to assess each of traject's parameters and either revise, rewrite, 
 | Thesis/Dissertation | 502 field present (included in traject) OR Leader(06-07) = am AND 008(24-27) includes "m" |
 | Video | ( 007(00) == m OR v ) OR (Leader(06) == g AND 008(33) == m OR v ) |
 
-## Faceting
+## Formats and Resources Faceting
 
 This field should continue to display (with updates) in the sidebar faceting of search results. It should be one of the few to display on the front page even before a search term is entered.
 
-## Advanced Search
+## Formats and Resources Fields in Advanced Search
 
 This field should be a dropdown in Advanced Search.
 
-## Search Results View
-
+## Formats and Resources Display 
+### Search Results View
 In search results, display format type icon beside material if no thumbnail image. Do not link.
 
-## Single Item View
-
+### Single Item View
 Display format as a text field (for now), do not link.
 
 ## Icon Matching
