@@ -22,7 +22,7 @@
    *  [Note Fields](https://github.com/psu-libraries/psulib_blacklight/wiki/Note-Fields-Index-and-Display)
    *  [Linking Serials Fields](https://github.com/psu-libraries/psulib_blacklight/wiki/Linking-Serials-Fields-\(Title,-Previous,-and-Successive-Publications\))
    *  [Bound-Withs](https://github.com/psu-libraries/psulib_blacklight/wiki/Bound-With-in-Linked-Notes)
-   *  [Formats in the CAT](https://github.com/psu-libraries/psulib_blacklight/wiki/Formats-and-Resources-in-The-CAT)
+   *  [Formats and Resources Fields](https://github.com/psu-libraries/psulib_blacklight/wiki/Formats-and-Resources-Fields)
 *  [Development Setup](https://github.com/psu-libraries/psulib_blacklight/blob/master/README.md)
     *  [Development Strategy](Development-Strategy)
     *  [How To Use Webpacker](How-To-Use-Webpacker)
