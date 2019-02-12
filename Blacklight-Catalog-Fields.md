@@ -183,7 +183,6 @@ Access/availability fields (these may be displayed outside the list):
 - 007 / Media Type
   - (we'll have to come up with a name for it... but it would be based on the 007... Stanford calls it Media Type and they're one of the few to do it. We have a real request for it for AV-type materials https://searchworks.stanford.edu/?f%5Baccess_facet%5D%5B%5D=At+the+Library ... I think they've got it too high, though, as)
 - Call Number 
-  - How this should behave:
   - A call number generally begins with 1-3 letters (most often 2). If an object's call number in the 050 begins with the two-letter code HM, it should be under HM and nested under H. Faceting to either H or HM should return this object.
 
 ## Sort by
