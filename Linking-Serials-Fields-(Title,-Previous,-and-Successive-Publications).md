@@ -1,12 +1,19 @@
-Serials titles are indexed as part of their records. The 780 and 785 fields are used to link previous versions of the serial and successive versions of the serial. These may be exact matches, titles which are split, titles which are merged, etc. For example, some large journals get split into several titles, Phys Rev A, B, C, etc. Some journals are taken over by another group. Some journals change title because they're being run by students and those students get overly-excited about terms like "Forum" vs. "Review."
+Serials titles are indexed as part of their records. The `780` and `785` fields are used to link previous versions of the serial and successive versions of the serial. These may be exact matches, titles which are split, titles which are merged, etc. For example, some large journals get split into several titles, Phys Rev A, B, C, etc. Some journals are taken over by another group. Some journals change title because they're being run by students and those students get overly-excited about terms like "Forum" vs. "Review."
 
-## Preceding and Succeeding Entries and Series Titles
+## Preceding and Succeeding Entries and Series Titles Fields
 
 | MARC fields | description |
 | --- | --- |
 | 245ab | [see Title fields](https://github.com/psu-libraries/psulib_blacklight/wiki/Title-Fields-Indexing-and-Display) |
 | 780 | preceding entry - different indicators specify whether the current title fully, partly, etc., continues the previous serial, in this entry |
 | 785 | succeeding entry - different indicators specify whether the listed title fully, partly, etc., continues this current serial |
+
+## Preceding and Succeeding Entries and Series Titles Search
+
+## Preceding and Succeeding Entries and Series Titles Facets
+
+## Preceding and Succeeding Entries and Series Titles Display
+On each record, the titles in these fields will be linked to search for that title, specifically the main title `title_245ab_tsim`. The previous and succeeding issues are the `245` title not the `440/490` title (which is of a series vs. a serial).
 
 | MARC Fields | Label |
 | --- | --- |
@@ -23,11 +30,3 @@ Serials titles are indexed as part of their records. The 780 and 785 fields are 
 | 785\|06\|iabdghkmnopqrstuxyz3 | Split Into |
 | 785\|07\|iabdghkmnopqrstuxyz3 | Merged to Form |
 | 785\|08\|iabdghkmnopqrstuxyz3 | Changed Back To |
-
-## Serial Fields Search
-
-## Serial Fields Facets
-
-## Serial Fields Display
-
-On each record, the titles in these fields will be linked to search for that title, specifically the `title_245ab_tsim`. The previous and succeeding issues are the 245 title not the 440/490 title (which is of a series vs. a serial).
