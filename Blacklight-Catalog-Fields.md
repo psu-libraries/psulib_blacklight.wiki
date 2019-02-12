@@ -15,6 +15,7 @@
   - Conference Author
   - Additional Creators
   - ISBN
+  - All Text
 - Title
   - Main Title (245ab)
   - Additional Titles
