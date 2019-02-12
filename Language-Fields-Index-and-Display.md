@@ -1,4 +1,4 @@
-MARC records include a primary language and supplemental language data. For faceting and initial release language display we will include only the primary language. In future releases, we may include secondary languages in additional fields.
+MARC records include a primary language and supplemental language data. For faceting and initial release language display we will include only the primary language, which is found in the fixed fields. In future releases, we may include secondary languages in additional fields.
 
 The current Cat only displays the supplemental language data in an unprocessed field, e.g.:
 
@@ -14,25 +14,15 @@ The first table contains the primary field which we will use for main facet/adva
 | --- | --- | --- |
 | 008 | [35-37] (character position, not subfield) | The 3-letter code for the primary language of the work is in this character position in the 008 field. We will use it for our faceting and display |
 
-And for the sake of completeness, the following fields are offered and can be followed up on here: Full documentation: https://www.oclc.org/bibformats/en/0xx/041.html
+Eventually, we may consider whether it would be useful to index options for subtitles/captions. However, as a rule, 041 subfields are not going to be useful for our work. The subtitle/caption field is being recorded for reference.
 
 | MARC Field | subfield | description |
 | --- | --- | --- |
-| 041 | a | Language code of text/sound track or separate title |
-| 041 | d | Language code of sung or spoken text |
 | 041 | j | Language code of subtitles or captions |
-| 041 | h | Language code of original |
-| 041 | b | Language code of summary or abstract |
-| 041 | e | Language code of librettos |
-| 041 | f | Language code of table of contents |
-| 041 | g | Language code of accompanying material other than librettos |
-| 041 | k | Language code of intermediate translations |
-| 041 | m | Language code of original accompanying materials other than librettos |
-| 041 | n | Language code of original libretto |
 
 ## Language Fields for Facet
 
-Language as indexed from `008[35-37]` is the sidebar facet field. The language codes are translated to English names of the languages. This will work for data from the `008[35-37]` or `041` subfields, which should all be using the same language codes.
+Language as indexed from `008[35-37]` is the sidebar facet field. The language codes are translated to English names of the languages.
 
 ## Language Fields for Advanced Search
 
