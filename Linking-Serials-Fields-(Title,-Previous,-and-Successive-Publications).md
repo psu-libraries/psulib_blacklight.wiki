@@ -30,3 +30,11 @@ On each record, the titles in these fields will be linked to search for that tit
 | 785\|06\|iabdghkmnopqrstuxyz3 | Split Into |
 | 785\|07\|iabdghkmnopqrstuxyz3 | Merged to Form |
 | 785\|08\|iabdghkmnopqrstuxyz3 | Changed Back To |
+
+## Search
+
+Include value in keyword search. 
+
+## Facet 
+
+none
