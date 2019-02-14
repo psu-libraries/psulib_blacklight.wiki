@@ -11,7 +11,7 @@ Currently The Cat operates based on the data which can be found in the 949t. How
 | Image | `Leader(06) == k` OR <br> `007(00) == (k OR r)` |
 | Kit | `Leader(06) = o` OR <br> `007(0) == o` |
 | Musical Score | `Leader(06) == (c OR d)` OR <br> `007(00) == q`|
-| Maps, Atlases, Globes | ( Leader(06) == e OR f ) OR ( 007(0) == a OR d )|
+| Maps, Atlases, Globes | `Leader(06) == (e OR f)` OR `007(0) == (a OR d)`|
 | Journal/Periodical | `Leader(06-07) == (ab OR as)` |
 | Thesis/Dissertation | `(Leader(06-07) = am AND 008(24-27) includes "m")` OR <br> `502 field present` |
 | Newspaper | `Leader(07) == s` AND <br> `008(21) == n` |
