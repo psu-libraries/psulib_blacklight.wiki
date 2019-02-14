@@ -7,7 +7,7 @@ Currently The Cat operates based on the data which can be found in the 949t. How
 | Audio | `Leader(06) == (i OR j)` OR <br> `007(00) == s` |
 | Book | `Leader(06-07) == ad OR am OR aa` |
 | Video | `(Leader(06) == g AND 008(33) == (m OR v))` OR <br> `007(00) == (m OR v)` |
-| Government Document | `Leader(06) == a` AND <br> `008(28) == (a OR c OR f OR i OR l OR m OR o OR s OR z)` AND <br> `260b OR 264b does NOT contain variations of "University Press"` (check traject) |
+| Government Document | `Leader(06) == a` AND <br> `008(28) == (a OR c OR f OR i OR l OR m OR o OR s OR z)` AND <br> `260b OR 264b does NOT contain variations of "University Press"` (include/retain traject check of 26x$b) |
 | Image | `Leader(06) == k` OR <br> `007(00) == (k OR r)` |
 | Kit | `Leader(06) = o` OR <br> `007(0) == o` |
 | Musical Score | `Leader(06) == (c OR d)` OR <br> `007(00) == q`|
