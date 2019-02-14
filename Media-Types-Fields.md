@@ -33,6 +33,21 @@ The following table has field-by-field logical tests which should be used to det
 |  |  | if value[4] == 's' | Blu-ray |
 |  |  | if value[4] == 'v' | DVD |
 |  |  | else | Other video |
+| 538a (alternate_script: false) | if contains `Bluray` OR `Blu-ray` OR `Blu ray` |  | Blu-ray |
+| | if contains  `VHS` |  | Videocassette (VHS) |
+| | if contains  `DVD` |  | DVD |
+| | if contains  `CAV` OR `CLV` |  | Laser disc
+| | if contains  `VCD` OR `Video CD` OR `VideoCD` |  | Video
+|  |  |  |  |
+|  |  |  |  |
+|  |  |  |  |
+|  |  |  |  |
+|  |  |  |  |
+|  |  |  |  |
+|  |  |  |  |
+|  |  |  |  |
+|  |  |  |  |
+|  |  |  |  |
 |  |  |  |  |
 |  |  |  |  |
 |  |  |  |  |
