@@ -14,10 +14,10 @@ The following table has field-by-field logical tests which should be used to det
 |  | contains `AVC` (case-insensitive) |  | Videocassette |
 |  | contains `ZVD` OR `MVD` (case-insensitive) |  | Laser disc |
 | 007 | when value[0] == 'g' | if value[1] == 's' | Slide |
-|  |  |  |  |
-|  |  |  |  |
-|  |  |  |  |
-|  |  |  |  |
+|  | when value[0] == 'h' |  | Microfilm/Microfiche |
+|  | when value[0] == 'k' | if value[1] == 'h' | Photo |
+|  | when value[0] == 'm' |  | Film |
+|  | when value[0] == 'r' |  | Remote-sensing image |
 |  |  |  |  |
 |  |  |  |  |
 |  |  |  |  |
