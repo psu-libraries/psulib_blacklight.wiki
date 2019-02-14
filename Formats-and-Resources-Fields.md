@@ -6,22 +6,21 @@ Currently The Cat operates based on the data which can be found in the 949t. How
 | Archives/Manuscripts | `Leader(06) == p` OR <br> `Leader(06-07) == (ac OR ta OR tm)` OR <br> `949t == ARCHIVES` |
 | Audio | `Leader(06) == (i OR j)` OR <br> `007(00) == s` |
 | Book | `Leader(06-07) == ad OR am OR aa` |
-| Games/Toys | `Leader(16) == (g OR w)` OR <br> `008(33) == (g OR w)` |
 | Video | `(Leader(06) == g AND 008(33) == (m OR v))` OR <br> `007(00) == (m OR v)` |
-| Government Document | `Leader(06) == a` AND <br> `008(28) == (a OR c OR f OR i OR l OR m OR o OR s OR z)` AND <br> `260b OR 264b does NOT contain variations of "University Press"` |
+| Government Document | `Leader(06) == a` AND <br> `008(28) == (a OR c OR f OR i OR l OR m OR o OR s OR z)` AND <br> `260b OR 264b does NOT contain variations of "University Press"` (check traject) |
 | Image | `Leader(06) == k` OR <br> `007(00) == (k OR r)` |
 | Kit | `Leader(06) = o` OR <br> `007(0) == o` |
-| Journal/Periodical | `Leader(06-07) == (ab OR as)` |
+| Musical Score | `Leader(06) == (c OR d)` OR <br> `007(00) == q`|
 | Maps, Atlases, Globes | ( Leader(06) == e OR f ) OR ( 007(0) == a OR d )|
-| Musical Score | ( Leader(06) == c OR d ) OR 007(00) == q|
-| Newspaper | Leader(07) == s AND 008(21) == n |
-| Proceeding/Congress | Leader(12) OR 008(29) == 1 . Also include/retain traject check of 65x|v for "Congresses" and variations thereupon (mostly typos) |
+| Journal/Periodical | `Leader(06-07) == (ab OR as)` |
+| Thesis/Dissertation | `(Leader(06-07) = am AND 008(24-27) includes "m")` OR <br> `502 field present` |
+| Newspaper | `Leader(07) == s` AND <br> `008(21) == n` |
+| Proceeding/Congress | `Leader(12)` OR <br> `008(29) == 1` <br> Also include/retain traject check of 65x|v for "Congresses" and variations thereupon (mostly typos). |
+| Games/Toys | `Leader(16) == (g OR w)` OR <br> `008(33) == (g OR w)` |
 | Instructional Material | `949t == INSTR-MATL` |
 | Juvenile Book | `949t = JUVENILEBK` |
 | Reporter | `949t == REPORTER` |
 | Statute | `949t == STATUTE` |
-| Thesis/Dissertation | 502 field present (included in traject) OR Leader(06-07) = am AND 008(24-27) includes "m" |
-
 
 ## Formats and Resources Faceting
 
