@@ -7,7 +7,7 @@ Currently The Cat operates based on the data which can be found in the 949t. How
 | Audio | `Leader(06) == (i OR j)` OR <br> `007(00) == s` |
 | Book | `Leader(06-07) == ad OR am OR aa` |
 | Games/Toys | `Leader(16) == (g OR w)` OR  <br> `008(33) == (g OR w)` |
-| Government Document | 008(28) == a OR c OR f OR i OR l OR m OR o OR s OR z AND Leader(06) == a AND 26x$b does NOT contain variations of "University Press" (this is built into Traject, so we wouldn’t have to add that logic ourselves) |
+| Government Document | `Leader(06) == a` AND <br> `008(28) == (a OR c OR f OR i OR l OR m OR o OR s OR z)` AND <br> `260b OR 264b does NOT contain variations of "University Press"` |
 | Image | Leader(06) == k OR ( 007(00) == k OR r ) |
 | Instructional Material | 949t == INSTR-MATL |
 | Journal/Periodical | Leader(06-07) == ab OR as |
