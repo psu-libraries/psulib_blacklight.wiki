@@ -3,3 +3,10 @@ While the [Formats](https://github.com/psu-libraries/psulib_blacklight/wiki/Form
 This field will only be used for faceting and advanced search.
 
 ## Indexing
+
+The following table has field-by-field logical tests which should be used to determine media type. Because of the nested nature of some fields (e.g. when 007 value[0] is 's' and it's in the library and value[1] is d and value [3] is b, then it's a vinyl disc), these are split into two columns.
+
+| field | main test| sub-test | label |
+| --- | --- | --- | ---|
+|  |  |  |  |
+
