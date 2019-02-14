@@ -47,3 +47,15 @@ The following table has field-by-field logical tests which should be used to det
 |  | contains `photograph` (case-insensitive) |  | Photo |
 |  | contains `remote-sensing image` OR `remote sensing image` (case-insensitive) |  | Remote-sensing image |
 |  | contains `slide` (case-insensitive) |  | Slide |
+
+## Facet
+
+This should be displayed in the [Media Type location in facets](https://github.com/psu-libraries/psulib_blacklight/wiki/Blacklight-Catalog-Fields#facets)
+
+## Advanced Search
+
+Include in Advanced Search.
+
+## Temporary Documentation
+
+This gist, based on Stanford but adapted in consultation with our AV cataloger and head of the music/media library https://gist.github.com/ruthtillman/4435d1755fabc6c362d0c30d71f79987 would be our starting point but can be deleted from the wiki once it's been added to the code/adapted/streamlined as needed. Of note, the field will need to be made unique once it's done being built.
