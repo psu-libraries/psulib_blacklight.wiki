@@ -3,10 +3,10 @@ Currently The Cat operates based on the data which can be found in the 949t. How
 ## Indexing
 | Label | Indexing Logic |
 | --- | --- |
-| Archives/Manuscripts | Leader(06) == p OR ( Leader(06-07) == ac OR ta OR tm ) OR 949t == ARCHIVES |
-| Audio | ( Leader(06) == i OR j ) OR 007(00) == s |
-| Book | Leader(06-07) == ad OR am OR aa |
-| Games/Toys | ( Leader(16) == g OR w ) OR ( 008(33) == g OR w ) |
+| Archives/Manuscripts | `Leader(06) == p` OR <br> `Leader(06-07) == (ac OR ta OR tm)` OR <br> `949t == ARCHIVES` |
+| Audio | `Leader(06) == (i OR j)` OR <br> `007(00) == s` |
+| Book | `Leader(06-07) == ad OR am OR aa` |
+| Games/Toys | `Leader(16) == (g OR w)` OR  <br> `008(33) == (g OR w)` |
 | Government Document | 008(28) == a OR c OR f OR i OR l OR m OR o OR s OR z AND Leader(06) == a AND 26x$b does NOT contain variations of "University Press" (this is built into Traject, so we wouldn’t have to add that logic ourselves) |
 | Image | Leader(06) == k OR ( 007(00) == k OR r ) |
 | Instructional Material | 949t == INSTR-MATL |
