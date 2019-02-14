@@ -18,12 +18,12 @@ The following table has field-by-field logical tests which should be used to det
 |  | when value[0] == 'k' | if value[1] == 'h' | Photo |
 |  | when value[0] == 'm' |  | Film |
 |  | when value[0] == 'r' |  | Remote-sensing image |
-|  |  |  |  |
-|  |  |  |  |
-|  |  |  |  |
-|  |  |  |  |
-|  |  |  |  |
-|  |  |  |  |
+|  | when value[0] == 's' AND the item is physically available at library/not online | if value[1] == 'd' AND value[3] == 'b' | Vinyl disc |
+|  |  | if value[1] == 'd' AND value[3] == 'c' | 45 rpm disc |
+|  |  | if value[1] == 'd' AND value[3] == 'd' | 78 rpm disc |
+|  |  | if value[1] == 'd' AND value[3] == 'f' | CD |
+|  |  | if value[1] == 'e' | Cylinder |
+|  |  | if value[1] == 'w' | Wire recording |
 |  |  |  |  |
 |  |  |  |  |
 |  |  |  |  |
