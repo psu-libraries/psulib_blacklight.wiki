@@ -37,12 +37,12 @@ The following table has field-by-field logical tests which should be used to det
 | | if contains  `VHS` |  | Videocassette (VHS) |
 | | if contains  `DVD` |  | DVD |
 | | if contains  `CAV` OR `CLV` |  | Laser disc
-| | if contains  `VCD` OR `Video CD` OR `VideoCD` |  | Video
-|  |  |  |  |
-|  |  |  |  |
-|  |  |  |  |
-|  |  |  |  |
-|  |  |  |  |
+| | if contains  `VCD` OR `Video CD` OR `VideoCD` |  | Video CD |
+| 300b AND 347b (alternate script false) | if contains MP4 |  | MPEG-4 |
+|  | if contains  `VCD` OR `Video CD` OR `VideoCD` |  | Video CD |
+| 300a AND 338a | contains `audio roll` OR `piano roll` OR `organ roll` |  | Piano/Organ roll |
+| 300{ATOZ} | if value =~ %r{(sound|audio) discs? (\((ca. )?\d+.*\))?\D+((digital|CD audio)\D*[,\;.])? (c )?(4 3/4|12 c)} | unless value =~ /(DVD|SACD|blu[- ]?ray)/ | CD |
+|  | if value =~ %r{33(\.3| 1/3) ?rpm} | if value =~ /(10|12) ?in/ | Vinyl disc |
 |  |  |  |  |
 |  |  |  |  |
 |  |  |  |  |
