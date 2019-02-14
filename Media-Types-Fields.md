@@ -9,10 +9,19 @@ The following table has field-by-field logical tests which should be used to det
 | field | main test| sub-test | label |
 | --- | --- | --- | ---|
 | 949a | contains `BLU-RAY` (case-insensitive) |  | Blu-ray |
-|  | contains `ZVC` OR `ARTVC` OR `MVC` |  | Videocassette (VHS) |
-|  | contains `ZDVD` OR `ARTDVD` OR `MDVD` OR `ADVD` OR `DVD` |  | DVD |
-|  | contains `AVC` |  | Videocassette |
-|  | contains `ZVD` OR `MVD |  | Laser disc |
+|  | contains `ZVC` OR `ARTVC` OR `MVC` (case-insensitive) |  | Videocassette (VHS) |
+|  | contains `ZDVD` OR `ARTDVD` OR `MDVD` OR `ADVD` OR `DVD` (case-insensitive) |  | DVD |
+|  | contains `AVC` (case-insensitive) |  | Videocassette |
+|  | contains `ZVD` OR `MVD` (case-insensitive) |  | Laser disc |
+| 007 | when value[0] == 'g' | if value[1] == 's' | Slide |
+|  |  |  |  |
+|  |  |  |  |
+|  |  |  |  |
+|  |  |  |  |
+|  |  |  |  |
+|  |  |  |  |
+|  |  |  |  |
+|  |  |  |  |
 |  |  |  |  |
 |  |  |  |  |
 |  |  |  |  |
