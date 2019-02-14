@@ -8,11 +8,11 @@ The following table has field-by-field logical tests which should be used to det
 
 | field | main test| sub-test | label |
 | --- | --- | --- | ---|
-| 949a | contains `BLU-RAY` |  | Blu-ray |
+| 949a | contains `BLU-RAY` (case-insensitive) |  | Blu-ray |
 |  | contains `ZVC` OR `ARTVC` OR `MVC` |  | Videocassette (VHS) |
 |  | contains `ZDVD` OR `ARTDVD` OR `MDVD` OR `ADVD` OR `DVD` |  | DVD |
 |  | contains `AVC` |  | Videocassette |
-|  |  |  |  |
+|  | contains `ZVD` OR `MVD |  | Laser disc |
 |  |  |  |  |
 |  |  |  |  |
 |  |  |  |  |
