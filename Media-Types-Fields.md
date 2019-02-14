@@ -24,11 +24,17 @@ The following table has field-by-field logical tests which should be used to det
 |  |  | if value[1] == 'd' AND value[3] == 'f' | CD |
 |  |  | if value[1] == 'e' | Cylinder |
 |  |  | if value[1] == 'w' | Wire recording |
+|  |  | if value[1] == 'q' | Piano/Organ roll |
+|  |  | if value[6] == 'j' | Audiocassette |
+|  | when value[0] == 'v' | if value[4] =='a' OR 'i' OR 'j' | Videocassette (Beta) |
+|  |  | if value[4] == 'b' | Videocassette (VHS) |
+|  |  | if value[4] == 'g' | Laser disc |
+|  |  | if value[4] == 'q' | Hi-8 mm |
+|  |  | if value[4] == 's' | Blu-ray |
+|  |  | if value[4] == 'v' | DVD |
+|  |  | else | Other video |
 |  |  |  |  |
 |  |  |  |  |
 |  |  |  |  |
 |  |  |  |  |
 |  |  |  |  |
-|  |  |  |  |
-|  |  |  |  |
-
