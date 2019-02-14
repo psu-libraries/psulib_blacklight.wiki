@@ -15,5 +15,6 @@ and drop-down to limit results:
 - Language
 - Location (not all locations, see [library faceting and location management](https://github.com/psu-libraries/psulib_blacklight/wiki/Library-Faceting-and-Locations-Management))
 - Format (we may rename)
+- Media Type
 
 These fields should at least be ones we can combine by an AND or an OR, possible also a NOT.
