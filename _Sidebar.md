@@ -23,6 +23,7 @@
    *  [Linking Serials Fields](https://github.com/psu-libraries/psulib_blacklight/wiki/Linking-Serials-Fields-\(Title,-Previous,-and-Successive-Publications\))
    *  [Bound-Withs](https://github.com/psu-libraries/psulib_blacklight/wiki/Bound-With-in-Linked-Notes)
    *  [Formats and Resources Fields](https://github.com/psu-libraries/psulib_blacklight/wiki/Formats-and-Resources-Fields)
+   *  [Media Type Fields](https://github.com/psu-libraries/psulib_blacklight/wiki/Media-Types-Fields)
 *  [Development Setup](https://github.com/psu-libraries/psulib_blacklight/blob/master/README.md)
     *  [Development Strategy](Development-Strategy)
     *  [How To Use Webpacker](How-To-Use-Webpacker)
