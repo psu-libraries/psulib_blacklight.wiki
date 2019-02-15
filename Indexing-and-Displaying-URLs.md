@@ -10,9 +10,9 @@ We are separating two or three kinds of URLs (856) for display/use in records: f
 
 Labels:
 
-`*0` - Access Online:
-`*1` - 
-`*2` - 
+* `*0` - Access Online:
+* `*1` - 
+* `*2` - 
 
 Text:
 
