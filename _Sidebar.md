@@ -14,6 +14,7 @@
    *  [Display Fields](https://github.com/psu-libraries/psulib_blacklight/wiki/Blacklight-Catalog-Fields)
    *  [Title Fields](https://github.com/psu-libraries/psulib_blacklight/wiki/Title-Fields-Indexing-and-Display)
    *  [Author and Creator Fields](https://github.com/psu-libraries/psulib_blacklight/wiki/Author-Creator-Fields-Indexing-and-Display)
+   *  [Indexing and Displaying URLs](https://github.com/psu-libraries/psulib_blacklight/wiki/Indexing-and-Displaying-URLs)
    *  [Publication and Edition Fields](https://github.com/psu-libraries/psulib_blacklight/wiki/Publication-Info-Fields-Index-and-Display)
    *  [Material Characteristics Fields](https://github.com/psu-libraries/psulib_blacklight/wiki/Material-Characteristics-Fields)
    *  [Language Fields](https://github.com/psu-libraries/psulib_blacklight/wiki/Language-Fields-Index-and-Display)
