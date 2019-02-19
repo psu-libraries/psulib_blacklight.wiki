@@ -18,7 +18,7 @@ The `300` fields describe the physical characteristics, intellectual characteris
 | `380a` | Form of the work, e.g. Play | Form of work | Yes |
 | `384a3` |  | Musical Key | Yes |
 | `382abdenprst3` |  | Medium of Performance | Yes |
-| `383abcde` | Numeric designation of musical work, opus numbers, etc. | Musical Work Number | Yes |
+| `383abcde` | Numeric designation of musical work, opus numbers, etc. Will need separators `;` between each instance of `abcd` subfields, `e` subfield does not require separator before it. | Musical Work Number | Yes |
 | `385ma` | characteristics of the audience  (m: a)| Audience | Yes |
 
 ## Display
