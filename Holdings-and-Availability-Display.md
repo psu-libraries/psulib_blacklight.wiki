@@ -80,9 +80,9 @@ It may require some logic, such as "Not Available" if chargeable == false. IF ch
 
 At bottom of each record, a large button to expand to View Availability. Followed by a list of one library, 2 libraries, or say "Multiple Libraries." Do we get these library values from the faceting? Examples: Stanford's & Temple's. Temple includes colors for theirs. That might be advanced.
 
-[holdings_button_two.png]
+[Holdings Two Libraries](https://psu.app.box.com/file/412380755255)
 
-[holdings_button_multiple.png]
+[Holdings Multiple Libraries](https://psu.app.box.com/file/412408962637)
 
 ### Display Expanded Holdings on Search Results
 
