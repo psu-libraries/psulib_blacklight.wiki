@@ -4,7 +4,7 @@
     *  [Advanced Search](https://github.com/psu-libraries/psulib_blacklight/wiki/Advanced-Search)
     *  [Browse Items By Library of Congress Call Number](https://github.com/psu-libraries/psulib_blacklight/wiki/Browse-Items-by-Library-of-Congress-Call-Number)
     *  [Nearby on Shelf](https://github.com/psu-libraries/psulib_blacklight/wiki/Nearby-on-Shelf)
-    *  [Availability Display](https://github.com/psu-libraries/psulib_blacklight/wiki/Availability-Display)
+    *  [Availability Display](https://github.com/psu-libraries/psulib_blacklight/wiki/Holdings-and-Availability-Display)
     *  [My Account](https://github.com/psu-libraries/psulib_blacklight/wiki/My-Account-Components)
     *  [Holds and ILL](https://github.com/psu-libraries/psulib_blacklight/wiki/Holds-and-ILL)
     *  [Requesting Items with Aeon](https://github.com/psu-libraries/psulib_blacklight/wiki/Requesting-Items-with-Aeon)
