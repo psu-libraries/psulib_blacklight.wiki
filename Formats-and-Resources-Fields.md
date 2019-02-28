@@ -6,7 +6,7 @@ Currently The Cat operates based on the data which can be found in the 949t. How
 | Government Document | `Leader(06) == a` AND <br> `008(28) == (a OR c OR f OR i OR l OR m OR o OR s OR z)` AND <br> `260b OR 264b does NOT contain variations of "University Press"` |
 | Journal/Periodical | `Leader(06-07) == (ab OR as)` |
 | Book | `Leader(06-07) == ad OR am OR aa` |
-| Archives/Manuscripts | `Leader(06) == p` OR <br> `Leader(06-07) == (ac OR ta OR tm)` OR <br> `949t == ARCHIVES` |
+| Archives/Manuscripts | `949t == ARCHIVES` OR <br> `Leader(06) == p` OR <br> `Leader(06-07) == (ac OR ta OR tm)` |
 | Thesis/Dissertation | `(Leader(06-07) = am AND 008(24-27) includes "m")` OR <br> `502 field present` |
 | Musical Score | `Leader(06) == (c OR d)` OR <br> `007(00) == q`|
 | Maps, Atlases, Globes | `Leader(06) == (e OR f)` OR `007(0) == (a OR d)`|
