@@ -15,7 +15,8 @@ Currently The Cat operates based on the data which can be found in the 949t. How
 | Image | `Leader(06) == k` OR <br> `007(0) == (k OR r)` |
 | Kit | `Leader(06) = o` OR <br> `007(0) == o` |
 | Newspaper | `Leader(07) == s` AND <br> `008(21) == n` |
-| Proceeding/Congress | `Leader(12)` OR <br> `008(29) == 1` <br> Also include/retain traject check of 65x|v for "Congresses" and variations thereupon (mostly typos). |
+| Proceeding/Congress | `Leader(12)` OR <br> `008(29) == 1` |
+| Congress | Check `6xx$v` for "Congresses" and variations thereupon (mostly typos). (Note: this format will be dropped after testing against `Proceeding/Congress` to make sure the above rule captures all.) |
 | Games/Toys | `Leader(16) == (g OR w)` OR <br> `008(33) == (g OR w)` |
 | Instructional Material | `949t == INSTR-MATL` |
 | Juvenile Book | `949t = JUVENILEBK` |
