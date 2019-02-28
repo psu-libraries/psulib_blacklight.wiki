@@ -178,7 +178,7 @@ Access/availability fields (these may be displayed outside the list):
 - UP Library
 - Format
 - Language
-- Publication Year
+- Publication Year (range or slider?)
 - Topic
 - Genre
 - 007 / Media Type
