@@ -178,7 +178,7 @@ Access/availability fields (these may be displayed outside the list):
 - UP Library
 - Format
 - Language
-- Publication Year (range or slider?)
+- Publication Year - box range (similar to Princeton/Stanford/etc, but without the slider)
 - Topic
 - Genre
 - 007 / Media Type
