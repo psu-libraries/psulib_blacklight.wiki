@@ -8,11 +8,11 @@ Currently The Cat operates based on the data which can be found in the 949t. How
 | Book | `Leader(06-07) == ad OR am OR aa` |
 | Archives/Manuscripts | `949t == ARCHIVES` OR <br> `Leader(06) == p` OR <br> `Leader(06-07) == (ac OR ta OR tm)` |
 | Thesis/Dissertation | `(Leader(06-07) = am AND 008(24-27) includes "m")` OR <br> `502 field present` |
-| Musical Score | `Leader(06) == (c OR d)` OR <br> `007(00) == q`|
+| Musical Score | `Leader(06) == (c OR d)` OR <br> `007(0) == q`|
 | Maps, Atlases, Globes | `Leader(06) == (e OR f)` OR `007(0) == (a OR d)`|
-| Video | `(Leader(06) == g AND 008(33) == (m OR v))` OR <br> `007(00) == (m OR v)` |
-| Audio | `Leader(06) == (i OR j)` OR <br> `007(00) == s` |
-| Image | `Leader(06) == k` OR <br> `007(00) == (k OR r)` |
+| Video | `(Leader(06) == g AND 008(33) == (m OR v))` OR <br> `007(0) == (m OR v)` |
+| Audio | `Leader(06) == (i OR j)` OR <br> `007(0) == s` |
+| Image | `Leader(06) == k` OR <br> `007(0) == (k OR r)` |
 | Kit | `Leader(06) = o` OR <br> `007(0) == o` |
 | Newspaper | `Leader(07) == s` AND <br> `008(21) == n` |
 | Proceeding/Congress | `Leader(12)` OR <br> `008(29) == 1` <br> Also include/retain traject check of 65x|v for "Congresses" and variations thereupon (mostly typos). |
