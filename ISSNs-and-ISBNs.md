@@ -10,7 +10,16 @@ These should be displayed in records but will also be needed in search, since th
 
 Note 1. ISBNs, in particular, may get reused by publishers. This is generally a result of poor data management practices.
 
-## Display
+## Regex
+
+ISSN: `/^\d{4}-\d{3}[X\d]\D*$/`
+
+ISBNs, (for data without hyphens)
+
+ISBN 10 digits: `/^\d{9}[\dX].*/`
+ISBN 13 digits: `/^(978|979)\d{9}[\dX].*/`
+Fallback ISBN 13 digits: `/^\d{12}[\dX].*/`
+## Fields
 
 | MARC field | description | expected formatting | label |
 | --- | --- | --- | --- |
