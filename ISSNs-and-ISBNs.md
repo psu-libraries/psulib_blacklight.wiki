@@ -35,6 +35,8 @@ ISBNs, (for data without hyphens)
 
 ## Display
 
+We'll display each separately.
+
 For ISBN display, we will include all values with qualifying fields. For ISSN display, we will only use the subfield a, the valid ISSN.
 
 ## Search
