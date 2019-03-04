@@ -14,8 +14,8 @@ Note 1. ISBNs, in particular, may get reused by publishers. This is generally a 
 
 | MARC field | description | expected formatting | label |
 | --- | --- | --- | --- |
-| 020a | an identifier for a book or similar bibliographic resource. Subfield a is the primary identifier. | 10 or 13 digits or final X, formatted without hyphens | ISBN |
-| 020z | Subfield Z is for canceled or problem ISBNs. We should index this for search but not display | same as above | [search only] |
+| 020acqz | an identifier for a book or similar bibliographic resource. Subfield a is the primary identifier. z is a cancelled one. The. | expected value of a or z is 10 or 13 digits or final X, formatted without hyphens | ISBN |
+| 020az | these are the two possible actual values, without the qualifying/descriptive info for display | same as above | [search only] |
 | 022a | an identifier for a serial or periodical resource. subfield a is the primary identifier. | 8 digits or final X, formatted as NNNN-NNNN | ISSN |
 | 022l:022m:022y:022z | These fields are for linking or are canceled or inaccurate ISSNs which people still may use to search for materials using outdated info | 8 digits or final X, formatted as NNNN-NNNN | [search only] |
 
