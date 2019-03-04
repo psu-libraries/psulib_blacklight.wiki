@@ -2,7 +2,11 @@
 
 ISSNs and ISBNs are supposedly-unique<sup>1</sup> identifiers for serials and books (respectively) which can be used to locate materials. ISSNs and ISBNs are composed of numbers and possibly the upper-case letter "X" in the final position (check-digit). They may be displayed with hyphens or without hyphens.
 
+### ISSNs
+
 ISSNs should consist of 8 digits (or X), possibly with a hyphen in the middle, e.g. 0090-001X or 00448399. In catalog records, these should have the hyphen. However, people searching may or may not enter the hyphen. A record may contain multiple ISSNs, since one may be for the electronic version of the periodical and one for the print.
+
+### ISBNs
 
 ISBNs come in two lengths, 10 and 13 digits (or X). These may be hyphenated in quite a few ways (depending on the country in which the item was published). In the catalog records, these should _not_ have the hyphens. A record may contain many ISBNs, since there will be different ISBNs for different versions such as hardcover and paperback. These are often included in the same record.
 
