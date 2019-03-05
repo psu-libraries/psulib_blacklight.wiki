@@ -27,7 +27,8 @@ Note 1. ISBNs, in particular, may get reused by publishers. This is generally a 
 
 We'll display each separately.
 
-For ISBN display, we will include all values with qualifying fields. For ISSN display, we will only use the subfield a, the valid ISSN.
+* For `ISBN` display, we include all values with qualifying fields. 
+* For `ISSN` display, we only use the subfield a, the valid ISSN.
 
 ## Search
 
