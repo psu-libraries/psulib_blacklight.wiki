@@ -26,12 +26,13 @@ ISBNs, (for data without hyphens)
 
 ## MARC Fields
 
+
 | MARC field | description | expected formatting | label | usage |
 | --- | --- | --- | --- | --- |
 | 020acqz | an identifier for a book or similar bibliographic resource. Subfield a is the primary identifier. z is a cancelled one. c & q are descriptive info intended for display (e.g. specifying that an ISBN is for the hardback). | expected value of a or z is 10 or 13 digits or final X, formatted without hyphens | ISBN | Display |
-| 020az | these are the two possible actual values, without the qualifying/descriptive info for display | same as above |  | Index |
+| 020az | these are the two possible actual values, without the qualifying/descriptive info for display | With and without hyphens |  | Index |
 | 022a | an identifier for a serial or periodical resource. subfield a is the primary identifier. We will only display 022a. | 8 digits or final X, formatted as NNNN-NNNN | ISSN | Display |
-| 022a:022l:022m:022y:022z | Includes fields used for linking or are canceled or inaccurate ISSNs which people still may use to search for materials using outdated info | 8 digits or final X, formatted as NNNN-NNNN | | Display |
+| 022a:022l:022m:022y:022z | Includes fields used for linking or are canceled or inaccurate ISSNs which people still may use to search for materials using outdated info | 8 digits or final X, formatted as NNNN-NNNN | With and without hyphens | Index |
 
 ## Display
 
