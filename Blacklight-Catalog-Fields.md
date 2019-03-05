@@ -85,9 +85,10 @@ all records will have one of these
 - Asborbs in Part
 - Asborbed in Part By
 - Separated From
-- Split Into 
+- Split Into
 - Merged to Form
 - Changed Back To
+- Dates of Publication and/or Sequential Designation
 - Additional Creators
 - Subject (order by): 
   - Library of Congress Subject
