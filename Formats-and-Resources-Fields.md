@@ -25,7 +25,7 @@ Currently The Cat operates based on the data which can be found in the 949t. How
 
 ## Formats and Resources Faceting
 
-This field should continue to display (with updates) in the sidebar faceting of search results. It should be one of the few to display on the front page even before a search term is entered.
+Format facet is displayed in the sidebar faceting of search results. It displays on the front page even before a search term is entered.
 
 ## Formats and Resources Fields in Advanced Search
 
@@ -33,15 +33,12 @@ This field should be a dropdown in Advanced Search.
 
 ## Formats and Resources Display 
 ### Search Results View
-In search results, display format type icon beside material if no thumbnail image. Do not link.
+In search results, without a label, display format type icon beside material if no thumbnail image. Do not link.
 
 ### Single Item View
 Display format as a text field (for now), do not link.
 
 ## Icon Matching
-
-Draft is just using FontAwesome. We will replace with whatever we actually use.
-
 | Label | Indexing Logic |
 | --- | --- |
 | Archives/Manuscripts | https://fontawesome.com/icons/archive |
