@@ -2,9 +2,9 @@ We are separating two or three kinds of URLs (`856`) for display/use in records:
 
 | 856 subfields | type of link | single record label | results label |
 | --- | --- | --- | --- |
-| `*0` | Resource - fulltext | Access Online | Access Online |
+| `*0` | Fulltext | Access Online | Access Online |
 | `*1` | Version/Partial - version of the resource (sometimes this is used to link to a digitized version of the resource, which is normally `*0`) | Access Online | not displayed |
-| `*2` | Related resource - supplemental (this may be a finding aid) | View More Online | not displayed |
+| `*2` | Supplemental (this may be a finding aid) | View More Online | not displayed |
 
 ## Indexing
 
