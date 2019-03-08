@@ -1,8 +1,8 @@
-We are separating two or three kinds of URLs (`856`) for display/use in records: fulltext, version or partial, and supplemental URLs. When coded correctly, URLs can be identified by the following factors:
+We are separating two or three kinds of URLs (`856u`) for display/use in records: fulltext, version or partial, and supplemental URLs. When coded correctly, URLs can be identified by the following factors:
 
 | 856 indicator | type of link | single record label | results label |
 | --- | --- | --- | --- |
-| `*0` | Fulltext | Access Online | Access Online |
+| `*0` | Fulltext (note: fulltext may also be found by examining `z` and `3` for magic words that suggest it is, regardless of indicator.) | Access Online | Access Online |
 | `*1` | Version/Partial - version of the resource (sometimes this is used to link to a digitized version of the resource, which is normally `*0`) | Access Online | not displayed |
 | `*2` | Supplemental (this may be a finding aid) | View More Online | not displayed |
 
