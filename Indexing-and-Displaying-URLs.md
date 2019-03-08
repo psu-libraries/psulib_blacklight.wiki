@@ -1,10 +1,10 @@
 We are separating two or three kinds of URLs (`856`) for display/use in records: fulltext, version or partial, and supplemental URLs. When coded correctly, URLs can be identified by the following factors:
 
-| 856 subfields | type of link | index as | single record label | results label |
-| --- | --- | --- | --- | --- |
-| *0 | Resource | fulltext url | Access Online | Access Online |
-| *1 | Version of the resource (sometimes this is used to link to a digitized version of the resource, which is normally *0) | version url | Access Online | not displayed |
-| *2 | Related resource (this may be a finding aid) | supplemental url | View More Online | not displayed |
+| 856 subfields | type of link | single record label | results label |
+| --- | --- | --- | --- |
+| `*0` | Resource - fulltext | Access Online | Access Online |
+| `*1` | Version - version of the resource (sometimes this is used to link to a digitized version of the resource, which is normally `*0`) | Access Online | not displayed |
+| `*2` | Related resource - supplemental (this may be a finding aid) | View More Online | not displayed |
 
 ## Indexing
 
