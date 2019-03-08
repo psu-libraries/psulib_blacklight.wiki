@@ -1,4 +1,4 @@
-We are separating two or three kinds of URLs (856) for display/use in records: fulltext, version or partial, and supplemental URLs. When coded correctly, URLs can be identified by the following factors:
+We are separating two or three kinds of URLs (`856`) for display/use in records: fulltext, version or partial, and supplemental URLs. When coded correctly, URLs can be identified by the following factors:
 
 | 856 subfields | type of link | index as | single record label | results label |
 | --- | --- | --- | --- | --- |
@@ -8,9 +8,7 @@ We are separating two or three kinds of URLs (856) for display/use in records: f
 
 ## Indexing
 
-We will want to index these three kinds of URLs separately so that we can display them all on single item view but only fulltext on the search results page.
-
-Note, this should just be indexed for display, not search, because searching by URL just isn't a thing.
+No indexing, just storing, because searching by URL just isn't a thing.
 
 ## Link Text
 
