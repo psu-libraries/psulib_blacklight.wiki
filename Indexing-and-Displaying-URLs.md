@@ -12,13 +12,14 @@ We will want to index these three kinds of URLs separately so that we can displa
 
 Note, this should just be indexed for display, not search, because searching by URL just isn't a thing.
 
-## Display
+## Link Text
 
-Link Text:
+While the 856 fields are supposed to include link text, this text varies so widely that it's rarely useful. 
 
-While the 856 fields are supposed to include link text, this text varies so widely that it's rarely useful. Instead, it might be more helpful to come up with standardized link display text. I would suggest we start with the domain of the website to which it's linking (captured/returned using regex? using Ruby function?). See [this record's JSTOR link](https://catalog.princeton.edu/catalog/10459748). Some catalogs have more advanced links, which include a name and even icon for the target website. That's not an MVP feature but we may consider it.
+Use the domain. See [this record's JSTOR link](https://catalog.princeton.edu/catalog/10459748). 
 
-Testing needed:
+Some catalogs have more advanced links, which include a name and even icon for the target website. That's not an MVP feature but we may consider it.
+
+## Testing needed:
 
 for the enormous serials solutions links, we'd want to just reduce the URL to serialssolutions.com.
-
