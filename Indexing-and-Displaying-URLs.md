@@ -26,9 +26,3 @@ for the enormous serials solutions links, we'd want to just reduce the URL to se
 
 In search results, display link to fields which come from `*0`.
 
-### Single Record Display
-
-Combine `*0` and `*1` for display as Access Online.
-
-Display `*2` as View More Online.
-
