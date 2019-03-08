@@ -1,6 +1,6 @@
 We are separating two or three kinds of URLs (`856`) for display/use in records: fulltext, version or partial, and supplemental URLs. When coded correctly, URLs can be identified by the following factors:
 
-| 856 subfields | type of link | single record label | results label |
+| 856 indicator | type of link | single record label | results label |
 | --- | --- | --- | --- |
 | `*0` | Fulltext | Access Online | Access Online |
 | `*1` | Version/Partial - version of the resource (sometimes this is used to link to a digitized version of the resource, which is normally `*0`) | Access Online | not displayed |
