@@ -42,7 +42,7 @@ Display format as a text field (for now), do not link.
 | Archives/Manuscripts | https://fontawesome.com/icons/archive |
 | Audio | https://fontawesome.com/icons/volume-up |
 | Book | https://fontawesome.com/icons/book |
-| Games/Toys | maybe something from Chess? https://fontawesome.com/icons?d=gallery&c=chess |
+| Games/Toys | https://fontawesome.com/icons?d=gallery&c=chess |
 | Government Document | https://fontawesome.com/icons/file-alt |
 | Image | https://fontawesome.com/icons/image  |
 | Instructional Material | https://fontawesome.com/icons/chalkboard-teacher |
