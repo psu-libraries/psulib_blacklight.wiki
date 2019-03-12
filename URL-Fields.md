@@ -17,8 +17,7 @@ While the 856 fields are supposed to include link text, this text varies so wide
 
 Use the domain. See [this record's JSTOR link](https://catalog.princeton.edu/catalog/10459748). 
 
+For the enormous serials solutions links, we'd want to just reduce the URL to serialssolutions.com.
+
 Some catalogs have more advanced links, which include a name and even icon for the target website. That's not an MVP feature but we may consider it.
 
-## Testing needed:
-
-for the enormous serials solutions links, we'd want to just reduce the URL to serialssolutions.com.
