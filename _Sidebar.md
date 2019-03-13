@@ -24,7 +24,7 @@
    *  [Note Fields](https://github.com/psu-libraries/psulib_blacklight/wiki/Note-Fields-Index-and-Display)
    *  [Linking Serials Fields](https://github.com/psu-libraries/psulib_blacklight/wiki/Linking-Serials-Fields-\(Title,-Previous,-and-Successive-Publications\))
    *  [Bound-Withs](https://github.com/psu-libraries/psulib_blacklight/wiki/Bound-With-in-Linked-Notes)
-   *  [Formats and Resources Fields](https://github.com/psu-libraries/psulib_blacklight/wiki/Formats)
+   *  [Formats](https://github.com/psu-libraries/psulib_blacklight/wiki/Formats)
    *  [Media Type Fields](https://github.com/psu-libraries/psulib_blacklight/wiki/Media-Types-Fields)
 *  [Development Setup](https://github.com/psu-libraries/psulib_blacklight/blob/master/README.md)
     *  [Development Strategy](Development-Strategy)
