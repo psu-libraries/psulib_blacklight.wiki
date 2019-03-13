@@ -1,4 +1,6 @@
-The Cat operates based on the data which can be found in the `949t`. However, we will be using a combination of data from the record's leader and some `949t`s to assign format types to records. We will have a separate indexing parameter for the physical format of the item, such as microfiche, DVD, etc.
+The Cat operates based on the data which can be found in the `949t`. However, we will be using a combination of data from the record's leader and some `949t`s to assign format types to records. 
+
+Aside: We will have a separate indexing parameter for the physical format of the item, such as microfiche, DVD, etc.
 
 ## Indexing
 | Label | Indexing Logic |
