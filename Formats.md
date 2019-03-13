@@ -36,7 +36,7 @@ Format should be a dropdown in Advanced Search.
 In search results, without a label, display format type icon beside material if no thumbnail image. Do not link.
 
 ### Single Item View
-Display format as a text field (for now), do not link.
+Display format as a text field with label `Format`. Do not link.
 
 ## Icon Matching
 | Label | Indexing Logic |
