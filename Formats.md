@@ -25,13 +25,13 @@ Aside: We will have a separate indexing parameter for the Media Type of the item
 | Thesis/Dissertation | `(Leader(06-07) = am AND 008(24-27) includes "m")` OR <br> `502 field present` |
 | Video | `(Leader(06) == g AND 008(33) == (m OR v))` OR <br> `007(0) == (m OR v)` |
 
-## Formats and Resources Faceting
+## Formats Faceting
 Format facet is displayed in the sidebar faceting of search results. It displays on the front page even before a search term is entered.
 
-## Formats and Resources Fields in Advanced Search
+## Formats in Advanced Search
 Format should be a dropdown in Advanced Search.
 
-## Formats and Resources Display 
+## Formats Display 
 ### Search Results View
 In search results, without a label, display format type icon beside material if no thumbnail image. Do not link.
 
