@@ -40,4 +40,3 @@ Some items can only be used in the Special Collections Library Reading Room and 
 
 Our [display for course reserves](https://github.com/psu-libraries/psulib_blacklight/wiki/Course-Reserves) should include records for each course which lead to a list of items on reserve for that course. More about the functions at the link.
 
-[Basic Searching Examples]()
