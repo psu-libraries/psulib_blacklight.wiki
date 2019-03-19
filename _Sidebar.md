@@ -28,6 +28,7 @@
    *  [Media Type Fields](https://github.com/psu-libraries/psulib_blacklight/wiki/Media-Types-Fields)
 *  [Tests](#)
    *  [Acceptance Tests](Acceptance-Tests)
+   *  [Regression Testing](Regression-Testing)
    *  [Sample Queries](Sample-Queries)
 *  [Development Setup and Notes](#)
    *  [Development Setup](https://github.com/psu-libraries/psulib_blacklight/blob/master/README.md)
