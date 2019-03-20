@@ -8,7 +8,6 @@ Aside: We will have a separate indexing parameter for the Media Type of the item
 | Archives/Manuscripts | `949t == ARCHIVES` OR <br> `Leader(06) == p` OR <br> `Leader(06-07) == (ac OR ta OR tm)` |
 | Audio | `Leader(06) == (i OR j)` OR <br> `007(0) == s` |
 | Book | `Leader(06-07) == ad OR am OR aa` |
-| Congress | Check `6xx$v` for "Congress" and variations thereupon (mostly typos). (Note: this format will be dropped after testing against `Proceeding/Congress` to make sure the above rule captures all.) |
 | Games/Toys | `Leader(16) == (g OR w)` OR <br> `008(33) == (g OR w)` OR <br> `008(26) OR 006(09) == g` |
 | Government Document | `Leader(06) == a` AND <br> `008(28) == (a OR c OR f OR i OR l OR m OR o OR s OR z)` AND <br> `260b OR 264b does NOT contain variations of "University Press"` |
 | Image | `Leader(06) == k` OR <br> `007(0) == (k OR r)` |
@@ -19,7 +18,7 @@ Aside: We will have a separate indexing parameter for the Media Type of the item
 | Maps, Atlases, Globes | `Leader(06) == (e OR f)` OR <br> `007(0) == (a OR d)`|
 | Musical Score | `Leader(06) == (c OR d)` OR <br> `007(0) == q`|
 | Newspaper | `Leader(07) == s` AND <br> `008(21) == n` |
-| Proceeding/Congress | `Leader(12)` OR <br> `008(29) == 1` |
+| Proceeding/Congress | `Leader(12)` OR <br> `008(29) == 1` OR <br> Check `6xx$v` for "Congress" and variations thereupon (mostly typos). |
 | Reporter | `949t == REPORTER` |
 | Statute | `949t == STATUTE` |
 | Thesis/Dissertation | `(Leader(06-07) = am AND 008(24-27) includes "m")` OR <br> `502 field present` |
@@ -54,6 +53,7 @@ Display format as a text field with label `Format`. Do not link.
 | Maps, Atlases, Globes | https://fontawesome.com/icons/map |
 | Musical Score | https://fontawesome.com/icons/book-open |
 | Newspaper | https://fontawesome.com/icons/newspaper |
+| Other | https://fontawesome.com/icons/scroll |
 | Proceeding/Congress | https://fontawesome.com/icons/book-open |
 | Reporter | https://fontawesome.com/icons/book |
 | Statute | https://fontawesome.com/icons/book |
