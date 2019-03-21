@@ -18,7 +18,7 @@ Aside: We will have a separate indexing parameter for the Media Type of the item
 | Maps, Atlases, Globes | `Leader(06) == (e OR f)` OR <br> `007(0) == (a OR d)`|
 | Musical Score | `Leader(06) == (c OR d)` OR <br> `007(0) == q`|
 | Newspaper | `Leader(07) == s` AND <br> `008(21) == n` |
-| Proceeding/Congress | `Leader(12)` OR <br> `008(29) == 1` OR <br> Check `6xx$v` for "Congress" and variations thereupon (mostly typos). |
+| Proceeding/Congress | `Leader(12) == 1` OR <br> `008(29) == 1` OR <br> Check `6xx$v` for "Congress" and variations thereupon (mostly typos). |
 | Reporter | `949t == REPORTER` |
 | Statute | `949t == STATUTE` |
 | Thesis/Dissertation | `(Leader(06-07) = am AND 008(24-27) includes "m")` OR <br> `502 field present` |
