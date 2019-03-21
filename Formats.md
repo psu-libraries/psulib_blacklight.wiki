@@ -11,7 +11,7 @@ Aside: We will have a separate indexing parameter for the Media Type of the item
 | Games/Toys | `Leader(16) == (g OR w)` OR <br> `008(33) == (g OR w)` OR <br> `008(26) == g` OR <br> `006(09) == g` |
 | Government Document | `Leader(06) == a` AND <br> `008(28) == (a OR c OR f OR i OR l OR m OR o OR s OR z)` AND <br> `260b OR 264b does NOT contain variations of "University Press"` |
 | Image | `Leader(06) == k` OR <br> `007(0) == (k OR r)` |
-| Instructional Material | `949t == INSTR-MATL` |
+| Instructional Material | `949t == INSTR-MATL` OR <br> `006(16) == q` OR <br> `008(33) == q` |
 | Journal/Periodical | `Leader(06-07) == (ab OR as)` |
 | Juvenile Book | `949t = JUVENILEBK` |
 | Kit | `Leader(06) = o` OR <br> `007(0) == o` |
