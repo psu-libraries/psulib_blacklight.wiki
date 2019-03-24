@@ -33,12 +33,12 @@ The following table has field-by-field logical tests which should be used to det
 |  |  | 007[4] = 's' | Blu-ray |
 |  |  | 007[4] == 'v' | DVD |
 |  |  | else | Other video |
-| 538a (alternate_script: false) | if contains `Bluray` OR `Blu-ray` OR `Blu ray` |  | Blu-ray |
+| 538a (alternate_script: false) | contains `Bluray` OR `Blu-ray` OR `Blu ray` |  | Blu-ray |
 | | contains  `VHS` |  | Videocassette (VHS) |
 | | contains  `DVD` |  | DVD |
 | | contains  `CAV` OR `CLV` |  | Laser disc
 | | contains  `VCD` OR `Video CD` OR `VideoCD` |  | Video CD |
-| 300b AND 347b (alternate script false) | if contains MP4 |  | MPEG-4 |
+| 300b AND 347b (alternate script false) | contains MP4 |  | MPEG-4 |
 |  | contains  `VCD` OR `Video CD` OR `VideoCD` |  | Video CD |
 | 300a AND 338a | contains `audio roll` OR `piano roll` OR `organ roll` |  | Piano/Organ roll |
 | 300{ATOZ} | `if value =~ %r{(sound\|audio) discs? (\((ca. )?\d+.*\))?\D+((digital\|CD audio)\D*[,\;.])? (c )?(4 3/4\|12 c)}` | `unless value =~ /(DVD\|SACD\|blu[- ]?ray)/` | CD |
