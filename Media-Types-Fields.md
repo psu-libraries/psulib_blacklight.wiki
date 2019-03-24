@@ -4,8 +4,6 @@ This field will only be used for faceting and advanced search.
 
 ## Indexing
 
-The following table has field-by-field logical tests which should be used to determine media type. Because of the nested nature of some fields (e.g. when 007 value[0] is 's' and it's in the library and value[1] is d and value [3] is b, then it's a vinyl disc), these are split into two columns.
-
 | field | main test| sub-test | label |
 | --- | --- | --- | ---|
 | 949a | contains `BLU-RAY` (case-insensitive) |  | Blu-ray |
@@ -33,7 +31,7 @@ The following table has field-by-field logical tests which should be used to det
 |  |  | 007[4] = 's' | Blu-ray |
 |  |  | 007[4] == 'v' | DVD |
 |  |  | else | Other video |
-| 538a (alternate_script: false) | contains `Bluray` OR `Blu-ray` OR `Blu ray` |  | Blu-ray |
+| 538a (alternate_script false) | contains `Bluray` OR `Blu-ray` OR `Blu ray` |  | Blu-ray |
 | | contains  `VHS` |  | Videocassette (VHS) |
 | | contains  `DVD` |  | DVD |
 | | contains  `CAV` OR `CLV` |  | Laser disc
