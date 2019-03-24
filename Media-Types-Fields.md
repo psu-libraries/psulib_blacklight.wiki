@@ -13,25 +13,25 @@ The following table has field-by-field logical tests which should be used to det
 |  | contains `ZDVD` OR `ARTDVD` OR `MDVD` OR `ADVD` OR `DVD` (case-insensitive) |  | DVD |
 |  | contains `AVC` (case-insensitive) |  | Videocassette |
 |  | contains `ZVD` OR `MVD` (case-insensitive) |  | Laser disc |
-| 007 | when value[0] == 'g' | if value[1] == 's' | Slide |
-|  | when value[0] == 'h' |  | Microfilm/Microfiche |
-|  | when value[0] == 'k' | if value[1] == 'h' | Photo |
-|  | when value[0] == 'm' |  | Film |
-|  | when value[0] == 'r' |  | Remote-sensing image |
-|  | when value[0] == 's' AND the item is physically available at library/not online | if value[1] == 'd' AND value[3] == 'b' | Vinyl disc |
-|  |  | if value[1] == 'd' AND value[3] == 'c' | 45 rpm disc |
-|  |  | if value[1] == 'd' AND value[3] == 'd' | 78 rpm disc |
-|  |  | if value[1] == 'd' AND value[3] == 'f' | CD |
-|  |  | if value[1] == 'e' | Cylinder |
-|  |  | if value[1] == 'w' | Wire recording |
-|  |  | if value[1] == 'q' | Piano/Organ roll |
-|  |  | if value[6] == 'j' | Audiocassette |
-|  | when value[0] == 'v' | if value[4] =='a' OR 'i' OR 'j' | Videocassette (Beta) |
-|  |  | if value[4] == 'b' | Videocassette (VHS) |
-|  |  | if value[4] == 'g' | Laser disc |
-|  |  | if value[4] == 'q' | Hi-8 mm |
-|  |  | if value[4] == 's' | Blu-ray |
-|  |  | if value[4] == 'v' | DVD |
+| 007 | 007[0] == 'g' | 007[1] == 's' | Slide |
+|  | 007[0] == 'h' |  | Microfilm/Microfiche |
+|  | 007[0] == 'k' | 007[1] == 'h' | Photo |
+|  | 007[0] == 'm' |  | Film |
+|  | 007[0] == 'r' |  | Remote-sensing image |
+|  | 007[0] == 's' AND the item is physically available at library/not online | 007[1] == 'd' AND 007[3] == 'b' | Vinyl disc |
+|  |  | 007[1] == 'd' AND 007[3] == 'c' | 45 rpm disc |
+|  |  | 007[1] == 'd' AND 007[3] == 'd' | 78 rpm disc |
+|  |  | 007[1] == 'd' AND 007[3] == 'f' | CD |
+|  |  | 007[1] == 'e' | Cylinder |
+|  |  | 007[1] == 'w' | Wire recording |
+|  |  | 007[1] == 'q' | Piano/Organ roll |
+|  |  | 007[6] == 'j' | Audiocassette |
+|  | 007[0] == 'v' | 007[4] == ('a' OR 'i' OR 'j') | Videocassette (Beta) |
+|  |  | 007[4] == 'b' | Videocassette (VHS) |
+|  |  | 007[4] == 'g' | Laser disc |
+|  |  | 007[4] == 'q' | Hi-8 mm |
+|  |  | 007[4] == 's' | Blu-ray |
+|  |  | 007[4] == 'v' | DVD |
 |  |  | else | Other video |
 | 538a (alternate_script: false) | if contains `Bluray` OR `Blu-ray` OR `Blu ray` |  | Blu-ray |
 | | if contains  `VHS` |  | Videocassette (VHS) |
