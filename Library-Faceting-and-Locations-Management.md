@@ -195,14 +195,6 @@ advanced search library: everybody
 
 Indexing logic:
 
-IF 949m == ONLINE:
-  availability = Online
-ELIF 949m in full list of libraries:
-  availability = In the Library
-ELIF 949m in the acquisitions list:
-  availability = On Order
-
-(note, acquisitions list libraries will ONLY be used for availability. the business function of finding out WHICH branch of acquisitions they're in is a Workflows job. However, we may have items on order/in processing which will show up in the Cat and should display appropraitely)
 
 IF 949m in list campuses:
   apply translation map & add library facet
