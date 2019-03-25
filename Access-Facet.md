@@ -4,18 +4,13 @@ Access facet will have three possible values (displayed in this order:
 * In the Library
 * On Order
 
-IF 949m == ONLINE:
-  availability = Online
+| field | value | access status |
+| --- | --- | --- |
+| 949m | ONLINE | Online |
+| 949m | list of non-ONLINE libraries (see below) | In the Library |
+| 949m | in the acquisitions list (see below) | On Order |
 
-IF 949m in list of non-ONLINE libraries (see below):
-  availability = In the Library
-
-IF 949m in the acquisitions list (see below):
-  availability = On Order
-
-In theory, a record _could_ be available as two or three of these. e.g. we might have an online copy and a physical one on-order. It could have physical copies and more on-order. 
-
-(note, acquisitions list libraries will ONLY be used for availability. the business function of finding out WHICH branch of acquisitions they're in is a Workflows job. However, we may have items on order/in processing which will show up in the Cat and shouldn't look like they're actually in the library yet)
+In theory, a record _could_ be available as two or three of these. e.g. we might have an online copy and a physical one on-order. It could have physical copies and more on-order. So we index as an array, not a single value.
 
 ## Lists
 
@@ -71,3 +66,5 @@ ACQ_DSL
 ACQUISTNS
 SERIAL-SRV
 ```
+
+(note, acquisitions list libraries will ONLY be used for availability. the business function of finding out WHICH branch of acquisitions they're in is a Workflows job. However, we may have items on order/in processing which will show up in the Cat and shouldn't look like they're actually in the library yet)
