@@ -3,7 +3,7 @@ The Cat operates based on the data which can be found in the `949t`. However, we
 Aside: We will have a separate indexing parameter for the Media Type of the item, such as microfiche, DVD, etc. See [Media Types](Media-Types)
 
 ## Formats Mapping
-| Label | Mapping Logic |
+| Display Label | Marc Mapping |
 | --- | --- |
 | Archives/Manuscripts | `949t == ARCHIVES` OR <br> `Leader(06) == p` OR <br> `Leader(06-07) == (ac OR ta OR tm)` |
 | Audio | `Leader(06) == (i OR j)` OR <br> `007(0) == s` |
