@@ -2,8 +2,7 @@ While the [Formats](Formats) field indicates the _kind_ of material, e.g. a Book
 
 This field will only be used for faceting and advanced search.
 
-## Indexing
-
+## Media Types Mapping
 | field | main test| sub-test | label |
 | --- | --- | --- | ---|
 | 949a | contains `BLU-RAY` (case-insensitive) |  | Blu-ray |
@@ -46,10 +45,11 @@ This field will only be used for faceting and advanced search.
 |  | contains `remote-sensing image` OR `remote sensing image` (case-insensitive) |  | Remote-sensing image |
 |  | contains `slide` (case-insensitive) |  | Slide |
 
-## Facet
+##  Media Types Display
+Media Types are not displayed on single item view and search results view.
 
-This should be displayed in the [Media Type location in facets](https://github.com/psu-libraries/psulib_blacklight/wiki/Blacklight-Catalog-Fields#facets)
+##  Media Types Facet
+Media Types facet is displayed in the [sidebar faceting](Blacklight-Catalog-Fields#facets) of search results. 
 
-## Advanced Search
-
-Include in Advanced Search.
+##  Media Types Advanced Search
+Media Types dropdown is included in Advanced Search.
