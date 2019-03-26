@@ -37,10 +37,10 @@ This field will only be used for faceting and advanced search.
 | | contains  `VCD` OR `Video CD` OR `VideoCD` <br> (case-insensitive) |  | Video CD |
 | 300b AND 347b <br> (alternate script false) | contains MP4 <br> (case-insensitive) |  | MPEG-4 |
 |  | contains  `VCD` OR `Video CD` OR `VideoCD` <br> (case-insensitive) |  | Video CD |
-| 300a AND 338a | contains `audio roll` OR `piano roll` OR `organ roll` <br> (case-insensitive) |  | Piano/Organ roll |
-| 300{ATOZ} | matches `%r{(sound\|audio) discs? (\((ca. )?\d+.*\))?\D+((digital\|CD audio)\D*[,\;.])? (c )?(4 3/4\|12 c)}` | does not contain `/(DVD\|SACD\|blu[- ]?ray)/` | CD |
+| 300a AND 338a <br> (alternate_script false) | contains `audio roll` OR `piano roll` OR `organ roll` <br> (case-insensitive) |  | Piano/Organ roll |
+| 300{ATOZ} <br> (alternate_script false) | matches `%r{(sound\|audio) discs? (\((ca. )?\d+.*\))?\D+((digital\|CD audio)\D*[,\;.])? (c )?(4 3/4\|12 c)}` | does not contain `/(DVD\|SACD\|blu[- ]?ray)/` | CD |
 |  | matches `%r{33(\.3\| 1/3) ?rpm}` | matches `/(10\|12) ?in/` | Vinyl disc |
-| 300a | contains `microfilm` OR `microfiche` (case-insensitive) |  | Microfilm/Microfiche |
+| 300a <br> (alternate_script false) | contains `microfilm` OR `microfiche` (case-insensitive) |  | Microfilm/Microfiche |
 |  | contains `photograph` <br> (case-insensitive) |  | Photo |
 |  | contains `remote-sensing image` OR `remote sensing image` <br> (case-insensitive) |  | Remote-sensing image |
 |  | contains `slide` <br> (case-insensitive) |  | Slide |
