@@ -1,11 +1,10 @@
-Access facet will have three possible values (displayed in this order:
+Access facet have three possible values (displayed in this order):
 
 * Online
 * In the Library
 * On Order
 
 ## Fields and Values
-
 | field | value | access status |
 | --- | --- | --- |
 | 949m | ONLINE | Online |
