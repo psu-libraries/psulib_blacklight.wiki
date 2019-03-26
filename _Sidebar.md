@@ -25,7 +25,7 @@
    *  [Linking Serials Fields](Linking-Serials-Fields-\(Title,-Previous,-and-Successive-Publications\))
    *  [Bound-Withs](Bound-With-in-Linked-Notes)
    *  [Formats](Formats)
-   *  [Media Type Fields](Media-Types-Fields)
+   *  [Media Types](Media-Types)
    *  [Access Facet](Access-Facet)
 *  [Tests](#)
    *  [Acceptance Tests](Acceptance-Tests)
