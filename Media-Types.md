@@ -30,12 +30,12 @@ This field will only be used for faceting and advanced search.
 |  |  | 007[4] = 's' | Blu-ray |
 |  |  | 007[4] == 'v' | DVD |
 |  |  | else | Other video |
-| 538a (alternate_script false) | contains `Bluray` OR `Blu-ray` OR `Blu ray` (case-insensitive) |  | Blu-ray |
+| 538a <br> (alternate_script false) | contains `Bluray` OR `Blu-ray` OR `Blu ray` (case-insensitive) |  | Blu-ray |
 | | contains  `VHS` (case-insensitive) |  | Videocassette (VHS) |
 | | contains  `DVD` (case-insensitive) |  | DVD |
 | | contains  `CAV` OR `CLV` (case-insensitive) |  | Laser disc
 | | contains  `VCD` OR `Video CD` OR `VideoCD` (case-insensitive) |  | Video CD |
-| 300b AND 347b (alternate script false) | contains MP4 (case-insensitive) |  | MPEG-4 |
+| 300b AND 347b <br> (alternate script false) | contains MP4 (case-insensitive) |  | MPEG-4 |
 |  | contains  `VCD` OR `Video CD` OR `VideoCD` (case-insensitive) |  | Video CD |
 | 300a AND 338a | contains `audio roll` OR `piano roll` OR `organ roll` (case-insensitive) |  | Piano/Organ roll |
 | 300{ATOZ} | `value =~ %r{(sound\|audio) discs? (\((ca. )?\d+.*\))?\D+((digital\|CD audio)\D*[,\;.])? (c )?(4 3/4\|12 c)}` | `unless value =~ /(DVD\|SACD\|blu[- ]?ray)/` | CD |
