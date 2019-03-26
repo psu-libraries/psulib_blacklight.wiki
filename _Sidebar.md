@@ -26,6 +26,7 @@
    *  [Bound-Withs](https://github.com/psu-libraries/psulib_blacklight/wiki/Bound-With-in-Linked-Notes)
    *  [Formats](https://github.com/psu-libraries/psulib_blacklight/wiki/Formats)
    *  [Media Type Fields](https://github.com/psu-libraries/psulib_blacklight/wiki/Media-Types-Fields)
+   *  [Access Facet](Access-Facet)
 *  [Tests](#)
    *  [Acceptance Tests](Acceptance-Tests)
    *  [Regression Testing](Regression-Testing)
