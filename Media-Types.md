@@ -3,7 +3,7 @@ While the [Formats](Formats) field indicates the _kind_ of material, e.g. a Book
 This field will only be used for faceting and advanced search.
 
 ## Media Types Mapping
-| field | main test| sub-test | label |
+| MARC Field | Main Test | Sub-Test | Display Label |
 | --- | --- | --- | ---|
 | 949a | contains `BLU-RAY` <br> (case-insensitive) |  | Blu-ray |
 |  | contains `ZVC` OR `ARTVC` OR `MVC` <br> (case-insensitive) |  | Videocassette (VHS) |
