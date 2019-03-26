@@ -28,7 +28,7 @@ Aside: We will have a separate indexing parameter for the Media Type of the item
 Format facet is displayed in the sidebar faceting of search results. It displays on the front page even before a search term is entered.
 
 ## Formats in Advanced Search
-Format should be a dropdown in Advanced Search.
+Format is included as a dropdown in Advanced Search.
 
 ## Formats Display 
 ### Search Results View
