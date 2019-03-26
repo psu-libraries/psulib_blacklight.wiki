@@ -5,11 +5,11 @@ This field will only be used for faceting and advanced search.
 ## Media Types Mapping
 | field | main test| sub-test | label |
 | --- | --- | --- | ---|
-| 949a | contains `BLU-RAY` (case-insensitive) |  | Blu-ray |
-|  | contains `ZVC` OR `ARTVC` OR `MVC` (case-insensitive) |  | Videocassette (VHS) |
-|  | contains `ZDVD` OR `ARTDVD` OR `MDVD` OR `ADVD` OR `DVD` (case-insensitive) |  | DVD |
-|  | contains `AVC` (case-insensitive) |  | Videocassette |
-|  | contains `ZVD` OR `MVD` (case-insensitive) |  | Laser disc |
+| 949a | contains `BLU-RAY` <br> (case-insensitive) |  | Blu-ray |
+|  | contains `ZVC` OR `ARTVC` OR `MVC` <br> (case-insensitive) |  | Videocassette (VHS) |
+|  | contains `ZDVD` OR `ARTDVD` OR `MDVD` OR `ADVD` OR `DVD` <br> (case-insensitive) |  | DVD |
+|  | contains `AVC` <br> (case-insensitive) |  | Videocassette |
+|  | contains `ZVD` OR `MVD` <br> (case-insensitive) |  | Laser disc |
 | 007 | 007[0] = 'g' | 007[1] = 's' | Slide |
 |  | 007[0] = 'h' |  | Microfilm/Microfiche |
 |  | 007[0] = 'k' | 007[1] = 'h' | Photo |
@@ -31,19 +31,19 @@ This field will only be used for faceting and advanced search.
 |  |  | 007[4] == 'v' | DVD |
 |  |  | else | Other video |
 | 538a <br> (alternate_script false) | contains `Bluray` OR `Blu-ray` OR `Blu ray` (case-insensitive) |  | Blu-ray |
-| | contains  `VHS` (case-insensitive) |  | Videocassette (VHS) |
-| | contains  `DVD` (case-insensitive) |  | DVD |
-| | contains  `CAV` OR `CLV` (case-insensitive) |  | Laser disc
-| | contains  `VCD` OR `Video CD` OR `VideoCD` (case-insensitive) |  | Video CD |
-| 300b AND 347b <br> (alternate script false) | contains MP4 (case-insensitive) |  | MPEG-4 |
-|  | contains  `VCD` OR `Video CD` OR `VideoCD` (case-insensitive) |  | Video CD |
-| 300a AND 338a | contains `audio roll` OR `piano roll` OR `organ roll` (case-insensitive) |  | Piano/Organ roll |
+| | contains  `VHS` <br> (case-insensitive) |  | Videocassette (VHS) |
+| | contains  `DVD` <br> (case-insensitive) |  | DVD |
+| | contains  `CAV` OR `CLV` <br> (case-insensitive) |  | Laser disc
+| | contains  `VCD` OR `Video CD` OR `VideoCD` <br> (case-insensitive) |  | Video CD |
+| 300b AND 347b <br> (alternate script false) | contains MP4 <br> (case-insensitive) |  | MPEG-4 |
+|  | contains  `VCD` OR `Video CD` OR `VideoCD` <br> (case-insensitive) |  | Video CD |
+| 300a AND 338a | contains `audio roll` OR `piano roll` OR `organ roll` <br> (case-insensitive) |  | Piano/Organ roll |
 | 300{ATOZ} | `value =~ %r{(sound\|audio) discs? (\((ca. )?\d+.*\))?\D+((digital\|CD audio)\D*[,\;.])? (c )?(4 3/4\|12 c)}` | `unless value =~ /(DVD\|SACD\|blu[- ]?ray)/` | CD |
 |  | `value =~ %r{33(\.3\| 1/3) ?rpm}` | `value =~ /(10\|12) ?in/` | Vinyl disc |
 | 300a | contains `microfilm` OR `microfiche` (case-insensitive) |  | Microfilm/Microfiche |
-|  | contains `photograph` (case-insensitive) |  | Photo |
-|  | contains `remote-sensing image` OR `remote sensing image` (case-insensitive) |  | Remote-sensing image |
-|  | contains `slide` (case-insensitive) |  | Slide |
+|  | contains `photograph` <br> (case-insensitive) |  | Photo |
+|  | contains `remote-sensing image` OR `remote sensing image` <br> (case-insensitive) |  | Remote-sensing image |
+|  | contains `slide` <br> (case-insensitive) |  | Slide |
 
 ##  Media Types Display
 Media Types are not displayed on single item view and search results view.
