@@ -11,7 +11,7 @@ Access facet have three possible values (displayed in this order):
 | 949m | list of non-ONLINE libraries (see below) | In the Library |
 | 949m | in the acquisitions list (see below) | On Order |
 
-In theory, a record _could_ be available as two or three of these. e.g. we might have an online copy and a physical one on-order. It could have physical copies and more on-order. So we index as an array, not a single value.
+In theory, a record _could_ be available as two or three of these. e.g. we might have an online copy and a physical one on-order. It could have physical copies and more on-order. 
 
 ## Lists
 
