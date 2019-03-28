@@ -11,6 +11,7 @@ We will want to offer the following advanced search fields in our Blacklight cat
 - Publication date
 
 and drop-down to limit results:
+- Access
 - Library
 - Language
 - Location (not all locations, see [library faceting and location management](https://github.com/psu-libraries/psulib_blacklight/wiki/Library-Faceting-and-Locations-Management))
