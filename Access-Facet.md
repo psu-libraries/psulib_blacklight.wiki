@@ -5,7 +5,7 @@ Access facet have three possible values (displayed in this order):
 * On Order
 * Other (will be removed)
 
-## Fields and Values
+## Access Facet Mapping
 | field | value | access status |
 | --- | --- | --- |
 | 949m | ONLINE | Online |
@@ -14,7 +14,7 @@ Access facet have three possible values (displayed in this order):
 | 949m | not in the list of non-ONLINE libraries (see below) | Other |
 | 949m | in the acquisitions list (see below) | On Order |
 
-## Possible Values and Limits on Values
+### Possible Values and Limits on Values
 
 In theory, a record _could_ be available as two or three of these. e.g. we might have an online copy and a physical one on-order. It could have physical copies and more on-order. However, IF an item has any values other than "On Order," we do not include "On Order." This is because renewing items are always "On Order," as are serials, etc. The facet is intended to identify things which will soon be available but which are not _yet_ available.
 
@@ -33,9 +33,18 @@ The following arrays would be _invalid_:
 - ["On Order", "Online"]
 - ["On Order", "In the Library", "Online"]
 
+## Access Facet Display
+Access facet is not displayed on single item view and search results view.
+
+##  Access Facet
+Access facet is displayed in the [sidebar faceting](Blacklight-Catalog-Fields#facets) of search results. 
+
+##  Access Facet Advanced Search
+Access facet dropdown is included in Advanced Search.
+
 ## Lists
 
-List of non-ONLINE libraries for this:
+#### List of non-ONLINE libraries:
 
 ```
 ABINGTON: Abington
@@ -80,7 +89,7 @@ WSCRANTON: Scranton
 YORK: York
 ```
 
-List of Acquisitions:
+#### List of Acquisitions:
 
 ```
 ACQ_DSL
@@ -88,4 +97,4 @@ ACQUISTNS
 SERIAL-SRV
 ```
 
-(note, acquisitions list libraries will ONLY be used for availability. the business function of finding out WHICH branch of acquisitions they're in is a Workflows job. However, we may have items on order/in processing which will show up in the Cat and shouldn't look like they're actually in the library yet)
+Note: Acquisitions list libraries will ONLY be used for availability. the business function of finding out WHICH branch of acquisitions they're in is a Workflows job. However, we may have items on order/in processing which will show up in the Cat and shouldn't look like they're actually in the library yet.
