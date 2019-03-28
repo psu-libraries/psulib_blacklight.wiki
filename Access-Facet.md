@@ -18,9 +18,9 @@ Access facet have three possible values (displayed in this order):
 
 In theory, a record _could_ be available as two or three of these. e.g. we might have an online copy and a physical one on-order. It could have physical copies and more on-order. However, IF an item has any values other than "On Order," we do not include "On Order." This is because renewing items are always "On Order," as are serials, etc. The facet is intended to identify things which will soon be available but which are not _yet_ available.
 
-If an array includes "On Order" along with any other value, then we remove "On Order" from the array.
+If the resulting access facet list includes "On Order" along with any other value, then we remove "On Order" from the list.
 
-So, possible arrays are:
+So, possible values are:
 
 - ["In the Library"]
 - ["In the Library", "Online"]
