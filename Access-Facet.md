@@ -3,6 +3,7 @@ Access facet have three possible values (displayed in this order):
 * Online
 * In the Library
 * On Order
+* Other (will be removed)
 
 ## Fields and Values
 | field | value | access status |
@@ -10,6 +11,7 @@ Access facet have three possible values (displayed in this order):
 | 949m | ONLINE | Online |
 | 949m | list of non-ONLINE libraries (see below) AND 949l is NOT "ON-ORDER" | In the Library |
 | 949m | list of non-ONLINE libraries (see below) AND 949l == "ON-ORDER" | On Order |
+| 949m | not in the list of non-ONLINE libraries (see below) | Other |
 | 949m | in the acquisitions list (see below) | On Order |
 
 ## Possible Values and Limits on Values
