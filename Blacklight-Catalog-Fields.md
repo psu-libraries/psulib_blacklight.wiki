@@ -173,8 +173,7 @@ Access/availability fields (these may be displayed outside the list):
 ## Facets 
 (by display order)
 
-- Access (In Library / Online) 
-  - a thing may be both
+- Access (In Library / Online / On Order) 
 - Campus
 - UP Library
 - Format
