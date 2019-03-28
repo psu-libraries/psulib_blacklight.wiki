@@ -8,10 +8,26 @@ Access facet have three possible values (displayed in this order):
 | field | value | access status |
 | --- | --- | --- |
 | 949m | ONLINE | Online |
-| 949m | list of non-ONLINE libraries (see below) | In the Library |
+| 949m | list of non-ONLINE libraries (see below) AND 949l is NOT "ON-ORDER" | In the Library |
+| 949m | list of non-ONLINE libraries (see below) AND 949l == "ON-ORDER" | On Order |
 | 949m | in the acquisitions list (see below) | On Order |
 
-In theory, a record _could_ be available as two or three of these. e.g. we might have an online copy and a physical one on-order. It could have physical copies and more on-order. 
+In theory, a record _could_ be available as two or three of these. e.g. we might have an online copy and a physical one on-order. It could have physical copies and more on-order. However, IF an item has any values other than "On Order," we do not include "On Order." This is because renewing items are always "On Order," as are serials, etc. The facet is intended to identify things which will soon be available but which are not _yet_ available.
+
+If an array includes "On Order" along with any other value, then we remove "On Order" from the array.
+
+So, possible arrays are:
+
+["In the Library"]
+["In the Library", "Online"]
+["Online"]
+["On Order"]
+
+The following arrays would be _invalid_:
+
+["On Order", "In the Library"]
+["On Order", "Online"]
+["On Order", "In the Library", "Online"]
 
 ## Lists
 
