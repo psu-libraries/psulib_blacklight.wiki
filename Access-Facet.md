@@ -18,16 +18,16 @@ If an array includes "On Order" along with any other value, then we remove "On O
 
 So, possible arrays are:
 
-["In the Library"]
-["In the Library", "Online"]
-["Online"]
-["On Order"]
+- ["In the Library"]
+- ["In the Library", "Online"]
+- ["Online"]
+- ["On Order"]
 
 The following arrays would be _invalid_:
 
-["On Order", "In the Library"]
-["On Order", "Online"]
-["On Order", "In the Library", "Online"]
+- ["On Order", "In the Library"]
+- ["On Order", "Online"]
+- ["On Order", "In the Library", "Online"]
 
 ## Lists
 
