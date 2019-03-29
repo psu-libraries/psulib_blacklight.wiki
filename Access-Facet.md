@@ -13,6 +13,7 @@ Access facet have three possible values (displayed in this order):
 | 949m | list of non-ONLINE libraries (see below) AND 949l == "ON-ORDER" | On Order |
 | 949m | not in the list of non-ONLINE libraries (see below) | Other |
 | 949m | in the acquisitions list (see below) | On Order |
+| 949m | ZREMOVED or XTERNAL | N/A | 
 
 ### Possible Values and Limits on Values
 
