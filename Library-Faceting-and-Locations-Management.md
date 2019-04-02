@@ -6,9 +6,22 @@
 
 **Library Group**: There are also library groups, such as all UP libraries, or libraries + Annex (see below).
 
-## How to handle these in Blacklight
+## Indexing Libraries
 
-We will follow the model of IU Cat in breaking things apart by Campus and by Library. e.g. https://iucat.iu.edu/?f%5Blibrary_group%5D%5B%5D=Bloomington&q=&search_field=all_field however we will not use prefixes/suffixes. The 949m library code will power both of them.
+`949m` - library code  
+
+* Limit search to Campus or Library in sidebar facets
+* Search by library in Advanced Search
+
+See below for translation maps.
+
+## Indexing Locations
+
+tbd, see appendix for first draft.
+
+## Facet Display
+
+For facets, we will follow the model of IU Cat in breaking things apart by Campus and by Library. e.g. https://iucat.iu.edu/?f%5Blibrary_group%5D%5B%5D=Bloomington&q=&search_field=all_field however we will not use prefixes/suffixes. The 949m library code will power both of them.
 
 **Campus:**
 - [Annex? either checkbox or field]
@@ -25,14 +38,21 @@ We will follow the model of IU Cat in breaking things apart by Campus and by Lib
 
 _Annex_: We need to be able to either search in the Annex OR add Annexed results to our search. Initial plan is to put it in the campus section, since both Campus and Library will use OR faceting vs. AND. Therefore, one should always be able to add "or the Annex." This will likely require more user testing as we move forward.
 
-### Indexing Libraries
+## Advanced Search
 
-`949m` - library code  
+Libraries (as one group, not subdivided) and Locations will be options on the Advanced Search page.
 
-* Limit search to Campus or Library in sidebar facets
-* Search by Campus or Library in Advanced Search
+## Search
 
-Note: in the current catalog, faceting to library includes Annex materials. Ruth should talk to librarians and access services about usage and figure out how we want to integrate it. As product owner, Ruth is 100% against including without some kind of indicator/way to turn it off, but this could be an autochecked "Annex" box which users can uncheck to turn off.
+Neither will be used for simple search. Faceting will allow users to narrow results.
+
+## Single Item Page
+
+These will not be displayed on single item page.
+
+## Appendix: Translation maps
+
+all libraries
 
 ```
 ABINGTON: Abington
@@ -84,25 +104,6 @@ YORK: York
 ZREMOVED: 
 ```
 
-### Locations
-
-* Search by Location in Advanced Search
-
-`949l` - location code  
-
-Right now, we have far more Locations than are actually practical to display. Because Locations are added frequently, we will want to use an _Exclude_ list for this vs. an include list. Exclude things like LOST-FIX, general stacks, etc. 
-
-Kinds of locations which people have responded to say they use:
-
-* Niche locations like Education Library Kits [_question_: shouldn't this be a format or some other thing?] [_answer_: this particular one may be but it's a kind of location which may not always be kit? e.g. a microscope. it's very similar to Sanborn below]
-* Locations as collections, SCL and Archives (and special collections at other campuses)
-* Leisure reading collections at locations
-* Specialized maps stuff, e.g. Sanborn collection
-
-### Library Groups
-
-These exist in The Cat but we may not do much with them here. We may want to build our own following groups:
-
 Campus facet:
 
 ```
@@ -153,12 +154,16 @@ UP-EDUBEHV: Social Sciences & Education Library
 UP-SPECCOL: Special Collections Library
 ```
 
-Availability
+Other, not indexing:
 ```
-ONLINE: Online
-all other libraries: In the Library
-acquisitions list: On Order
+UP-OFFICE
+XTERNAL
+ZREMOVED 
 ```
+
+## Appendix: Locations
+
+* Search by Location in Advanced Search
 
 Annex:
 ```
@@ -173,14 +178,20 @@ ACQUISTNS
 SERIAL-SRV
 ```
 
-Other, not indexing:
-```
-UP-OFFICE
-XTERNAL
-ZREMOVED 
-```
+
+`949l` - location code  
+
+Right now, we have far more Locations than are actually practical to display. Because Locations are added frequently, we will want to use an _Exclude_ list for this vs. an include list. Exclude things like LOST-FIX, general stacks, etc. 
+
+Kinds of locations which people have responded to say they use:
+
+* Niche locations like Education Library Kits [_question_: shouldn't this be a format or some other thing?] [_answer_: this particular one may be but it's a kind of location which may not always be kit? e.g. a microscope. it's very similar to Sanborn below]
+* Locations as collections, SCL and Archives (and special collections at other campuses)
+* Leisure reading collections at locations
+* Specialized maps stuff, e.g. Sanborn collection
 
 Ruth notes:
+
 ```
 library facet
 
@@ -190,9 +201,7 @@ university park (e.g.): UP-ARCHIT, UP-ARTSHUM, UP-BUSINES, DSL-UP
 
 advanced search library: everybody
 
-
 Indexing logic:
-
 
 IF 949m in list campuses:
   apply translation map & add library facet
