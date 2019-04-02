@@ -8,11 +8,7 @@
 
 ## How to handle these in Blacklight
 
-We will follow the model of IU Cat in breaking things apart by Campus and by Library. e.g. https://iucat.iu.edu/?f%5Blibrary_group%5D%5B%5D=Bloomington&q=&search_field=all_field however we will not use prefixes/suffixes. The 949m library code will power both of them. Campuses will consist of University Park, all commonwealth campuses, Hershey, and Dickinson. Libraries will be all university park libraries, Penn State Law, and the general Pattee stacks (AFAIK Paterno has no general stacks and thus will not appear).
-
-Annex: We need to be able to either search in the Annex OR add Annexed results to our search. Initial plan is to put it in the campus section, since both Campus and Library will use OR faceting vs. AND. Therefore, one should always be able to add "or the Annex." This will likely require more user testing as we move forward.
-
-See the **Library Groups** section at the bottom for codes.
+We will follow the model of IU Cat in breaking things apart by Campus and by Library. e.g. https://iucat.iu.edu/?f%5Blibrary_group%5D%5B%5D=Bloomington&q=&search_field=all_field however we will not use prefixes/suffixes. The 949m library code will power both of them.
 
 **Campus:**
 - [Annex? either checkbox or field]
@@ -26,6 +22,8 @@ See the **Library Groups** section at the bottom for codes.
 - (use list here University Park Libraries) https://libraries.psu.edu/about/libraries update stuff like microforms and - whatnot
 - Pattee Stacks
 - Penn State Law
+
+_Annex_: We need to be able to either search in the Annex OR add Annexed results to our search. Initial plan is to put it in the campus section, since both Campus and Library will use OR faceting vs. AND. Therefore, one should always be able to add "or the Annex." This will likely require more user testing as we move forward.
 
 ### Indexing Libraries
 
