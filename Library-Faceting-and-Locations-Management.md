@@ -158,6 +158,19 @@ UP-EDUBEHV: Social Sciences & Education Library
 UP-SPECCOL: Special Collections Library
 ```
 
+Annex:
+```
+UP-ANNEX: Annex
+```
+
+Acquisitions (do we do anything with this or just use for the Access facet?):
+
+```
+ACQ_DSL
+ACQUISTNS
+SERIAL-SRV
+```
+
 Other, not indexing:
 ```
 UP-OFFICE
@@ -168,20 +181,6 @@ ZREMOVED
 ## Appendix: Locations
 
 * Search by Location in Advanced Search
-
-Annex:
-```
-UP-ANNEX: Annex
-```
-
-Acquisitions:
-
-```
-ACQ_DSL
-ACQUISTNS
-SERIAL-SRV
-```
-
 
 `949l` - location code  
 
