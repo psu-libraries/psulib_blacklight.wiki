@@ -6,14 +6,18 @@
 
 **Library Group**: There are also library groups, such as all UP libraries, or libraries + Annex (see below).
 
+**Campus**: A facet for all libraries on that campus. Other than UP, this is 1:1 Library:Campus. This will allow us to offer several different ways to approach faceting.
+
+**UP Library**: Libraries at University Park, including the broader Pattee/Paterno and Law. This will allow people to facet to a specific library located in UP.
+
 ## Indexing Libraries
 
 `949m` - library code  
 
-* Limit search to Campus or Library in sidebar facets
+* Limit search to Campus or UP Library in sidebar facets
 * Search by library in Advanced Search
 
-See below for translation maps.
+See appendix for translation maps.
 
 ## Indexing Locations
 
