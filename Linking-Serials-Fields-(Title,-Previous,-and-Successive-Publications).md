@@ -10,7 +10,11 @@ Serials titles are indexed as part of their records. The `780` and `785` fields 
 
 ## Preceding and Succeeding Entries and Series Titles Search
 
+Included in keyword search.
+
 ## Preceding and Succeeding Entries and Series Titles Facets
+
+None.
 
 ## Preceding and Succeeding Entries and Series Titles Display
 On each record, the titles in these fields will be linked to search for that title, specifically the `title_245ab_tsim` title. The previous and succeeding issues are the `245` title not the `440/490` title (which is of a series vs. a serial).
@@ -30,11 +34,3 @@ On each record, the titles in these fields will be linked to search for that tit
 | 785\|06\|iabdghkmnopqrstuxyz3 | Split Into |
 | 785\|07\|iabdghkmnopqrstuxyz3 | Merged to Form |
 | 785\|08\|iabdghkmnopqrstuxyz3 | Changed Back To |
-
-## Search
-
-Include value in keyword search. 
-
-## Facet 
-
-none
