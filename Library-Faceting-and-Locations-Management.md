@@ -1,4 +1,3 @@
-## Definitions
 
 **Library**: Libraries are the higher-level library, whether Arts & Humanities (located within Pattee) or Pattee generally (not including the libraries it contains, but things like Pattee 3 Stacks) or campus such as Berks. Groupings of libraries are below.
 
@@ -10,8 +9,9 @@
 
 **UP Library**: Libraries at University Park, including the broader Pattee/Paterno and Law. This will allow people to facet to a specific library located in UP.
 
-## Indexing Libraries
+## Libraries and Locations Mapping
 
+### Libraries
 `949m` - library code  
 
 * Limit search to Campus or UP Library in sidebar facets
@@ -19,40 +19,35 @@
 
 See appendix for translation maps.
 
-## Indexing Locations
+### Locations
 
 tbd, see appendix for first draft.
 
-## Facet Display
+## Libraries and Locations Facet
 
-For facets, we will follow the model of IU Cat in breaking things apart by Campus and by Library. e.g. https://iucat.iu.edu/?f%5Blibrary_group%5D%5B%5D=Bloomington&q=&search_field=all_field however we will not use prefixes/suffixes. The 949m library code will power both of them.
+For facets, we will follow the model of IU Cat in breaking things apart by Campus and by Library. e.g. https://iucat.iu.edu/?f%5Blibrary_group%5D%5B%5D=Bloomington&q=&search_field=all_field however we will not use prefixes/suffixes. The `949m` library code will power both of them.
 
 **Campus:**
-- [Annex? either checkbox or field]
+- Annex (either checkbox or field)  
+  We need to be able to either search in the Annex `OR` add Annexed results to our search. Initial plan is to put it in the campus section, since both Campus and Library will use `OR` faceting vs. `AND`. Therefore, one should always be able to add "or the Annex." This will likely require more user testing as we move forward.
 - UP
 - Commonwealth List
 - Hershey
 - Dickinson
 
 **University Park Libraries:**
-
-- (use list here University Park Libraries) https://libraries.psu.edu/about/libraries update stuff like microforms and - whatnot
+- (University Park Libraries list)[https://libraries.psu.edu/about/libraries]
 - Pattee Stacks
 - Penn State Law
 
-_Annex_: We need to be able to either search in the Annex OR add Annexed results to our search. Initial plan is to put it in the campus section, since both Campus and Library will use OR faceting vs. AND. Therefore, one should always be able to add "or the Annex." This will likely require more user testing as we move forward.
-
-## Advanced Search
-
+## Libraries and Locations Advanced Search
 Libraries (as one group, not subdivided) and Locations will be options on the Advanced Search page.
 
-## Search
-
+## Libraries and Locations Search
 Neither will be used for simple search. Faceting will allow users to narrow results.
 
-## Single Item Page
-
-These will not be displayed on single item page.
+## Libraries and Locations Display
+Neither will be displayed on single item page or search results page.
 
 ## Appendix: Translation maps
 
