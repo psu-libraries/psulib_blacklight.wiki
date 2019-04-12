@@ -17,11 +17,8 @@
 * Limit search to Campus or UP Library in sidebar facets
 * Search by library in Advanced Search
 
-See appendix for translation maps.
-
 ### Locations
-
-tbd, see appendix for first draft.
+TBD, see appendix for first draft.
 
 ## Libraries and Locations Facet
 
@@ -49,10 +46,9 @@ Neither will be used for simple search. Faceting will allow users to narrow resu
 ## Libraries and Locations Display
 Neither will be displayed on single item page or search results page.
 
-## Appendix: Translation maps
+## Libraries and Locations Translation maps
 
-all libraries
-
+All Libraries:
 ```
 ABINGTON: Abington
 ACQ_DSL: 
@@ -103,8 +99,7 @@ YORK: York
 ZREMOVED: 
 ```
 
-Campus facet:
-
+Campuses:
 ```
 ABINGTON: Abington
 ALTOONA: Altoona
