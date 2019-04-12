@@ -128,7 +128,7 @@ WSCRANTON: Scranton
 YORK: York
 ```
 
-UP library facet:
+UP libraries:
 ```
 UP-ARCHIT: Architecture & Landscape Architecture Library
 UP-ARTSHUM: Arts & Humanities Library
@@ -154,7 +154,6 @@ UP-ANNEX: Annex
 ```
 
 Acquisitions (do we do anything with this or just use for the Access facet?):
-
 ```
 ACQ_DSL
 ACQUISTNS
@@ -169,19 +168,15 @@ ZREMOVED
 ```
 
 ## Appendix: Locations
-
-* Search by Location in Advanced Search
-
-`949l` - location code  
-
-Right now, we have far more Locations than are actually practical to display. Because Locations are added frequently, we will want to use an _Exclude_ list for this vs. an include list. Exclude things like LOST-FIX, general stacks, etc. 
-
-Kinds of locations which people have responded to say they use:
-
-* Niche locations like Education Library Kits [_question_: shouldn't this be a format or some other thing?] [_answer_: this particular one may be but it's a kind of location which may not always be kit? e.g. a microscope. it's very similar to Sanborn below]
-* Locations as collections, SCL and Archives (and special collections at other campuses)
-* Leisure reading collections at locations
-* Specialized maps stuff, e.g. Sanborn collection
+* Locations Mapping   
+  `949l` - location code
+* Search by Location in Advanced Search  
+* Right now, we have far more Locations than are actually practical to display. Because Locations are added frequently, we will want to use an _Exclude_ list for this vs. an include list. Exclude things like LOST-FIX, general stacks, etc. 
+  Kinds of locations which people have responded to say they use:
+  * Niche locations like Education Library Kits [_question_: shouldn't this be a format or some other thing?] [_answer_: this particular one may be but it's a kind of location which may not always be kit? e.g. a microscope. it's very similar to Sanborn below]
+  * Locations as collections, SCL and Archives (and special collections at other campuses)
+  * Leisure reading collections at locations
+  * Specialized maps stuff, e.g. Sanborn collection
 
 Ruth notes:
 
@@ -194,7 +189,7 @@ university park (e.g.): UP-ARCHIT, UP-ARTSHUM, UP-BUSINES, DSL-UP
 
 advanced search library: everybody
 
-Indexing logic:
+Mapping logic:
 
 IF 949m in list campuses:
   apply translation map & add library facet
