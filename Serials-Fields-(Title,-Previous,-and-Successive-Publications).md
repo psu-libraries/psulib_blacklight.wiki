@@ -19,8 +19,8 @@ None.
 ## Serials Fields Display
 On each record, the titles in these fields will be linked to search for that title, specifically the `title_245ab_tsim` title. The previous and succeeding issues are the `245` title not the `440/490` title (which is of a series vs. a serial).
 
-- Abbreviated 780: Previous
-- Abbreviated 785: Continues
+- Abbreviated 780: `Previous`
+- Abbreviated 785: `Continues as`
 
 | MARC Fields | Label |
 | --- | --- |
