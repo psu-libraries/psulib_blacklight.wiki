@@ -36,7 +36,6 @@
    *  [Development Strategy](Development-Strategy)
    *  [How To Use Webpacker](How-To-Use-Webpacker)
    *  [Sample Index Data](Sample-Index-Data)
-   *  [Git Branching Workflow](Git-Branching-Workflow)
    *  [Upgrading Ruby version using rbenv](Upgrading-Ruby-Version-Using-rbenv)
    *  [Upgrading To Blacklight v7.0.0.rc1](Upgrading-To-Blacklight-v7.0.0.rc1)
    *  [Install rspec-rails](Install-rspec-rails)
