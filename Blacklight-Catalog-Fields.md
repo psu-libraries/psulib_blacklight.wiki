@@ -74,7 +74,6 @@ all records will have one of these
 - Restrictions on Access
 - Contents
 - Summary
-- [Serial title info]
 - Continues
 - Continued By
 - Continues in Part
