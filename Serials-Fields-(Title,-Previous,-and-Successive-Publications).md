@@ -1,6 +1,6 @@
 Serials titles are indexed as part of their records. The `780` and `785` fields are used to link previous versions of the serial and successive versions of the serial. These may be exact matches, titles which are split, titles which are merged, etc. For example, some large journals get split into several titles, Phys Rev A, B, C, etc. Some journals are taken over by another group. Some journals change title because they're being run by students and those students get overly-excited about terms like "Forum" vs. "Review."
 
-## Preceding and Succeeding Entries and Series Titles Fields
+## Serials Fields Mapping 
 
 | MARC fields | description |
 | --- | --- |
@@ -8,15 +8,15 @@ Serials titles are indexed as part of their records. The `780` and `785` fields 
 | 780 | preceding entry - different indicators specify whether the current title fully, partly, etc., continues the previous serial, in this entry |
 | 785 | succeeding entry - different indicators specify whether the listed title fully, partly, etc., continues this current serial |
 
-## Preceding and Succeeding Entries and Series Titles Search
+## Serials Fields Search
 
 Included in keyword search.
 
-## Preceding and Succeeding Entries and Series Titles Facets
+## Serials Fields Facets
 
 None.
 
-## Preceding and Succeeding Entries and Series Titles Display
+## Serials Fields Display
 On each record, the titles in these fields will be linked to search for that title, specifically the `title_245ab_tsim` title. The previous and succeeding issues are the `245` title not the `440/490` title (which is of a series vs. a serial).
 
 | MARC Fields | Label |
