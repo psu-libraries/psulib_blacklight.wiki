@@ -22,7 +22,7 @@
    *  [Subject Fields](Subject-Fields-Index-and-Display)
    *  [Genre Fields](Genre-Fields-Index-and-Display)
    *  [Note Fields](Note-Fields-Index-and-Display)
-   *  [Linking Serials Fields](Linking-Serials-Fields-\(Title,-Previous,-and-Successive-Publications\))
+   *  [Serials Fields](Serials-Fields-\(Title,-Previous,-and-Successive-Publications\))
    *  [Bound-Withs](Bound-With-in-Linked-Notes)
    *  [Formats](Formats)
    *  [Media Types](Media-Types)
