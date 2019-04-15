@@ -69,6 +69,7 @@ all records will have one of these
 - Copyright Date
 - Edition
 - Physical Description (300/340)
+- Series Title
 - Language
 - Language Note
 - Restrictions on Access
