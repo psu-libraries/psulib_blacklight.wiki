@@ -55,9 +55,11 @@ all records will have one of these
 
 Regrouped per 4/15 convo. Added priorities which help define ordering and would allow us to tentatively split them up in display areas: primary, secondary, tertiary. Use ordering below, but "priority" helps us judge within those groupings.
 
-- URL
-- Availability (use call number to browse nearby on shelf)
-- Catkey / MARC View
+We will also
+
+- URL (or URLs)
+- Availability [eventually link call number to browse on shelf]
+- Catkey / MARC View [link on bottom of page to MARC view page]
 
 | Label | Priority | Tentative Grouping | notes | 
 | --- | --- | --- | --- |
