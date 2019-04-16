@@ -52,123 +52,117 @@ all records will have one of these
 
 
 ## Single item view labels
-(by display order)
 
-- Title (no label)
-  - Vernacular title display if exists (no label, just display form) OR Title / Author (245c, no label, just display form)
-  - all records will have one of these
-- Title
-  - English display title IF there's a vernacular title
-- Author
-- Corporate Author
-- Conference Author
-- Uniform Title
-- Additional Title
-- Format
-- Published
-- Copyright Date
-- Edition
-- Physical Description (300/340)
-- Series
-- Language
-- Language Note
-- Restrictions on Access
-- Contents
-- Summary
-- Continues
-- Continued By
-- Continues in Part
-- Continued in Part By
-- Formed From
-- Asborbs
-- Asborbed By
-- Asborbs in Part
-- Asborbed in Part By
-- Separated From
-- Split Into
-- Merged to Form
-- Changed Back To
-- Dates of Publication and/or Sequential Designation
-- Additional Creators
-- Subject (order by): 
-  - Library of Congress Subject
-  - National Library of Medicine Subject
-  - Library of Congress Children's Subject
-  - General Subject
-  - Also the fields in https://github.com/psu-libraries/psulib_traject/issues/23
-- Genres
-- ISBN
-- ISSN
-- Related Titles
-- Duration
-- Publication Frequency
-- Audience (385)
-- Reading Grade
-- Interest Age
-- Interest Grade
-- Sound Characteristics
-- Musical Work Number
-- Format of Notated Music
-- Musical Key
-- Medium of Performance
-- Video File Characteristics
-- Scale Note for Graphic Material
-- Digital File Characteristics
-- Form of Work
-- Audience Note
-- Note
-- Dissertation Note
-- Bibliography Note
-- With [501]
-- Creation/Production Credits Note
-- Citation/References Note
-- Participant/Performer Note
-- Type of Report and Period Covered Note
-- Special Numbering
-- Type of File/Data
-- Data/Place of Event
-- Geographic Coverage
-- Preferred Citation
-- Supplement Note
-- Other Forms
-- Reproduction Note
-- Original Version
-- Location of Originals
-- Location of Duplicates
-- Funding Information
-- Technical Details
-- Terms of Use and Reproduction
-- Source of Acquisition 
-- Related Materials
-- Copyright Note
-- Associated Materials
-- Administrative History
-- Biographical Note
-- Title Varies
-- Issuing Body
-- Index Note
-- Finding Aid Note
-- Documentation Information
-- Provenance
-- Version/Copy ID
-- Methodology Note
-- Complexity Note
-- Action Note
-- Accumulation/Use
-- Exhibitions
-- Awards
-- Binding Notes
-- Indexed By
-- Selectively Indexed By
-- Reviewed/Cited In
-
-
-Access/availability fields (these may be displayed outside the list):
+Regrouped per 4/15 convo. Added priorities which help define ordering and would allow us to tentatively split them up in display areas: primary, secondary, tertiary. Use ordering below, but "priority" helps us judge within those groupings.
 
 - URL
 - Availability (use call number to browse nearby on shelf)
 - Catkey / MARC View
 
+| Label | Priority | Tentative Grouping | notes | 
+| --- | --- | --- | --- |
+| Title (no label), Vernacular title display if exists (no label, just display form) OR Title / Author (245c, no label, just display form) | highest | primary |  |
+| Title| highest | primary | if Vernacular Title  |
+| Author | highest | primary |  |
+| Corporate Author | highest | primary |  |
+| Conference Author | highest | primary |  |
+| Uniform Title | highest | primary |  |
+| Additional Title | highest | primary |  |
+| Published | highest | primary |  |
+| Copyright Date | highest | primary |  |
+| Edition | highest | primary |  |
+| Physical Description (300/340) | highest | primary |  |
+| Additional Creators | high | primary | [temp note: moved up] |
+| Series Title | high | secondary |  |
+| Language | high | secondary |  |
+| Language Note | high | secondary |  |
+| Restrictions on Access | high | secondary |  |
+| Contents | high | secondary |  |
+| Summary | high | secondary |  |
+| Continues | high | secondary |  |
+| Continued By | high | secondary |  |
+| Continues in Part | high | secondary |  |
+| Continued in Part By | high | secondary |  |
+| Formed From | high | secondary |  |
+| Asborbs | high | secondary |  |
+| Asborbed By | high | secondary |  |
+| Asborbs in Part | high | secondary |  |
+| Asborbed in Part By | high | secondary |  |
+| Separated From | high | secondary |  |
+| Split Into | high | secondary |  |
+| Merged to Form | high | secondary |  |
+| Changed Back To | high | secondary |  |
+| Dates of Publication and/or Sequential Designation | high | secondary |  |
+| Subject | high | secondary | Library of Congress Subject<br/>
+National Library of Medicine Subject<br/>
+Library of Congress Children's Subject<br/>
+General Subject<br/>
+Also the fields in https://github.com/psu-libraries/psulib_traject/issues/23 |
+| Genres | medium | secondary | |
+| ISBN | medium | secondary | |
+| ISSN | medium | secondary | |
+| Related Titles | medium | tertiary | |
+| Duration | medium | tertiary | |
+| Publication Frequency | medium | tertiary | |
+| Finding Aid Note | medium | tertiary | [temporary note: moved] |
+| Provenance | medium | tertiary | [temporary note: moved] |
+| Dissertation Note | medium | tertiary |[temporary note: moved] |
+| Audience (385) | low | tertiary | |
+| Reading Grade | low | tertiary | |
+| Interest Age | low | tertiary | |
+| Interest Grade | low | tertiary | |
+| Sound Characteristics | low | tertiary | |
+| Musical Work Number | low | tertiary | |
+| Format of Notated Music | low | tertiary | |
+| Musical Key | low | tertiary | |
+| Medium of Performance | low | tertiary | |
+| Video File Characteristics | low | tertiary | |
+| Scale Note for Graphic Material | low | tertiary | |
+| Digital File Characteristics | low | tertiary | |
+| Form of Work | low | tertiary | |
+| Audience Note | low | tertiary | |
+| Note | low | tertiary | |
+| Bibliography Note | low | tertiary | |
+| With [501] | low | tertiary | |
+| Creation/Production Credits Note | low | tertiary | |
+| Citation/References Note | low | tertiary | |
+| Participant/Performer Note | low | tertiary | |
+| Type of Report and Period Covered Note | low | tertiary | |
+| Special Numbering | low | tertiary | |
+| Type of File/Data | low | tertiary | |
+| Data/Place of Event | low | tertiary | |
+| Geographic Coverage | low | tertiary | |
+| Preferred Citation | low | tertiary | |
+| Supplement Note | low | tertiary | |
+| Other Forms | low | tertiary | |
+| Reproduction Note | low | tertiary | |
+| Original Version | low | tertiary | |
+| Location of Originals | low | tertiary | |
+| Location of Duplicates | low | tertiary | |
+| Funding Information | low | tertiary | |
+| Technical Details | low | tertiary | |
+| Terms of Use and Reproduction | low | tertiary | |
+| Source of Acquisition | low | tertiary | |
+| Related Materials | low | tertiary | |
+| Copyright Note | low | tertiary | |
+| Associated Materials | low | tertiary | |
+| Administrative History | low | tertiary | |
+| Biographical Note | low | tertiary | |
+| Title Varies | low | tertiary | |
+| Issuing Body | low | tertiary | |
+| Index Note | low | tertiary | |
+| Documentation Information | low | tertiary | |
+| Version/Copy ID | low | tertiary | |
+| Methodology Note | low | tertiary | |
+| Complexity Note | low | tertiary | |
+| Action Note | low | tertiary | |
+| Accumulation/Use | low | tertiary | |
+| Exhibitions | low | tertiary | |
+| Awards | low | tertiary | |
+| Binding Notes | medium | tertiary | (but these are so potentially big that they should stay lower) |
+| Indexed By | low | tertiary | |
+| Selectively Indexed By | low | tertiary | |
+| Reviewed/Cited In | low | tertiary | |
 
 ## Facets 
 (by display order)
