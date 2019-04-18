@@ -27,6 +27,7 @@
    *  [Formats](Formats)
    *  [Media Types](Media-Types)
    *  [Access Facet](Access-Facet)
+   *  [Call Number Index and Display](Call-Number-Index-and-Display)
 *  [Tests](#)
    *  [Acceptance Tests](Acceptance-Tests)
    *  [Regression Testing](Regression-Testing)
