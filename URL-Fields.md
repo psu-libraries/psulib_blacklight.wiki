@@ -4,8 +4,8 @@ We are separating two or three kinds of URLs (`856u`) for display/use in records
 | --- | --- | --- | --- |
 | `*0` | Fulltext | Access Online | Access Online |
 | `*0` | Fulltext unless `z` or `3` contain magic words `(addendum, appendices, appendix, appendixes, cover, excerpt, executive summary, index)` that suggest it isn't. | Access Online | Access Online |
-| `*1` | Version/Partial - version of the resource (sometimes this is used to link to a digitized version of the resource, which is normally `*0`) | Access Online | not displayed |
-| `*2` | Supplemental (this may be a finding aid) | View More Online | not displayed |
+| `*1` | Version/Partial - version of the resource (sometimes this is used to link to a digitized version of the resource, which is normally `*0`) | Online Version | not displayed |
+| `*2` | Supplemental (this may be a finding aid) | Online Supplement | not displayed |
 
 ## Indexing
 
