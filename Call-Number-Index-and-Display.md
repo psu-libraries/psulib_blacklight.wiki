@@ -1,4 +1,4 @@
-The initial release will index LC call numbers for faceting. For LC call number indexing, we will use the `050` field, not the `949`. We will use the first `050` which exists.
+The initial release will index LC call numbers for faceting. For LC call number indexing, we will use the `050` field's subfield `a`, not the `949`. We will use the first `050` which exists.
 
 ## Facet
 
