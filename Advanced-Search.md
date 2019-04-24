@@ -2,20 +2,20 @@ We will want to offer the following advanced search fields in our Blacklight cat
 
 - Keyword
 - Title
-- Title starts with
+- Title starts with (post MVP)
 - Author/Creator
 - Series
 - Publisher
 - ISBN/ISSN
 - Subject
-- Publication date
+- Publication Year
 
 and drop-down to limit results:
 - Access
 - Library
 - Language
-- Location (not all locations, see [library faceting and location management](https://github.com/psu-libraries/psulib_blacklight/wiki/Library-Faceting-and-Locations-Management))
-- Format (we may rename)
+- Location (post MVP)
+- Format
 - Media Type
 
 These fields should at least be ones we can combine by an AND or an OR, possible also a NOT.
