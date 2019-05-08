@@ -12,11 +12,11 @@ Parent XML field: `TitleAvailabilityInfo` - occurs once
 
 Important fields:
 
-| field | min/max occurances | expectation | anticipated trigger | description |
+| field | description | min/max occurances | expectation | anticipated trigger |
 | --- | --- | --- | --- | --- |
-| `totalCopiesAvailable` | {1,1} | required | if 0, indicate that no copies are available | The number of ITEMS (including Online holdings) attached to a record **which are currently available**. It might be 800 different volumes of a serial publication. It might be 5 copies of the same item. It might have 0 copes available but we might have 20 items, all checked out. It might be 2 copies available but they're ON-ORDER. |
-| `libraryWithAvailableCopies` | {0,many} | required <br>if `totalCopiesAvailable` > 0 | uncertain - possibly use to order display of holdings to ensure that libraries with available copies are shown first | One entry for each library which has at least one copy **available**. Contains name of the library. This can include Online, as "Online Resource" |
-| `holdable` | {1,1} | required | hold dialogue/box/options | value: true/false. whether **any** copies of this can be put on hold (for example, it may _also_ include copies in Reference or Special Collections). |
+| `totalCopiesAvailable` | required | if 0, indicate that no copies are available | The number of ITEMS (including Online holdings) attached to a record **which are currently available**. It might be 800 different volumes of a serial publication. It might be 5 copies of the same item. It might have 0 copes available but we might have 20 items, all checked out. It might be 2 copies available but they're ON-ORDER. | {1,1} |
+| `libraryWithAvailableCopies` | required if `totalCopiesAvailable` > 0 | uncertain - possibly use to order display of holdings to ensure that libraries with available copies are shown first | One entry for each library which has at least one copy **available**. Contains name of the library. This can include Online, as "Online Resource" | {0,many} |
+| `holdable` |  required | hold dialogue/box/options | value: true/false. whether **any** copies of this can be put on hold (for example, it may _also_ include copies in Reference or Special Collections). | {1,1} |
 
 ### Call Info
 
