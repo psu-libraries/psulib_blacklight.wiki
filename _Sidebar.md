@@ -9,6 +9,7 @@
     *  [Holds and ILL](https://github.com/psu-libraries/psulib_blacklight/wiki/Holds-and-ILL)
     *  [Requesting Items with Aeon](https://github.com/psu-libraries/psulib_blacklight/wiki/Requesting-Items-with-Aeon)
     *  [Course Reserves](https://github.com/psu-libraries/psulib_blacklight/wiki/Course-Reserves)
+    *  [Schema.org Snippet](https://github.com/psu-libraries/psulib_blacklight/wiki/Including-Schema.org-Snippets-in-Single-Item-Code)
 *  [Indexing and Display](Indexing-and-Display)
    *  [Sources of CAT data](Sources-of-Data-in-The-CAT)
    *  [Display Fields](Blacklight-Catalog-Fields)
