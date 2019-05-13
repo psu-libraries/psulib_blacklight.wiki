@@ -76,7 +76,7 @@ It may require some logic, such as "Not Available" if chargeable == false. IF ch
 
 ## Display on Search Results Page
 
-At bottom of each record, a large button to expand to View Availability. Followed by a list of one library, 2 libraries, or say "Multiple Libraries." Do we get these library values from the faceting? Examples: Stanford's & Temple's. Temple includes colors for theirs. That might be advanced.
+At bottom of each record, a large button to expand to View Availability. Followed by a list of one library, 2 libraries, or say "Multiple Libraries." Do we get these library values from the faceting? Examples: Stanford's & Temple's. 
 
 [Holdings Two Libraries](https://psu.app.box.com/file/412380755255)
 
