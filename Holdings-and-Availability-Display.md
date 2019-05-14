@@ -447,6 +447,48 @@ Whether we still limit number of items per library and then force expansion may 
 </LookupTitleInfoResponse>
 ```
 
+(same library, same item: one on shelf, one checked out)
+
+```
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<LookupTitleInfoResponse xmlns="http://schemas.sirsidynix.com/symws/standard">
+    <TitleInfo>
+        <titleID>1691712</titleID>
+        <TitleAvailabilityInfo>
+            <totalCopiesAvailable>1</totalCopiesAvailable>
+            <libraryWithAvailableCopies>Penn State Abington</libraryWithAvailableCopies>
+            <totalResvCopiesAvailable>0</totalResvCopiesAvailable>
+            <locationOfFirstAvailableItem>CURRIC-AB</locationOfFirstAvailableItem>
+            <holdable>true</holdable>
+            <bookable>false</bookable>
+        </TitleAvailabilityInfo>
+        <CallInfo>
+            <libraryID>ABINGTON</libraryID>
+            <classificationID>LC</classificationID>
+            <callNumber>D767.25.H6H4 1989</callNumber>
+            <numberOfCopies>2</numberOfCopies>
+            <ItemInfo>
+                <itemID>000046767639</itemID>
+                <itemTypeID>BOOK</itemTypeID>
+                <currentLocationID>CURRIC-AB</currentLocationID>
+                <homeLocationID>CURRIC-AB</homeLocationID>
+                <chargeable>true</chargeable>
+                <fixedTimeBooking>false</fixedTimeBooking>
+            </ItemInfo>
+            <ItemInfo>
+                <itemID>000059162667</itemID>
+                <itemTypeID>BOOKFLOAT</itemTypeID>
+                <currentLocationID>CHECKEDOUT</currentLocationID>
+                <homeLocationID>STACKS-BD</homeLocationID>
+                <dueDate>2019-08-13T00:00:00.542-04:00</dueDate>
+                <chargeable>false</chargeable>
+                <fixedTimeBooking>false</fixedTimeBooking>
+            </ItemInfo>
+        </CallInfo>
+    </TitleInfo>
+</LookupTitleInfoResponse>
+```
+
 ### On-Order Sample Data
 
 ```
