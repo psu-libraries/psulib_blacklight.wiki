@@ -96,7 +96,7 @@ Whether we still limit number of items per library and then force expansion may 
 
 ## Sample Data
 
-## Single Item Sample Data
+### Single Item Sample Data
 
 ```
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
@@ -382,7 +382,72 @@ Whether we still limit number of items per library and then force expansion may 
 </LookupTitleInfoResponse>
 ```
 
+### Checked Out Sample Data
 
+(this item has been edited down to two copies available at different libraries and one checked out)
+
+```
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<LookupTitleInfoResponse xmlns="http://schemas.sirsidynix.com/symws/standard">
+    <TitleInfo>
+        <titleID>1947968</titleID>
+        <TitleAvailabilityInfo>
+            <totalCopiesAvailable>2</totalCopiesAvailable>
+            <libraryWithAvailableCopies>Penn State Harrisburg</libraryWithAvailableCopies>
+            <libraryWithAvailableCopies>Penn State New Kensington</libraryWithAvailableCopies>
+            <totalResvCopiesAvailable>0</totalResvCopiesAvailable>
+            <locationOfFirstAvailableItem>STACKS-HB2</locationOfFirstAvailableItem>
+            <holdable>true</holdable>
+            <bookable>false</bookable>
+        </TitleAvailabilityInfo>
+        <CallInfo>
+            <libraryID>HARRISBURG</libraryID>
+            <classificationID>LC</classificationID>
+            <callNumber>BF1548.V53 1993</callNumber>
+            <numberOfCopies>1</numberOfCopies>
+            <ItemInfo>
+                <itemID>000026364131</itemID>
+                <itemTypeID>BOOKFLOAT</itemTypeID>
+                <currentLocationID>STACKS-HB2</currentLocationID>
+                <homeLocationID>STACKS-HB2</homeLocationID>
+                <chargeable>true</chargeable>
+                <fixedTimeBooking>false</fixedTimeBooking>
+            </ItemInfo>
+        </CallInfo>
+        <CallInfo>
+            <libraryID>NEWKEN</libraryID>
+            <classificationID>LC</classificationID>
+            <callNumber>BF1548.V53 1993</callNumber>
+            <numberOfCopies>1</numberOfCopies>
+            <ItemInfo>
+                <itemID>000023436480</itemID>
+                <itemTypeID>BOOKFLOAT</itemTypeID>
+                <currentLocationID>STACKS-NK</currentLocationID>
+                <homeLocationID>STACKS-NK</homeLocationID>
+                <chargeable>true</chargeable>
+                <fixedTimeBooking>false</fixedTimeBooking>
+            </ItemInfo>
+        </CallInfo>
+        <CallInfo>
+            <libraryID>UP-PAT</libraryID>
+            <classificationID>LC</classificationID>
+            <callNumber>BF1548.V53 1993</callNumber>
+            <numberOfCopies>1</numberOfCopies>
+            <ItemInfo>
+                <itemID>000021618000</itemID>
+                <itemTypeID>BOOK</itemTypeID>
+                <currentLocationID>CHECKEDOUT</currentLocationID>
+                <homeLocationID>PATERNO-2</homeLocationID>
+                <dueDate>2019-08-13T00:00:00.974-04:00</dueDate>
+                <chargeable>false</chargeable>
+                <fixedTimeBooking>false</fixedTimeBooking>
+            </ItemInfo>
+        </CallInfo>
+    </TitleInfo>
+</LookupTitleInfoResponse>
+```
+
+### On-Order Sample Data
 
 ```
 <CallInfo>
