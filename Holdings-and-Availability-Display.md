@@ -51,10 +51,10 @@ Parent XML field: `ItemInfo` - minimum one occurance? (bound withs?)
 
 | Status | Rule |
 | --- | --- |
-| `Not Available` | chargeable = false |
-| `Available`| chargeable = true and homeLocationID != ON-ORDER |
+| `Checked Out`| chargeable = false and currentLocationID = CHECKEDOUT |
+| `Not Available` | chargeable = false and currentLocationID != CHECKEDOUT |
 | `Being Acquired by the Library` | chargeable =true and homeLocationID = ON-ORDER |
-| `Checked Out`| chargeable = true and currentLocationID = CHECKEDOUT |
+| `Available`| chargeable = true and homeLocationID != ON-ORDER |
 
 ## Display on Search Results Page
 
