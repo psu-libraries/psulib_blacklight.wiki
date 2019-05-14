@@ -540,6 +540,95 @@ Whether we still limit number of items per library and then force expansion may 
 </LookupTitleInfoResponse>
 ```
 
+### Mix of Checked Out and This Copy Is Not Available Please Request Via Inter-Library Loan
+
+```
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<LookupTitleInfoResponse xmlns="http://schemas.sirsidynix.com/symws/standard">
+    <TitleInfo>
+        <titleID>24053587</titleID>
+        <TitleAvailabilityInfo>
+            <totalCopiesAvailable>0</totalCopiesAvailable>
+            <totalResvCopiesAvailable>0</totalResvCopiesAvailable>
+            <holdable>true</holdable>
+            <bookable>false</bookable>
+        </TitleAvailabilityInfo>
+        <CallInfo>
+            <libraryID>YORK</libraryID>
+            <classificationID>LC</classificationID>
+            <callNumber>E909.O24A3 2018</callNumber>
+            <numberOfCopies>1</numberOfCopies>
+            <ItemInfo>
+                <itemID>000080900825</itemID>
+                <itemTypeID>BOOK</itemTypeID>
+                <currentLocationID>ONHOLD-HY</currentLocationID>
+                <homeLocationID>LEISURE-YK</homeLocationID>
+                <chargeable>true</chargeable>
+                <numberOfHolds>1</numberOfHolds>
+                <fixedTimeBooking>false</fixedTimeBooking>
+                <staffNote>{GOBI}</staffNote>
+            </ItemInfo>
+        </CallInfo>
+        <CallInfo>
+            <libraryID>UP-PAT</libraryID>
+            <classificationID>LC</classificationID>
+            <callNumber>E909.O24A3 2018</callNumber>
+            <numberOfCopies>7</numberOfCopies>
+            <ItemInfo>
+                <itemID>000080787303</itemID>
+                <itemTypeID>BOOK</itemTypeID>
+                <currentLocationID>CHECKEDOUT</currentLocationID>
+                <homeLocationID>LEISURE-PA</homeLocationID>
+                <dueDate>2019-08-13T00:00:00.205-04:00</dueDate>
+                <chargeable>false</chargeable>
+                <fixedTimeBooking>false</fixedTimeBooking>
+                <staffNote>{Baker &amp; Taylor lease plan book}</staffNote>
+            </ItemInfo>
+            <ItemInfo>
+                <itemID>000080787754</itemID>
+                <itemTypeID>BOOK</itemTypeID>
+                <currentLocationID>ILL</currentLocationID>
+                <homeLocationID>LEISURE-PA</homeLocationID>
+                <dueDate>2019-08-30T00:00:00.205-04:00</dueDate>
+                <chargeable>false</chargeable>
+                <fixedTimeBooking>false</fixedTimeBooking>
+                <staffNote>{Baker &amp; Taylor lease plan book}</staffNote>
+            </ItemInfo>
+            <ItemInfo>
+                <itemID>000080787761</itemID>
+                <itemTypeID>BOOK</itemTypeID>
+                <currentLocationID>ILL</currentLocationID>
+                <homeLocationID>LEISURE-PA</homeLocationID>
+                <dueDate>2019-09-27T00:00:00.205-04:00</dueDate>
+                <chargeable>false</chargeable>
+                <fixedTimeBooking>false</fixedTimeBooking>
+                <staffNote>{Baker &amp; Taylor lease plan book}</staffNote>
+            </ItemInfo>
+            <ItemInfo>
+                <itemID>000075744601</itemID>
+                <itemTypeID>BOOK</itemTypeID>
+                <currentLocationID>ILL</currentLocationID>
+                <homeLocationID>LEISURE-PA</homeLocationID>
+                <dueDate>2019-09-30T00:00:00.205-04:00</dueDate>
+                <chargeable>false</chargeable>
+                <fixedTimeBooking>false</fixedTimeBooking>
+                <staffNote>{Baker &amp; Taylor lease plan book}</staffNote>
+            </ItemInfo>
+            <ItemInfo>
+                <itemID>000075744588</itemID>
+                <itemTypeID>BOOK</itemTypeID>
+                <currentLocationID>CHECKEDOUT</currentLocationID>
+                <homeLocationID>LEISURE-PA</homeLocationID>
+                <dueDate>2019-08-13T00:00:00.205-04:00</dueDate>
+                <chargeable>false</chargeable>
+                <fixedTimeBooking>false</fixedTimeBooking>
+                <staffNote>{Baker &amp; Taylor lease plan book}</staffNote>
+            </ItemInfo>
+        </CallInfo>
+    </TitleInfo>
+</LookupTitleInfoResponse>
+```
+
 ### On-Order Sample Data
 
 ```
