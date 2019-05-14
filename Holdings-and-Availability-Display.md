@@ -489,6 +489,57 @@ Whether we still limit number of items per library and then force expansion may 
 </LookupTitleInfoResponse>
 ```
 
+### On Course Reserve and Regular Shelf Sample Data
+
+```
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<LookupTitleInfoResponse xmlns="http://schemas.sirsidynix.com/symws/standard">
+    <TitleInfo>
+        <titleID>5716756</titleID>
+        <TitleAvailabilityInfo>
+            <totalCopiesAvailable>0</totalCopiesAvailable>
+            <totalResvCopiesAvailable>1</totalResvCopiesAvailable>
+            <libraryWithAvailableResvCopies>Pattee Library and Paterno Library Stacks
+                (UP)</libraryWithAvailableResvCopies>
+            <holdable>true</holdable>
+            <bookable>false</bookable>
+        </TitleAvailabilityInfo>
+        <CallInfo>
+            <libraryID>BRANDYWINE</libraryID>
+            <classificationID>LC</classificationID>
+            <callNumber>LB1025.3.H67 2010</callNumber>
+            <numberOfCopies>1</numberOfCopies>
+            <ItemInfo>
+                <itemID>000067212781</itemID>
+                <itemTypeID>BOOKFLOAT</itemTypeID>
+                <currentLocationID>CHECKEDOUT</currentLocationID>
+                <homeLocationID>STACKS-HB3</homeLocationID>
+                <dueDate>2019-08-13T00:00:00.939-04:00</dueDate>
+                <chargeable>false</chargeable>
+                <fixedTimeBooking>false</fixedTimeBooking>
+                <staffNote>{GOBI}</staffNote>
+            </ItemInfo>
+        </CallInfo>
+        <CallInfo>
+            <libraryID>UP-PAT</libraryID>
+            <classificationID>LC</classificationID>
+            <callNumber>LB1025.3.H67 2010</callNumber>
+            <numberOfCopies>1</numberOfCopies>
+            <ItemInfo>
+                <itemID>000067101498</itemID>
+                <itemTypeID>BOOK</itemTypeID>
+                <currentLocationID>RESERVE-PA</currentLocationID>
+                <homeLocationID>PATERNO-3</homeLocationID>
+                <chargeable>true</chargeable>
+                <reserveCollectionID>RESERVE-PA</reserveCollectionID>
+                <reserveCirculationRule>RES-2HRRNW</reserveCirculationRule>
+                <fixedTimeBooking>false</fixedTimeBooking>
+            </ItemInfo>
+        </CallInfo>
+    </TitleInfo>
+</LookupTitleInfoResponse>
+```
+
 ### On-Order Sample Data
 
 ```
