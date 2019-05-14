@@ -53,7 +53,7 @@ Parent XML field: `ItemInfo` - minimum one occurance? (bound withs?)
 | --- | --- |
 | `Checked Out`| chargeable = false and currentLocationID = CHECKEDOUT |
 | `Not Available` | chargeable = false and currentLocationID != CHECKEDOUT |
-| `Being Acquired by the Library` | chargeable =true and homeLocationID = ON-ORDER |
+| `Being Acquired by the Library` | chargeable = true and homeLocationID = ON-ORDER |
 | `Available`| chargeable = true and homeLocationID != ON-ORDER |
 
 ## Display on Search Results Page
