@@ -47,32 +47,12 @@ Parent XML field: `ItemInfo` - minimum one occurance? (bound withs?)
 | currentLocationID | required | unsure | including CHECKEDOUT, etc. |
 | chargeable | required | use to display "Available" or "Not Available"? | values: true/false. Essentially whether a book is on hand or not. Reference books and others which require special handling are still chargeable->true. See example below for an item which is ON-ORDER but chargeable... |
 
-```
-<CallInfo>
-      <libraryID>ALTOONA</libraryID>
-      <classificationID>LC</classificationID>
-      <callNumber>AA15161097</callNumber>
-      <numberOfCopies>1</numberOfCopies>
-      <ItemInfo>
-          <itemID>25363700-2001</itemID>
-          <itemTypeID>BOOK</itemTypeID>
-          <currentLocationID>ON-ORDER</currentLocationID>
-          <homeLocationID>ON-ORDER</homeLocationID>
-          <chargeable>true</chargeable>
-          <numberOfHolds>3</numberOfHolds>
-          <fixedTimeBooking>false</fixedTimeBooking>
-          <staffNote>{GOBI}</staffNote>
-      </ItemInfo>
-  </CallInfo>
-```
-
-It may require some logic, such as "Not Available" if chargeable == false. IF chargeable==true and homeLocationID != ON-ORDER (aquisitions, etc.?), then Available, else "Being Acquired by the Library"
-
-### Hypothetical Groupings
-
-1. Group Call Info records by libraryID.
-2. Group Item Info by LocationID.
-3. Display entries for each call number under its Location within a Library.
+| Status | Rule |
+| --- | --- |
+| `Not Available` | chargeable == false |
+| `Available`| chargeable==true and homeLocationID != ON-ORDER |
+| `Being Acquired by the Library` | chargeable==true and homeLocationID == ON-ORDER |
+| `Checked Out`| chargeable==true and currentLocationID == CHECKEDOUT |
 
 ## Display on Search Results Page
 
@@ -84,9 +64,7 @@ At bottom of each record, a large button to expand to View Availability. Followe
 
 ### Display Expanded Holdings on Search Results
 
-When you expand the holdings/availability box in search results box, you will see items grouped by library..
-
-Rules:
+When you expand the holdings/availability box in search results box, you will see items grouped by library: 
 
 - Group by libraries
 - For each library, display max 4 items, with either more or link to item page.
@@ -400,4 +378,25 @@ Whether we still limit number of items per library and then force expansion may 
         </CallInfo>
     </TitleInfo>
 </LookupTitleInfoResponse>
+```
+
+
+
+```
+<CallInfo>
+      <libraryID>ALTOONA</libraryID>
+      <classificationID>LC</classificationID>
+      <callNumber>AA15161097</callNumber>
+      <numberOfCopies>1</numberOfCopies>
+      <ItemInfo>
+          <itemID>25363700-2001</itemID>
+          <itemTypeID>BOOK</itemTypeID>
+          <currentLocationID>ON-ORDER</currentLocationID>
+          <homeLocationID>ON-ORDER</homeLocationID>
+          <chargeable>true</chargeable>
+          <numberOfHolds>3</numberOfHolds>
+          <fixedTimeBooking>false</fixedTimeBooking>
+          <staffNote>{GOBI}</staffNote>
+      </ItemInfo>
+  </CallInfo>
 ```
