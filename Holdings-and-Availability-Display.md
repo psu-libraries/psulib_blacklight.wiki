@@ -47,12 +47,14 @@ Parent XML field: `ItemInfo` - minimum one occurance? (bound withs?)
 | currentLocationID | required | unsure | including CHECKEDOUT, etc. |
 | chargeable | required | use to display "Available" or "Not Available"? | values: true/false. Essentially whether a book is on hand or not. Reference books and others which require special handling are still chargeable->true. See example below for an item which is ON-ORDER but chargeable... |
 
+## How to determine the status?
+
 | Status | Rule |
 | --- | --- |
-| `Not Available` | chargeable == false |
-| `Available`| chargeable==true and homeLocationID != ON-ORDER |
-| `Being Acquired by the Library` | chargeable==true and homeLocationID == ON-ORDER |
-| `Checked Out`| chargeable==true and currentLocationID == CHECKEDOUT |
+| `Not Available` | chargeable = false |
+| `Available`| chargeable = true and homeLocationID != ON-ORDER |
+| `Being Acquired by the Library` | chargeable =true and homeLocationID = ON-ORDER |
+| `Checked Out`| chargeable = true and currentLocationID = CHECKEDOUT |
 
 ## Display on Search Results Page
 
