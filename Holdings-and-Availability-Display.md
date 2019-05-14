@@ -33,7 +33,7 @@ Parent XML field: `CallInfo` - minimum one occurance.
 | field | expectation | anticipated trigger | description |
 | --- | --- | --- | --- |
 | libraryID | required | use to group into libraries | An ID code for the library in which the item(s) from this call number are held, including ONLINE. |
-| classificationID | required | unsure | describes the kind of classification used. Probably most important whether or not it's "LC" - Library of Congress or another system. |
+| classificationID | required | we will not display this and at this time we won't act on it | describes the kind of classification used. Probably most important whether or not it's "LC" - Library of Congress or another system. |
 | callNumber | required | use to display call number | if online, Call Number is "Electronic resource" |
 | numberOfCopies | required | unsure | an integer of the number of items in this call number record. |
 
