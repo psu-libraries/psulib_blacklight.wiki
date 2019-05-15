@@ -2,7 +2,7 @@
 
 ## Data Structure
 
-The following is an outline of the sections of the XML response from the CAT and the data you can expect. See also Sample Data extracts at the bottom of the page.
+The following is an outline of the sections of the XML response from the CAT and the data you can expect. 
 
 ### Title Availability Info
 
