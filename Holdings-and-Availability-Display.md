@@ -83,10 +83,8 @@ When you expand the holdings/availability box in search results box, you see ite
 
 ## Display of Online Items
 
-* An Online indicator and the URL to the item should be displayed above the Availability toggle on the search results page and top of holdings on single item view. The online url is from the indexed `856` [URL fields](URL-Fields), not from the availability response.
-e.g. https://searchworks.stanford.edu/catalog?utf8=%E2%9C%93&f%5Baccess_facet%5D%5B%5D=Online&search_field=search_title&q=+Andrews%27+Diseases+of+the+skin+%3A+clinical+dermatology
-* If an item is **only** available online, do not display the Availability Toggle.
-e.g. https://searchworks.stanford.edu/catalog?utf8=%E2%9C%93&f%5Baccess_facet%5D%5B%5D=Online&search_field=search_title&q=+Triennial+strategic+research+plan
+* An Online indicator and the URL to the item should be displayed above the Availability toggle on the search results page (e.g. https://searchworks.stanford.edu/catalog?utf8=%E2%9C%93&f%5Baccess_facet%5D%5B%5D=Online&search_field=search_title&q=+Andrews%27+Diseases+of+the+skin+%3A+clinical+dermatology) and top of holdings on single item view. The online url is from the indexed `856` [URL fields](URL-Fields), not from the availability response.
+* If an item is **only** available online, do not display the Availability Toggle. (e.g. https://searchworks.stanford.edu/catalog?utf8=%E2%9C%93&f%5Baccess_facet%5D%5B%5D=Online&search_field=search_title&q=+Triennial+strategic+research+plan)
 * If an item has holdings both online and not online, then only display the availability for not online items in the availability section.
 
 
