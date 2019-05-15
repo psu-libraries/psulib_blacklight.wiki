@@ -74,20 +74,21 @@ When you expand the holdings/availability box in search results box, you see ite
   - example: what if we have a copy in Paterno stacks + a copy in Paterno leisure reading?
 - Do we have a max number of libraries before we force viewing more? 
 
-### Display of Online Items
-
-* An Online indicator and the URL to the item should be displayed above the Availability toggle on the search results page and top of holdings on single item view. The online url is from the indexed `856` [URL fields](URL-Fields) and not from the availability response. 
-e.g. https://searchworks.stanford.edu/catalog?utf8=%E2%9C%93&f%5Baccess_facet%5D%5B%5D=Online&search_field=search_title&q=+Andrews%27+Diseases+of+the+skin+%3A+clinical+dermatology
-* If an item is **only** available online, do not display the Availability Toggle.
-e.g. https://searchworks.stanford.edu/catalog?utf8=%E2%9C%93&f%5Baccess_facet%5D%5B%5D=Online&search_field=search_title&q=+Triennial+strategic+research+plan
-* If an item has holdings both online and not online, then only display the availability for not online items in the availability section.
-
 ## Display on Single Item Holdings Page
 
 * Group by libraries
 * In each library, display item call # paired with availability status.
   * If homeLocationIDs in a more than one location in a single library, break into separate parts? Make people click through? example: what if we have a copy in Paterno stacks + a copy in Paterno leisure reading?
 * Whether we still limit number of items per library and then force expansion may depend on where we're putting the holdings info. Sidebar? Below item?
+
+## Display of Online Items
+
+* An Online indicator and the URL to the item should be displayed above the Availability toggle on the search results page and top of holdings on single item view. The online url is from the indexed `856` [URL fields](URL-Fields), not from the availability response.
+e.g. https://searchworks.stanford.edu/catalog?utf8=%E2%9C%93&f%5Baccess_facet%5D%5B%5D=Online&search_field=search_title&q=+Andrews%27+Diseases+of+the+skin+%3A+clinical+dermatology
+* If an item is **only** available online, do not display the Availability Toggle.
+e.g. https://searchworks.stanford.edu/catalog?utf8=%E2%9C%93&f%5Baccess_facet%5D%5B%5D=Online&search_field=search_title&q=+Triennial+strategic+research+plan
+* If an item has holdings both online and not online, then only display the availability for not online items in the availability section.
+
 
 ## Sample Data
 
