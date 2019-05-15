@@ -52,7 +52,8 @@ Parent XML field: `ItemInfo` - minimum one occurrence? (bound-withs?)
 | Status | Rule |
 | --- | --- |
 | `Checked Out`| chargeable = false and currentLocationID = CHECKEDOUT |
-| `Not Available` | chargeable = false and currentLocationID != CHECKEDOUT |
+| `Missing` | chargeable = false and currentLocationID = MISSING |
+| `Not Available` | chargeable = false and currentLocationID != CHECKEDOUT OR MISSING |
 | `Being Acquired by the Library` | chargeable = true and homeLocationID = ON-ORDER |
 | `Available`| chargeable = true and homeLocationID != ON-ORDER |
 
