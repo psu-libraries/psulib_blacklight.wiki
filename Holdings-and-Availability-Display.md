@@ -58,7 +58,9 @@ Parent XML field: `ItemInfo` - minimum one occurrence? (bound-withs?)
 
 ## Display on Search Results Page
 
-At bottom of each record, a large button to expand to View Availability. Followed by a list of one library, 2 libraries, or say "Multiple Libraries.". Examples: Stanford's & Temple's. 
+At bottom of each record, a large button to expand to View Availability. Followed by a list of one library, 2 libraries, or say "Multiple Libraries.". If `totalCopiesAvailable` is 0, do not list any libraries but indicate that `No available copies`.
+
+Examples: Stanford's & Temple's. 
 
 * [Holdings Two Libraries](https://psu.app.box.com/file/412380755255)
 * [Holdings Multiple Libraries](https://psu.app.box.com/file/412408962637)
