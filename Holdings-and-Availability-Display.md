@@ -58,8 +58,9 @@ Parent XML field: `ItemInfo` - minimum one occurrence? (bound-withs?)
 | `Available`| chargeable = true and homeLocationID != ON-ORDER |
 
 ## Display on Search Results Page
-
-At bottom of each record, a large button to expand to View Availability. Followed by a list of one library, 2 libraries, or say "Multiple Libraries.". If `totalCopiesAvailable` is 0, do not list any libraries next to availability button.
+* At bottom of each record, a large button to expand to `View Availability`. 
+* Followed by a list of one library, 2 libraries, or say "Multiple Libraries.". 
+* If `totalCopiesAvailable` is 0, do not list any libraries next to availability button.
 
 Examples: Stanford's & Temple's. 
 
