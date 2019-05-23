@@ -14,6 +14,12 @@ e.g.
 
 The display of the "I Want It" button may change in the final product depending on how we get the data from WebServices (Item by Item or similar to our current method of selecting unique items in a second dialogue page). _Initially_ we will have one button per record which redirect to the cat's detail screen. Note: I have not encountered a way of doing it at other libraries which I feel fits well with our current needs/use case, so I have no examples.
 
+### Display Triggers
+
+When at least one item is:
+
+"holdable"
+
 ### Single Item Page
 
 In a single item page, the "I Want It" button should be at the top of the Availability section, perhaps top-right?
