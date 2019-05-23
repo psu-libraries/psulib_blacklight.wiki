@@ -487,6 +487,91 @@ When you expand the holdings/availability box in search results box, you see ite
 </LookupTitleInfoResponse>
 ```
 
+### Multiple Items/Volumes, 1 Checked Out Sample Data
+
+```
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<LookupTitleInfoResponse xmlns="http://schemas.sirsidynix.com/symws/standard">
+    <TitleInfo>
+        <titleID>4357963</titleID>
+        <TitleAvailabilityInfo>
+            <totalCopiesAvailable>4</totalCopiesAvailable>
+            <libraryWithAvailableCopies>Pattee Library and Paterno Library Stacks
+                (UP)</libraryWithAvailableCopies>
+            <totalResvCopiesAvailable>0</totalResvCopiesAvailable>
+            <locationOfFirstAvailableItem>PATTEE-1</locationOfFirstAvailableItem>
+            <holdable>true</holdable>
+            <bookable>false</bookable>
+        </TitleAvailabilityInfo>
+        <CallInfo>
+            <libraryID>UP-PAT</libraryID>
+            <classificationID>LC</classificationID>
+            <callNumber>DS110.B394E93 2006 v.1</callNumber>
+            <numberOfCopies>1</numberOfCopies>
+            <ItemInfo>
+                <itemID>000064123271</itemID>
+                <itemTypeID>BOOK</itemTypeID>
+                <currentLocationID>PATTEE-1</currentLocationID>
+                <homeLocationID>PATTEE-1</homeLocationID>
+                <chargeable>true</chargeable>
+                <fixedTimeBooking>false</fixedTimeBooking>
+            </ItemInfo>
+        </CallInfo>
+        <CallInfo>
+            <libraryID>UP-PAT</libraryID>
+            <classificationID>LC</classificationID>
+            <callNumber>DS110.B394E93 2006 v.2</callNumber>
+            <numberOfCopies>2</numberOfCopies>
+            <ItemInfo>
+                <itemID>000063748451</itemID>
+                <itemTypeID>BOOK</itemTypeID>
+                <currentLocationID>PATTEE-1</currentLocationID>
+                <homeLocationID>PATTEE-1</homeLocationID>
+                <chargeable>true</chargeable>
+                <fixedTimeBooking>false</fixedTimeBooking>
+            </ItemInfo>
+            <ItemInfo>
+                <itemID>000064123172</itemID>
+                <itemTypeID>BOOK</itemTypeID>
+                <currentLocationID>CHECKEDOUT</currentLocationID>
+                <homeLocationID>PATTEE-1</homeLocationID>
+                <dueDate>2019-08-13T00:00:00.953-04:00</dueDate>
+                <chargeable>false</chargeable>
+                <fixedTimeBooking>false</fixedTimeBooking>
+            </ItemInfo>
+        </CallInfo>
+        <CallInfo>
+            <libraryID>UP-PAT</libraryID>
+            <classificationID>LC</classificationID>
+            <callNumber>DS110.B394E93 2006 v.3</callNumber>
+            <numberOfCopies>1</numberOfCopies>
+            <ItemInfo>
+                <itemID>000077134455</itemID>
+                <itemTypeID>BOOK</itemTypeID>
+                <currentLocationID>PATTEE-1</currentLocationID>
+                <homeLocationID>PATTEE-1</homeLocationID>
+                <chargeable>true</chargeable>
+                <fixedTimeBooking>false</fixedTimeBooking>
+            </ItemInfo>
+        </CallInfo>
+        <CallInfo>
+            <libraryID>UP-PAT</libraryID>
+            <classificationID>LC</classificationID>
+            <callNumber>DS110.B394E93 v.4</callNumber>
+            <numberOfCopies>1</numberOfCopies>
+            <ItemInfo>
+                <itemID>000074612444</itemID>
+                <itemTypeID>BOOK</itemTypeID>
+                <currentLocationID>PATTEE-1</currentLocationID>
+                <homeLocationID>PATTEE-1</homeLocationID>
+                <chargeable>true</chargeable>
+                <fixedTimeBooking>false</fixedTimeBooking>
+            </ItemInfo>
+        </CallInfo>
+    </TitleInfo>
+</LookupTitleInfoResponse>
+```
+
 ### On Course Reserve and Regular Shelf Sample Data
 
 ```
