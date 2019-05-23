@@ -74,16 +74,15 @@ When you expand the holdings/availability box in search results box, you see ite
 - Group by libraries
 - For each library, display max 4 items, with either more or link to item page.
 - In each library, display item call # paired with availability status.
-  - If homeLocationIDs in a more than one location in a single library, break into separate parts? Make people click through?
-  - example: what if we have a copy in Paterno stacks + a copy in Paterno leisure reading?
+  - If homeLocationIDs in a more than one location in a single library, break into separate parts. example: a copy in Paterno stacks + a copy in Paterno leisure reading
 - Do we have a max number of libraries before we force viewing more? 
 
 ## Display on Single Item Holdings Page
 
 * Group by libraries
+* For each library, display max 4 items, with a view more link.
 * In each library, display item call # paired with availability status.
-  * If homeLocationIDs in a more than one location in a single library, break into separate parts? Make people click through? example: what if we have a copy in Paterno stacks + a copy in Paterno leisure reading?
-* Whether we still limit number of items per library and then force expansion may depend on where we're putting the holdings info. Sidebar? Below item?
+  * If homeLocationIDs in more than one location in a single library, break into separate parts. example: a copy in Paterno stacks + a copy in Paterno leisure reading
 
 ## Display of Online Items
 
