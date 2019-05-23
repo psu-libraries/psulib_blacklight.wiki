@@ -39,6 +39,8 @@
 all records will have one of these
 - Title
   - English display title IF there's a vernacular title
+- Primary author/creator (no label)
+  - currently `author_*_display_ssm` (person, corp, meeting)
 - Format
   - all records will have  
   - spelled out or indicated via icon
