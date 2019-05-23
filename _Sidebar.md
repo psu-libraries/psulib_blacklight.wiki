@@ -7,6 +7,7 @@
     *  [Holdings and Availability Display](https://github.com/psu-libraries/psulib_blacklight/wiki/Holdings-and-Availability-Display)
     *  [My Account](https://github.com/psu-libraries/psulib_blacklight/wiki/My-Account-Components)
     *  [Holds and ILL](https://github.com/psu-libraries/psulib_blacklight/wiki/Holds-and-ILL)
+    *  [Temporary Hold Button](https://github.com/psu-libraries/psulib_blacklight/wiki/Temporary-Hold-Button)
     *  [Requesting Items with Aeon](https://github.com/psu-libraries/psulib_blacklight/wiki/Requesting-Items-with-Aeon)
     *  [Course Reserves](https://github.com/psu-libraries/psulib_blacklight/wiki/Course-Reserves)
     *  [Schema.org Snippet](https://github.com/psu-libraries/psulib_blacklight/wiki/Including-Schema.org-Snippets-in-Single-Item-Code)
