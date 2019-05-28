@@ -58,7 +58,9 @@ Parent XML field: `ItemInfo` - minimum one occurrence? (bound-withs?)
 | `Being Acquired by the Library` | chargeable == true and homeLocationID == ON-ORDER |
 | `Available`| chargeable = true and homeLocationID != ON-ORDER |
 
-### homeLocationID as Location (do not display)
+### homeLocationID On-ORDER
+
+When an item is on order, both its homeLocationID and currentLocationID are ON-ORDER. We don't want to duplicate display text, so only display the Status. Do not display anything in the Location field since an item that's on order is not located anywhere.
 
 ### Displaying ILLEND
 
