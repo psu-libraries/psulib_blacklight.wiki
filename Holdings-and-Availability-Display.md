@@ -51,11 +51,16 @@ Parent XML field: `ItemInfo` - minimum one occurrence? (bound-withs?)
 
 | Status | Rule |
 | --- | --- |
-| `Checked Out`| chargeable = false and currentLocationID = CHECKEDOUT |
-| `Missing` | chargeable = false and currentLocationID = MISSING |
-| `Not Available` | chargeable = false and currentLocationID != CHECKEDOUT OR MISSING |
-| `Being Acquired by the Library` | chargeable = true and homeLocationID = ON-ORDER |
+| `Checked Out`| chargeable == false and currentLocationID == CHECKEDOUT |
+| `Missing` | chargeable == false and currentLocationID == MISSING |
+| `This copy unavailable, submit request via Interlibrary Loan` [linked to https://psu-illiad-oclc-org.ezaccess.libraries.psu.edu/illiad/upm/illiad.dll?Action=10&Form=30&isbn=$ISBN&title=$TITLE&aulast=$AUTHOR.&callno=$CALL&rfr_id=info%3Asid%2Fcat.libraries.psu.edu&date=%5B$PUBDATE%5D] | chargeable == false and currentLocationID == ILLEND |
+| `Not Available` | chargeable == false and currentLocationID != CHECKEDOUT OR MISSING OR ILLEND |
+| `Being Acquired by the Library` | chargeable == true and homeLocationID == ON-ORDER |
 | `Available`| chargeable = true and homeLocationID != ON-ORDER |
+
+### Displaying ILLEND
+
+When status is ILLEND, do not display the rest of the info (library location, etc.), just link.
 
 ## Display on Search Results Page
 * At bottom of each record, a large button to expand to `View Availability`. 
