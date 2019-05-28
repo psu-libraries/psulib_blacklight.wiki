@@ -27,9 +27,9 @@ links to:
 
 The _point_ of these is to:
 
-a. help people search in the right place if they're searching for the wrong thing (e.g. you want an article, try Google Scholar or Lionsearch)
-b. connect people whose results are poor with ILL services (EZBorrow, UBorrow, Worldcat->Illiad)
-c. help people find other copies of things we don't have (HathiTrust, Google Books)
+a. help people search in the right place if they're searching for the wrong thing (e.g. you want an article, try Google Scholar or Lionsearch)  
+b. connect people whose results are poor with ILL services (EZBorrow, UBorrow, Worldcat->Illiad)  
+c. help people find other copies of things we don't have (HathiTrust, Google Books)  
 
 ### Current Form
 
