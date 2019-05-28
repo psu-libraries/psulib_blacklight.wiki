@@ -10,7 +10,7 @@ Current list of identified sources:
 - batch loads of ETD records harvested via OAI-PMH, crosswalked in XSLT to MARC
 - MARCIVE load - Bibload of e-docs/GPO
 - batch loads of ebooks, most often adding new stuff, but sometimes deletions
-- batch bibloasd for acquisitions for print which are then reviewed by catalogers (similar to Connexion but different source)
+- batch bibload for acquisitions for print which are then reviewed by catalogers (similar to Connexion but different source)
 - batch loads of streaming video - Kanopy, Docuseek2, Alexander Street Press, media education foundation, etc. (most likely to have deletions)
 - periodic batch creation of MARC records for microfiche based on spreadsheets. Stub-type records.
 - on-the-fly records created to manage things in the moment
