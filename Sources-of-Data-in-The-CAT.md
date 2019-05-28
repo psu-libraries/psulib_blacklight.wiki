@@ -8,7 +8,7 @@ Current list of identified sources:
 - batch load of Serials Solutions monographs (iterative new/update/delete load)
 - batch loads of things to which only law has real access but which show up for everyone - these are all ebooks
 - batch loads of ETD records harvested via OAI-PMH, crosswalked in XSLT to MARC
-- MARCHIVE load - Bibload of e-docs/GPO
+- MARCIVE load - Bibload of e-docs/GPO
 - batch loads of ebooks, most often adding new stuff, but sometimes deletions
 - batch bibloasd for acquisitions for print which are then reviewed by catalogers (similar to Connexion but different source)
 - batch loads of streaming video - Kanopy, Docuseek2, Alexander Street Press, media education foundation, etc. (most likely to have deletions)
