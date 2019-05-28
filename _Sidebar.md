@@ -10,6 +10,7 @@
     *  [Temporary Hold Button](https://github.com/psu-libraries/psulib_blacklight/wiki/Temporary-Hold-Button)
     *  [Requesting Items with Aeon](https://github.com/psu-libraries/psulib_blacklight/wiki/Requesting-Items-with-Aeon)
     *  [Course Reserves](https://github.com/psu-libraries/psulib_blacklight/wiki/Course-Reserves)
+    *  [Contextual Links / Continue Your Search In](https://github.com/psu-libraries/psulib_blacklight/wiki/Contextual-Links-and-Continue-Your-Search-In)
     *  [Schema.org Snippet](https://github.com/psu-libraries/psulib_blacklight/wiki/Including-Schema.org-Snippets-in-Single-Item-Code)
 *  [Indexing and Display](Indexing-and-Display)
    *  [Sources of CAT data](Sources-of-Data-in-The-CAT)
