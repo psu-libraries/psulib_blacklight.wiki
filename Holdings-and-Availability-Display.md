@@ -58,6 +58,8 @@ Parent XML field: `ItemInfo` - minimum one occurrence? (bound-withs?)
 | `Being Acquired by the Library` | chargeable == true and homeLocationID == ON-ORDER |
 | `Available`| chargeable = true and homeLocationID != ON-ORDER |
 
+### homeLocationID as Location (do not display)
+
 ### Displaying ILLEND
 
 When status is ILLEND, do not display the rest of the info (library location, etc.), just link to ILLIAD as https://psu-illiad-oclc-org.ezaccess.libraries.psu.edu/illiad/upm/illiad.dll?Action=10&Form=30&isbn=$ISBN&title=$TITLE&aulast=$AUTHOR.&callno=$CALL&rfr_id=info%3Asid%2Fcat.libraries.psu.edu&date=%5B$PUBDATE%5D
