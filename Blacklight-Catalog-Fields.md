@@ -190,8 +190,6 @@ Also the fields in https://github.com/psu-libraries/psulib_traject/issues/23 |
   - score desc, pub date desc, title asc
 - year
   - pub date desc, title asc
-- author
-  - author asc, title asc
 - title
   - title asc, pub date desc
 
