@@ -198,10 +198,10 @@ Also the fields in https://github.com/psu-libraries/psulib_traject/issues/23 |
 
 Note: unsure about email subject line.
 
-- Title/author display - title_display_ssm
-- Latin Title/author display if exists - title_latin_display_ssm
-- Published - overall_imprint_display_ssm
-- Edition - edition_display_ssm
+- Title/author display
+- Latin Title/author display if exists
+- Published
+- Edition
 - Language
 - Format
 - Item page URL
