@@ -40,7 +40,9 @@ all records will have one of these
 - Title
   - English display title IF there's a vernacular title
 - Primary author/creator (no label)
-  - currently indexed as `author_*_display_ssm` (person, corp, meeting)
+  - Author
+  - Corporate Author
+  - Conference Author
 - Format
   - all records will have  
   - spelled out or indicated via icon
@@ -51,7 +53,6 @@ all records will have one of these
 - URL 
   - 856 to get copy online
 - Availability Display
-
 
 ## Single item view labels
 
@@ -193,13 +194,15 @@ Also the fields in https://github.com/psu-libraries/psulib_traject/issues/23 |
 - title
   - title asc, pub date desc
 
-
 ## Email/SMS Body
 
 Note: unsure about email subject line.
 
 - Title/author display
 - Latin Title/author display if exists
+- Author
+- Corporate Author
+- Conference Author
 - Published
 - Edition
 - Language
