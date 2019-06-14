@@ -46,6 +46,7 @@ Parent XML field: `ItemInfo` - minimum one occurrence? (bound-withs?)
 | homeLocationID | required | use to indicate where _in_ the library an item can be found | the ID of the region of the library in which it could be found assuming it's available, e.g. libraryID = UP-PAT and homeLocationID = PATERNO-4. |
 | currentLocationID | required | unsure | including CHECKEDOUT, etc. |
 | chargeable | required | use to display "Available" or "Not Available"? | values: true/false. Essentially whether a book is on hand or not. Reference books and others which require special handling are still chargeable->true. See example below for an item which is ON-ORDER but chargeable... |
+| itemTypeID | required | use to display an item type | [map exists in system](https://cat.libraries.psu.edu/uhtbin/Lists/item_types) |
 
 ## How to determine the status?
 
