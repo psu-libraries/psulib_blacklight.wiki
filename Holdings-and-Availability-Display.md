@@ -89,6 +89,8 @@ When you expand the holdings/availability box in search results box, you see ite
 
 ## Display on Single Item Holdings Page
 
+Label: Availability
+
 * Group by libraries
 * For each library, display max 4 items, with a view more link.
 * In each library, display item call # paired with availability status.
