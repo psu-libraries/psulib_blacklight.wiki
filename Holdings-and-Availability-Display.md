@@ -83,7 +83,7 @@ When you expand the holdings/availability box in search results box, you see ite
 
 - Group by libraries
 - For each library, display max 4 items, with either more or link to item page.
-- In each library, display item call # paired with availability status.
+- In each library, display item call # paired with ItemTypeID and availability status.
   - If homeLocationIDs in a more than one location in a single library, break into separate parts. example: a copy in Paterno stacks + a copy in Paterno leisure reading
 - Do we have a max number of libraries before we force viewing more? 
 
@@ -93,7 +93,7 @@ Label: Availability
 
 * Group by libraries
 * For each library, display max 4 items, with a view more link.
-* In each library, display item call # paired with availability status.
+* In each library, display item call # paired with ItemTypeID and availability status.
   * If homeLocationIDs in more than one location in a single library, break into separate parts. example: a copy in Paterno stacks + a copy in Paterno leisure reading
 
 ## Display of Online Items
