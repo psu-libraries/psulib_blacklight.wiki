@@ -61,7 +61,7 @@ Parent XML field: `ItemInfo` - minimum one occurrence? (bound-withs?)
 
 ### Error Message when WebServices Not Available
 
-If WebServices cannot be reached, the following error message should be displayed instead of Availability: "We are experiencing technical difficulties. Please check back shortly for item availability or [ask a librarian](https://libraries.psu.edu/ask) for assistance." (this is the first draft of error message, review with team.)
+If WebServices cannot be reached, the following error message should be displayed instead of Availability: "Please check back shortly for item availability or [ask a librarian](https://libraries.psu.edu/ask) for assistance." (this is the first draft of error message, review with team.)
 
 ### homeLocationID On-ORDER
 
