@@ -34,7 +34,7 @@ Parent XML field: `CallInfo` - minimum one occurrence.
 | --- | --- | --- | --- |
 | libraryID | required | use to group into libraries | An ID code for the library in which the item(s) from this call number are held, including ONLINE. |
 | classificationID | required | we will not display this and at this time we won't act on it | describes the kind of classification used. Probably most important whether or not it's "LC" - Library of Congress or another system. |
-| callNumber | required | use to display call number | if online, Call Number is "Electronic resource" |
+| callNumber | required | use to display call number | if online, Call Number is "Electronic resource" (note - we will try to do other ways of displaying online and focus on links) |
 | numberOfCopies | required | unsure | an integer of the number of items in this call number record. |
 
 ### Item Info
@@ -43,33 +43,51 @@ Parent XML field: `ItemInfo` - minimum one occurrence? (bound-withs?)
 
 | field | expectation | anticipated trigger | description |
 | --- | --- | --- | --- |
-| homeLocationID | required | use to indicate where _in_ the library an item can be found | the ID of the region of the library in which it could be found assuming it's available, e.g. libraryID = UP-PAT and homeLocationID = PATERNO-4. |
-| currentLocationID | required | unsure | including CHECKEDOUT, etc. |
+| homeLocationID | required | use to group by where in the library it should be found | the ID of the region of the library in which it could be found assuming it's available, e.g. libraryID = UP-PAT and homeLocationID = PATERNO-4.  |
+| currentLocationID | required | Use to display where it currently is | including CHECKEDOUT, etc. |
 | chargeable | required | use to display "Available" or "Not Available"? | values: true/false. Essentially whether a book is on hand or not. Reference books and others which require special handling are still chargeable->true. See example below for an item which is ON-ORDER but chargeable... |
 | itemTypeID | required | use to display an item type | [map exists in system](https://cat.libraries.psu.edu/uhtbin/Lists/item_types) |
 
-## How to determine the status?
+## Display Fields
 
-| Status | Rule |
-| --- | --- |
-| `Checked Out`| chargeable == false and currentLocationID == CHECKEDOUT |
-| `Missing` | chargeable == false and currentLocationID == MISSING |
-| `This copy unavailable, submit request via Interlibrary Loan` | chargeable == false and currentLocationID == ILLEND |
-| `Not Available` | chargeable == false and currentLocationID != CHECKEDOUT OR MISSING OR ILLEND |
-| `Being Acquired by the Library` | chargeable == true and homeLocationID == ON-ORDER |
-| `Available`| chargeable = true and homeLocationID != ON-ORDER |
+Display the values from the following XPaths in the following fields:
+
+| Call Number | Material | Location |
+| --- | --- | --- |
+| `TitleInfo/CallInfo/callNumber` | `TitleInfo/CallInfo/ItemInfo/itemTypeID` | `TitleInfo/CallInfo/ItemInfo/currentLocationID` |
+
+### Copy unavailable, request via Interlibrary Loan
+
+If the currentLocationID of an individual item is in the group below, display message `Copy unavailable, request via Interlibrary Loan` and link to Illiad. e.g. https://psu-illiad-oclc-org.ezaccess.libraries.psu.edu/illiad/upm/illiad.dll?Action=10&Form=30&isbn=&title=Physical%20review.%20A%2C%20General%20physics&aulast=American%20Physical%20Society.&callno=QC1.P42%20v.1%20p.1-538%201970&rfr_id=info%3Asid%2Fcat.libraries.psu.edu&date=1970-1989.
+
+where variables are:
+
+isbn
+title
+primary author (person, corp, meeting)
+call number
+date - from 264|\1|c or 264|\4|c
+Having tested in the cat, unfortunately, it doesn't appear that passing on the call number does much use.
+
+```
+  "request_via_ill": {
+    "BINDERY": "This copy unavailable, submit request via Interlibrary Loan",
+    "BINDPRP-DN": "Dickinson School of Law, Carlisle - Material in Bindery Prep",
+    "DARCHIVE-P": "This copy unavailable, submit request via Interlibrary Loan",
+    "DEPTCHARGE": "Material has been checked out to a department",
+    "HARSHBARGR": "Interreligious Lib. 111 Pasquerilla Spiritual Ctr. Unavailable",
+    "ILL": "On loan to another library",
+    "ILLEND": "On loan to another library",
+    "LOST": "This copy unavailable, submit request via Interlibrary Loan",
+    "MISSING": "This copy unavailable, submit request via Interlibrary Loan",
+    "REPAIR": "Material being repaired",
+    "CANCELED": "Order Canceled; see order record for details."
+  }
+```
 
 ### Error Message when WebServices Not Available
 
 If WebServices cannot be reached, the following error message should be displayed instead of Availability: "Please check back shortly for item availability or [ask a librarian](https://libraries.psu.edu/ask) for assistance." (this is the first draft of error message, review with team.)
-
-### homeLocationID On-ORDER
-
-When an item is on order, both its homeLocationID and currentLocationID are ON-ORDER. We don't want to duplicate display text, so only display the Status. Do not display anything in the Location field since an item that's on order is not located anywhere.
-
-### Displaying ILLEND
-
-When status is ILLEND, do not display the rest of the info (library location, etc.), just link to ILLIAD as https://psu-illiad-oclc-org.ezaccess.libraries.psu.edu/illiad/upm/illiad.dll?Action=10&Form=30&isbn=$ISBN&title=$TITLE&aulast=$AUTHOR.&callno=$CALL&rfr_id=info%3Asid%2Fcat.libraries.psu.edu&date=%5B$PUBDATE%5D
 
 ## Display on Search Results Page
 * At bottom of each record, a large button to expand to `View Availability`. 
@@ -83,13 +101,12 @@ Examples: Stanford's & Temple's.
 
 ### Display Expanded Holdings on Search Results
 
-When you expand the holdings/availability box in search results box, you see items grouped by library: 
+When you expand the Availability box in search results box, you see items grouped by library: 
 
 - Group by libraries
 - For each library, display max 4 items, with either more or link to item page.
-- In each library, display item call # paired with ItemTypeID (mapped to display text) and availability status.
-  - If homeLocationIDs in a more than one location in a single library, break into separate parts. example: a copy in Paterno stacks + a copy in Paterno leisure reading
 - Do we have a max number of libraries before we force viewing more? 
+* If homeLocationIDs in more than one location in a single library, break into separate parts. example: a copy in Paterno stacks + a copy in Paterno leisure reading
 
 ## Display on Single Item Holdings Page
 
@@ -97,15 +114,13 @@ Label: Availability
 
 * Group by libraries
 * For each library, display max 4 items, with a view more link.
-* In each library, display item call # paired with ItemTypeID (mapped to display text) and availability status.
-  * If homeLocationIDs in more than one location in a single library, break into separate parts. example: a copy in Paterno stacks + a copy in Paterno leisure reading
+* If homeLocationIDs in more than one location in a single library, break into separate parts. example: a copy in Paterno stacks + a copy in Paterno leisure reading
 
 ## Display of Online Items
 
-* An Online indicator and the URL to the item should be displayed above the Availability toggle on the search results page (e.g. https://searchworks.stanford.edu/catalog?utf8=%E2%9C%93&f%5Baccess_facet%5D%5B%5D=Online&search_field=search_title&q=+Andrews%27+Diseases+of+the+skin+%3A+clinical+dermatology) and top of holdings on single item view. The online url is from the indexed `856` [URL fields](URL-Fields), not from the availability response.
+* An Online indicator and the URL to the item should be displayed above the Availability toggle on the search results page (e.g. https://searchworks.stanford.edu/catalog?utf8=%E2%9C%93&f%5Baccess_facet%5D%5B%5D=Online&search_field=search_title&q=+Andrews%27+Diseases+of+the+skin+%3A+clinical+dermatology) and just above holdings on single item view. The online url is from the indexed `856` [URL fields](URL-Fields), not from the availability response.
 * If an item is **only** available online, do not display the Availability Toggle. (e.g. https://searchworks.stanford.edu/catalog?utf8=%E2%9C%93&f%5Baccess_facet%5D%5B%5D=Online&search_field=search_title&q=+Triennial+strategic+research+plan)
 * If an item has holdings both online and not online, then only display the availability for not online items in the availability section.
-
 
 ## Sample Data
 
