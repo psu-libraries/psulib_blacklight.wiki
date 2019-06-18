@@ -44,8 +44,8 @@ If there is a 264, there may be more than 1 of them. For the search results, we'
 
 We will need to split these up:
 
-- publication date (and/or range): 260c:264|*0|c
-- publisher name & place: 260ab:264|*0|ab
+- publication date (and/or range): `260c:264|*0|c`
+- publisher name & place: `260ab:264|*0|ab`
 
 ## Other Thoughts
 
