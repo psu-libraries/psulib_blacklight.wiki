@@ -88,7 +88,7 @@ Having tested in the cat, unfortunately, it doesn't appear that passing on the c
 
 ### Request Digitization of Archival Thesis
 
-We don't lend Archival Theses, so we include links which sends the user to a digitization request in Illiad or to request in Aeon where they can view it. (Note, we may want to start by implementing the Illiad links and then address Aeon when we get to Aeon work).
+We don't lend Archival Theses, so we include links which sends the user to a digitization request in Illiad or to request in Aeon to use the item in Special Collections. (Note, we may want to start by implementing the Illiad links and then address Aeon when we get to Aeon work).
 
 If currentLocationID of an individual item is:
 
