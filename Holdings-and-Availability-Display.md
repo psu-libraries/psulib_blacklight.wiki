@@ -86,6 +86,36 @@ Having tested in the cat, unfortunately, it doesn't appear that passing on the c
   }
 ```
 
+### Request Digitization of Archival Thesis
+
+We don't lend Archival Theses, so we include links which sends the user to a digitization request in Illiad or to request in Aeon where they can view it. (Note, we may want to start by implementing the Illiad links and then address Aeon when we get to Aeon work).
+
+If currentLocationID of an individual item is:
+
+`ARKTHESES` or `AH-X-TRANS`
+
+We want to generate the following links:
+
+- Request Scan - Penn State Users
+- Request Scan - Guest
+- View in Special Collections
+
+PSU User Link: https://psu-illiad-oclc-org.ezaccess.libraries.psu.edu/illiad/upm/illiad.dll/OpenURL?Action=10&Form=20&Genre=GenericRequestThesisDigitization&title=Ecology%20of%20the%20wild-trapped%20and%20transplanted%20ring-necked%20pheasant%20near%20Centre%20Hall%2C%20Pennsylvania&aulast=Myers%2C%20James%20E.&callno=Thesis%201968mMyers%2CJE&rfr_id=info%3Asid%2Ftest-cat.libraries.psu.edu&date=1968.
+
+Guest User Link: https://psu.illiad.oclc.org/illiad/upm/lending/lendinglogon.html
+
+Or "View in Special Collections" - https://aeon.libraries.psu.edu/Logon/?Action=10&Form=30&ReferenceNumber=123730&Genre=THESIS&ItemTitle=Ecology%20of%20the%20wild-trapped%20and%20transplanted%20ring-necked%20pheasant%20near%20Centre%20Hall%2C%20Pennsylvania&ItemAuthor=Myers%2C%20James%20E.&Location=Archival%20Thesis&SubLocation=&ItemNumber=000052322808&ItemEdition=&CallNumber=Thesis%201968mMyers%2CJE&ItemPublisher=%5Bpublisher%20not%20identified%5D%2C&ItemDate=1968.&ItemVolume=Thesis%201968mMyers%2CJE&ItemInfo1=
+
+Sample catkeys to test and view implementation in Sirsi Cat:
+
+- 123730
+- 67416
+- 112500
+- 112663
+- 112629
+
+(thanks, Maryam!)
+
 ### Error Message when WebServices Not Available
 
 If WebServices cannot be reached, the following error message should be displayed instead of Availability: "Please check back shortly for item availability or [ask a librarian](https://libraries.psu.edu/ask) for assistance." (this is the first draft of error message, review with team.)
