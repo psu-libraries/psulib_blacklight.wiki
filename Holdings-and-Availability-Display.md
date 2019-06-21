@@ -62,11 +62,15 @@ If the currentLocationID of an individual item is in the group below, display me
 
 where variables are:
 
-- isbn
 - title
-- primary author (person, corp, meeting)
-- call number
+- primary author (person/corporation/meeting)
+- isbn
 - date: from 264|\1|c or 264|\4|c
+- publisher/place
+- edition
+- OCLC no
+- call number
+- where did you find this item cited (we will want to send the new catalog URL)
 
 Having tested in the cat, unfortunately, it doesn't appear that passing on the call number does much use.
 
