@@ -4,6 +4,16 @@
 
 The following is an outline of the sections of the XML response from the CAT and the data you can expect. 
 
+### Title Info
+
+TitleInfo contains:
+
+| field | description | expectation | anticipated trigger | min/max occurrences |
+| --- | --- | --- | --- | --- |
+| titleID |  |  |  |  |
+| CallInfo |  |  |  |  |
+| numberOfBoundwithLinks |  |  |  |  |
+
 ### Title Availability Info
 
 This section will be used to trigger information about whether there are available copies and whether copies can be put on hold.
