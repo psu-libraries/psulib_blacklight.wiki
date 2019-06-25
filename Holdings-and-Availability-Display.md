@@ -13,6 +13,7 @@ TitleInfo contains:
 | titleID | the ID number of the title | always | {1,1} |
 | CallInfo | Contains info about the call number and the items in that location | always should have at least one if we have copies | {1,~} |
 | numberOfBoundwithLinks | provides an integer of how many linked bound-with items are involved. 0 if none. | always occurs *if* we include parameter `&includeBoundTogether=true` | {1,1} |
+| BoundwithLinkInfo | contains brief record info about things which are bound-with the titleid, including one entry for the title itself | if some/all items are bound with, then it will occur | {0,~} |
 
 ### Title Availability Info
 
@@ -57,6 +58,10 @@ Parent XML field: `ItemInfo` - minimum one occurrence? (bound-withs?)
 | currentLocationID | required | Use to display where it currently is | including CHECKEDOUT, etc. |
 | chargeable | required | Currently not using. | values: true/false. Essentially whether a book is on hand or not. Reference books and others which require special handling are still chargeable->true. See example below for an item which is ON-ORDER but chargeable... |
 | itemTypeID | required | use to display an item type | [map exists in system](https://cat.libraries.psu.edu/uhtbin/Lists/item_types) |
+
+### Bound With Info
+
+if `/numberOfBoundwithLinks` != 0, then we . We could also choose to check for `/BoundwithLinkInfo` exists.
 
 ## Display Fields
 
