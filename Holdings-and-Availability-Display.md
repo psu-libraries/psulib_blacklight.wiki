@@ -34,7 +34,7 @@ Parent XML field: `CallInfo` - minimum one occurrence.
 | --- | --- | --- | --- |
 | libraryID | required | use to group into libraries | An ID code for the library in which the item(s) from this call number are held, including ONLINE. |
 | classificationID | required | we will not display this and at this time we won't act on it | describes the kind of classification used. Probably most important whether or not it's "LC" - Library of Congress or another system. |
-| callNumber | required | use to display call number | if online, Call Number is "Electronic resource" (note - we will try to do other ways of displaying online and focus on links). Do not display Call Number when `currentLocationID` us `ILLEND` |
+| callNumber | required | use to display call number | if online, Call Number is "Electronic resource" (note - we will try to do other ways of displaying online and focus on links). |
 | numberOfCopies | required | unsure | an integer of the number of items in this call number record. |
 
 ### Item Info
@@ -58,17 +58,20 @@ Display the values from the following XPaths in the following fields:
 
 ### Copy unavailable, request via Interlibrary Loan
 
-If the currentLocationID of an individual item is in the group below, display message `Copy unavailable, request via Interlibrary Loan` and link to Illiad. e.g. https://psu-illiad-oclc-org.ezaccess.libraries.psu.edu/illiad/upm/illiad.dll?Action=10&Form=30&isbn=&title=Physical%20review.%20A%2C%20General%20physics&aulast=American%20Physical%20Society.&callno=QC1.P42%20v.1%20p.1-538%201970&rfr_id=info%3Asid%2Fcat.libraries.psu.edu&date=1970-1989.
+-  If the `currentLocationID` of an individual item is in the `request_via_ill` group below, display message `Copy unavailable, request via Interlibrary Loan` and link to Illiad.
+   e.g. https://psu-illiad-oclc-org.ezaccess.libraries.psu.edu/illiad/upm/illiad.dll?Action=10&Form=30&isbn=&title=Physical%20review.%20A%2C%20General%20physics&aulast=American%20Physical%20Society.&callno=QC1.P42%20v.1%20p.1-538%201970&rfr_id=info%3Asid%2Fcat.libraries.psu.edu&date=1970-1989.
 
-where variables are:
+   where variables are:
 
-- title
-- primary author (person/corporation/meeting)
-- isbn
-- date: from 264|\1|c or 264|\4|c
-- OCLC no
-- call number
-- where did you find this item cited (the new catalog URL)
+   - title
+   - primary author (person/corporation/meeting)
+   - isbn
+   - date: from 264|\1|c or 264|\4|c
+   - OCLC no
+   - call number
+   - where did you find this item cited (the new catalog URL)
+
+- Do not display Call Number when `currentLocationID` is `ILLEND`.
 
 ```
   "request_via_ill": {
