@@ -40,12 +40,13 @@ If there is a 264, there may be more than 1 of them. For the search results, we'
 * If 008 represents a date range, takes the midpoint of the range, only if range is smaller than estimate_tolerance, default 15 years.
 * Ignores dates below min_year (default 500) or above max_year (this year plus 6 years).
 
-## Publication Info for Illiad ans Aeon
+## Publication Info for Illiad and Aeon
 
 We will need to split these up:
 
-- publication date (and/or range): `260c:264|*0|c`
-- publisher name & place: `260ab:264|*0|ab`
+- publication date (and/or range): `260c:264|*1|c`
+- publisher name: `260b:264|*1|b`
+- publication place: `260a:264|*1|a`
 
 ## Other Thoughts
 
