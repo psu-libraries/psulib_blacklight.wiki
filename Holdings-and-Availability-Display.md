@@ -8,11 +8,11 @@ The following is an outline of the sections of the XML response from the CAT and
 
 TitleInfo contains:
 
-| field | description | expectation | anticipated trigger | min/max occurrences |
-| --- | --- | --- | --- | --- |
-| titleID |  |  |  |  |
-| CallInfo |  |  |  |  |
-| numberOfBoundwithLinks |  |  |  |  |
+| field | description | expectation | min/max occurrences |
+| --- | --- | --- | --- |
+| titleID | the ID number of the title | always | {1,1} |
+| CallInfo | Contains info about the call number and the items in that location | always should have at least one if we have copies | {1,~} |
+| numberOfBoundwithLinks | provides an integer of how many linked bound-with items are involved. 0 if none. | always occurs *if* we include parameter `&includeBoundTogether=true` | {1,1} |
 
 ### Title Availability Info
 
