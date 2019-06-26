@@ -129,8 +129,8 @@ Aeon mappings for Archival Theses:
 - Call Number: CallInfo/callNumber
 - ItemPublisher: publisher (260b:264|*1|b)
 - ItemDate: 260c:264|*1|c
-- ItemNumber == ItemInfo/itemID (which is the Barcode)
-- ItemInfo1 = restrictions_access_note_ssm (will mostly be blank)
+- ItemNumber: ItemInfo/itemID (which is the Barcode)
+- ItemInfo1: restrictions_access_note_ssm (will mostly be blank)
 
 (see [Publication Info for Illiad and Aeon](https://github.com/psu-libraries/psulib_blacklight/wiki/Publication-Info-Fields-Index-and-Display#publication-info-for-illiad-and-aeon) for specialized indexing)
 
