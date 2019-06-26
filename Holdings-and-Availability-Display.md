@@ -118,6 +118,22 @@ https://psu.illiad.oclc.org/illiad/upm/lending/lendinglogon.html
 - View in Special Collections  
 https://aeon.libraries.psu.edu/Logon/?Action=10&Form=30&ReferenceNumber=123730&Genre=THESIS&ItemTitle=Ecology%20of%20the%20wild-trapped%20and%20transplanted%20ring-necked%20pheasant%20near%20Centre%20Hall%2C%20Pennsylvania&ItemAuthor=Myers%2C%20James%20E.&Location=Archival%20Thesis&SubLocation=&ItemNumber=000052322808&ItemEdition=&CallNumber=Thesis%201968mMyers%2CJE&ItemPublisher=%5Bpublisher%20not%20identified%5D%2C&ItemDate=1968.&ItemVolume=Thesis%201968mMyers%2CJE&ItemInfo1=
 
+Aeon mappings for Archival Theses:
+
+- ReferenceNumber: catkey
+- Genre: If itemTypeID == ARCHIVES then Genre = ARCHIVES, else Genre = BOOK. For ArchivalTheses, this should always be BOOK.
+- ItemTitle: 245ab title
+- ItemAuthor: personal, corporate, or meeting author (1xx, not 7xx)
+- Location: currentLocationID mapped
+- ItemEdition: edition_display_ssm
+- Call Number: CallInfo/callNumber
+- ItemPublisher: publisher (260b:264|*1|b)
+- ItemDate: 260c:264|*1|c
+- ItemNumber == ItemInfo/itemID (which is the Barcode)
+- ItemInfo1 = restrictions_access_note_ssm (will mostly be blank)
+
+(see [Publication Info for Illiad and Aeon](https://github.com/psu-libraries/psulib_blacklight/wiki/Publication-Info-Fields-Index-and-Display#publication-info-for-illiad-and-aeon) for specialized indexing)
+
 ### Error Message when WebServices Not Available
 
 If WebServices cannot be reached, the following error message should be displayed instead of Availability: "Please check back shortly for item availability or [ask a librarian](https://libraries.psu.edu/ask) for assistance." (this is the first draft of error message, review with team.)
