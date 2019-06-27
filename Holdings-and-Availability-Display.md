@@ -79,7 +79,7 @@ Display the values from the following XPaths in the following fields:
 
    where variables are:
 
-   - title
+   - title (title_245ab_tsim)
    - primary author (person/corporation/meeting)
    - isbn
    - date: from 264|\1|c or 264|\4|c
@@ -122,7 +122,7 @@ Aeon mappings for Archival Theses:
 
 - ReferenceNumber: catkey
 - Genre: If itemTypeID == ARCHIVES then Genre = ARCHIVES, else Genre = BOOK. For ArchivalTheses, this should always be BOOK.
-- ItemTitle: 245ab title
+- ItemTitle: 245ab title (title_245ab_tsim)
 - ItemAuthor: personal, corporate, or meeting author (1xx, not 7xx)
 - Location: currentLocationID mapped
 - ItemEdition: edition_display_ssm
