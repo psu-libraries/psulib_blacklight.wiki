@@ -1,5 +1,7 @@
 # Holdings and Availability
 
+For Bound-Withs, see [Holdings and Availability for Bound-Withs](https://github.com/psu-libraries/psulib_blacklight/wiki/Holdings-and-Availability-for-Bound-Withs).
+
 ## Data Structure
 
 The following is an outline of the sections of the XML response from the CAT and the data you can expect. 
