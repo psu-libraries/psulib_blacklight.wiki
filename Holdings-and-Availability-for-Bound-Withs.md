@@ -36,6 +36,11 @@ All parent items will have the field `<linkedAsParent>true</linkedAsParent>` and
 
 In some cases, the record will be _for_ the parent item. `c1006984` is only a parent. `c2679972` is both a parent and a child. Therefore, a test must be added to avoid recursion. If the `BoundwithLinkInfo/linkedTitle/titleID` is the same as `TitleInfo/titleID`, then that particular linkedTitle should be skipped. If it is the only linkedTitle where linkedAsParent == true, then no more processing need be done. However, some may be both parents and children, e.g. `c2679972`.
 
+### Retrieving the Parent's Item Info
+
+For the second webservices call, we'll want to do a simple call to get the parent's item info. Example: https://cat.libraries.psu.edu:9443/symwsbc/rest/standard/lookupTitleInfo?clientID=BCPAC&itemID=000051903985&includeAvailabilityInfo=true&includeItemInfo=true
+
+note that this uses itemID and doesn't include bound togethers.
 ## Processing Logic Draft
 
 ```
@@ -58,7 +63,7 @@ Hypothetical result for c1006921:
 
 | Call Number | Material | Location |
 | --- | --- | --- |
-| HE 20.6209:14/31-14/34 bound in Decennial census data for selected health occupation : United States 1980 | {get from parent 1006984} | get from parent {1006984} |
+| HE 20.6209:14/31-14/34 bound in Decennial census data for selected health occupation : United States 1980 | get from parent, itemID = 000015871787 | get from parent, itemID = 000015871787 |
 
 
 ```
@@ -170,8 +175,8 @@ this is an example for where the only linkedAsParent = true item is the item we'
 | AP3.M33 | PERIODICAL | RARE-BOOK |
 | AP3.M33 | PERIODICAL | RARE-BOOK |
 | AP3.M33 no.1-45, n.s.no.1-45 1710-12 | MICROFORM | CATO-2 |
-| Microfilm E290 reel.1065 bound in The Hermit, or, A view of the world, by a person retir'd from it | {get from 571994} | {get from 571994} |
-| AN502.L66M63 bound in The moderator [microform] | {get from 56503} | {get from 56503} |
+| Microfilm E290 reel.1065 bound in The Hermit, or, A view of the world, by a person retir'd from it | get from parent, itemID = 000053560735 | get from parent, itemID = 000053560735 |
+| AN502.L66M63 bound in The moderator [microform] | get from parent, itemID = 000063670073 | get from parent, itemID = 000063670073 |
 
 
 ```
@@ -280,9 +285,9 @@ this is an example for where the only linkedAsParent = true item is the item we'
 | Call Number | Material | Location |
 | --- | --- | --- |
 | HE1031.R43 v.20 | BOOK | SPC-CATOII |
-| HE1031.R43 v.30 bound in Charter and by-laws of the Church of the Holy Trinity, Philadelphia | {get from 2729719} | {get from 2729719} |
-| HE1031.R43 v.39 bound in  Speech of Hon. John M. Read, at the regular quarterly meeting of the Joint Board of Directors of the United Delaware and Raritan Canal Company, Camden and Amboy Railroad and Transportation Company, and New Jersey Railroad and Transportation Company : held at Trenton on Thursday, April 20, 1871 | {get from 2682017} | {get from 2682017} |
-| HE1031.R43 v.45 bound in Report of the Western Penitentiary for the year | {get from 2574797} | {get from 2574797} |
+| HE1031.R43 v.30 bound in Charter and by-laws of the Church of the Holy Trinity, Philadelphia | get from parent, itemID = 000051942007 | get from parent, itemID = 000051942007 |
+| HE1031.R43 v.39 bound in  Speech of Hon. John M. Read, at the regular quarterly meeting of the Joint Board of Directors of the United Delaware and Raritan Canal Company, Camden and Amboy Railroad and Transportation Company, and New Jersey Railroad and Transportation Company : held at Trenton on Thursday, April 20, 1871 | get from parent, itemID = 000051976538 | get from parent, itemID = 000051976538 |
+| HE1031.R43 v.45 bound in Report of the Western Penitentiary for the year | get from parent, itemID = 000051976934 | get from parent, itemID = 000051976934 |
 
 note that one of the responses in this is its own parent response, which we disregard in the results above.
 
@@ -437,9 +442,9 @@ note that one of the responses in this is its own parent response, which we disr
 | HV1796.P3 136th 1967/68 | SERIAL | CATO-PARK |
 | HV1796.P3 137th 1968/69 | SERIAL | CATO-PARK |
 | HV1796.P3 138th 1969/70 | SERIAL | CATO-PARK |
-| HE1031.R43 v.20 bound in The charter, acts and supplements relating to the Philadelphia and Trenton Railroad Company | {get from 2679972} | {get from 2679972} |
-| HE1031.R43 v.50 bound in The federal judiciary : a Thanksgiving discourse | {get from 2794664} | {get from 2794664} |
-| HE1031.R43 v.59 bound in The Philadelphia and Erie Rail Road Company and the Pennsylvania Rail Road Company vs. the Catawissa Rail Road Company and the Western Central Rail Road Company of Pennsylvania, and the Atlantic and Great Western Railway Company of the States of Ohio, New York and Pennsylvania : Andrew Scott vs. the same | {get from 2751690} | {get from 2751690} |
+| HE1031.R43 v.20 bound in The charter, acts and supplements relating to the Philadelphia and Trenton Railroad Company | get from parent, itemID = 000051903985 | get from parent, itemID = 000051903985 |
+| HE1031.R43 v.50 bound in The federal judiciary : a Thanksgiving discourse | get from parent, itemID = 000051979331 | get from parent, itemID = 000051979331 |
+| HE1031.R43 v.59 bound in The Philadelphia and Erie Rail Road Company and the Pennsylvania Rail Road Company vs. the Catawissa Rail Road Company and the Western Central Rail Road Company of Pennsylvania, and the Atlantic and Great Western Railway Company of the States of Ohio, New York and Pennsylvania : Andrew Scott vs. the same | get from parent, itemID = 000051974961 | get from parent, itemID = 000051974961 |
 
 ```
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
