@@ -34,4 +34,5 @@ All parent items will have the field `<linkedAsParent>true</linkedAsParent>` and
 
 ### When the Record is _for_ the Parent
 
-In some cases, the record will be _for_ the parent item.
+In some cases, the record will be _for_ the parent item. `c1006984` is only a parent. `c2679972` is both a parent and a child. Therefore, a test must be added to avoid recursion. If the `BoundwithLinkInfo/linkedTitle/titleID` is the same as `TitleInfo/titleID`, then that particular linkedTitle should be skipped. If it is the only linkedTitle where linkedAsParent == true, then no more processing need be done. However, some may be both parents and children, e.g. `c2679972`.
+
