@@ -46,7 +46,7 @@ IF numberOfBoundwithLinks > 0
       store call number
       store libraryID
       retrieve make WebServices Call titleID
-      find ItemInfo WHERE BoundwithLinkInfo/itemID == TitleInfo/CallInfo/ItemInfo/itmnID
+      find ItemInfo WHERE BoundwithLinkInfo/itemID == TitleInfo/CallInfo/ItemInfo/itemID
       retrieve values for: itemTypeID, currentLocationID
       display holding/availability statement
   ELSE do not attempt to process bound-withs
