@@ -1,3 +1,5 @@
+We are not using this
+
 1.  Uncomment the below line from your Gemfile:
 
     `$ gem 'capistrano-rails', group: :development`
