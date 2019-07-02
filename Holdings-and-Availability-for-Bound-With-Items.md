@@ -42,8 +42,13 @@ In some cases, the record will be _for_ the parent item. `c1006984` is only a pa
 IF numberOfBoundwithLinks > 0
   THEN for each BoundwithLinkInfo
     IF linkedAsParent == true AND BoundwithLinkInfo/linkedTitle/titleID != TitleInfo/titleID
-      [match itemID]
-      
+      store/compile linkedTitle/title, linkedTitle/author, linkedTitle/yearOfPublication for displaying "bound in" statement.
+      store call number
+      store libraryID
+      retrieve make WebServices Call titleID
+      find ItemInfo WHERE BoundwithLinkInfo/ItemID == TitleInfo/CallInfo/ItemInfo/itenID
+      retrieve values for: itemTypeID, currentLocationID
+      display holding/availability statement
   ELSE do not attempt to process bound-withs
 
 ```
