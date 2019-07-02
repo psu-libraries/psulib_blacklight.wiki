@@ -36,3 +36,14 @@ All parent items will have the field `<linkedAsParent>true</linkedAsParent>` and
 
 In some cases, the record will be _for_ the parent item. `c1006984` is only a parent. `c2679972` is both a parent and a child. Therefore, a test must be added to avoid recursion. If the `BoundwithLinkInfo/linkedTitle/titleID` is the same as `TitleInfo/titleID`, then that particular linkedTitle should be skipped. If it is the only linkedTitle where linkedAsParent == true, then no more processing need be done. However, some may be both parents and children, e.g. `c2679972`.
 
+## Processing Logic Draft
+
+```
+IF numberOfBoundwithLinks > 0
+  THEN for each BoundwithLinkInfo
+    IF linkedAsParent == true AND BoundwithLinkInfo/linkedTitle/titleID != TitleInfo/titleID
+      [match itemID]
+      
+  ELSE do not attempt to process bound-withs
+
+```
