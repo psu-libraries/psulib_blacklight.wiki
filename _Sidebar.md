@@ -5,6 +5,7 @@
     *  [Browse Items By Library of Congress Call Number](https://github.com/psu-libraries/psulib_blacklight/wiki/Browse-Items-by-Library-of-Congress-Call-Number)
     *  [Nearby on Shelf](https://github.com/psu-libraries/psulib_blacklight/wiki/Nearby-on-Shelf)
     *  [Holdings and Availability Display](https://github.com/psu-libraries/psulib_blacklight/wiki/Holdings-and-Availability-Display)
+    *  [Holdings and Availability for Bound-Withs](https://github.com/psu-libraries/psulib_blacklight/wiki/Holdings-and-Availability-for-Bound-With-Items)
     *  [My Account](https://github.com/psu-libraries/psulib_blacklight/wiki/My-Account-Components)
     *  [Holds and ILL](https://github.com/psu-libraries/psulib_blacklight/wiki/Holds-and-ILL)
     *  [Temporary Hold Button](https://github.com/psu-libraries/psulib_blacklight/wiki/Temporary-Hold-Button)
