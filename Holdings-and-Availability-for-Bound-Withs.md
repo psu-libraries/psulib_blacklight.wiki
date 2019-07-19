@@ -3,7 +3,7 @@ In order to get Bound-With records, the parameter: `&includeBoundTogether=true` 
 * If there are no bound-withs, the response will simply end with: `<numberOfBoundwithLinks>0</numberOfBoundwithLinks>`
 * If there are bound-withs, the field will contain the number of parents to expect.
 
-The field should be tested to determine whether bound-withs need to be processed.
+`numberOfBoundwithLinks` should be tested to determine whether bound-withs need to be processed.
 
 ## Identifying Parent Items
 
@@ -34,28 +34,19 @@ All parent items will have the field `<linkedAsParent>true</linkedAsParent>` and
 
 ### When the Record is _for_ the Parent
 
-In some cases, the record will be _for_ the parent item. `c1006984` is only a parent. `c2679972` is both a parent and a child. Therefore, a test must be added to avoid recursion. If the `BoundwithLinkInfo/linkedTitle/titleID` is the same as `TitleInfo/titleID`, then that particular linkedTitle should be skipped. If it is the only linkedTitle where linkedAsParent == true, then no more processing need be done. However, some may be both parents and children, e.g. `c2679972`.
+In some cases, the record will be _for_ the parent item. `1006984` is only a parent. `2679972` is both a parent and a child. Therefore, a test must be added to avoid recursion: 
+
+-  If the `BoundwithLinkInfo/linkedTitle/titleID` is the same as `TitleInfo/titleID`, then that particular linkedTitle should be skipped. 
+-  If it is the only linkedTitle where linkedAsParent == true, then no more processing need be done. However, some may be both parents and children, e.g. `2679972`.
 
 ### Retrieving the Parent's Item Info
 
-For the second webservices call, we'll want to do a simple call to get the parent's item info. Example: https://cat.libraries.psu.edu:9443/symwsbc/rest/standard/lookupTitleInfo?clientID=BCPAC&itemID=000051903985&includeAvailabilityInfo=true&includeItemInfo=true
+To get the parent's item info, example: https://cat.libraries.psu.edu:9443/symwsbc/rest/standard/lookupTitleInfo?clientID=BCPAC&itemID=000051903985&includeAvailabilityInfo=true&includeItemInfo=true
 
-note that this uses itemID and doesn't include bound togethers.
-## Processing Logic Draft
+Note that this call uses itemID and doesn't include bound togethers.
 
-```
-IF numberOfBoundwithLinks > 0
-  THEN for each BoundwithLinkInfo
-    IF linkedAsParent == true AND BoundwithLinkInfo/linkedTitle/titleID != TitleInfo/titleID
-      store/compile linkedTitle/title, linkedTitle/author, linkedTitle/yearOfPublication for displaying "bound in" statement.
-      store call number
-      store libraryID
-      retrieve make WebServices Call titleID
-      find ItemInfo WHERE BoundwithLinkInfo/itemID == TitleInfo/CallInfo/ItemInfo/itemID
-      retrieve values for: itemTypeID, currentLocationID
-      display holding/availability statement
-  ELSE do not attempt to process bound-withs
-```
+-  Find ItemInfo WHERE `BoundwithLinkInfo/itemID == TitleInfo/CallInfo/ItemInfo/itemID`
+-  Retrieve values for: `itemTypeID`, `currentLocationID`
 
 ## Sample Data
 
