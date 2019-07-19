@@ -50,7 +50,7 @@ Note that this call uses itemID and doesn't include bound togethers.
 
 ## Sample Data
 
-Hypothetical result for c1006921:
+Hypothetical result for `1006921`:
 
 | Call Number | Material | Location |
 | --- | --- | --- |
@@ -100,7 +100,7 @@ Hypothetical result for c1006921:
 </LookupTitleInfoResponse>
 ```
 
-Parent c1006984:
+Parent `1006984`:
 
 | Call Number | Material | Location |
 | --- | --- | --- |
@@ -159,7 +159,7 @@ this is an example for where the only linkedAsParent = true item is the item we'
 </LookupTitleInfoResponse>
 ```
 
-53953 is both parent and child and has two parents:
+`53953` is both parent and child and has two parents:
 
 | Call Number | Material | Location |
 | --- | --- | --- |
@@ -271,7 +271,7 @@ this is an example for where the only linkedAsParent = true item is the item we'
 </LookupTitleInfoResponse>
 ```
 
-2679972 ( has 3 parents and one child: 79172 ) - see next response
+`2679972` ( has 3 parents and one child: 79172 ) - also see next response 
 
 | Call Number | Material | Location |
 | --- | --- | --- |
@@ -405,7 +405,7 @@ note that one of the responses in this is its own parent response, which we disr
 </LookupTitleInfoResponse>
 ```
 
-79172 ( also has 3 parents - one parent is 2679972 )
+`79172` ( also has 3 parents - one parent is 2679972 )
 
 | Call Number | Material | Location |
 | --- | --- | --- |
