@@ -106,7 +106,7 @@ Parent `1006984`:
 | --- | --- | --- |
 | HE 20.6209:14/31-14/34 | BOOK | DOC-US |
 
-this is an example for where the only linkedAsParent = true item is the item we're already talking about.
+this is an example for where the only `linkedAsParent = true` item is the item we're already talking about.
 
 ```
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
