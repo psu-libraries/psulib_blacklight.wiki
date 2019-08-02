@@ -136,6 +136,92 @@ https://aeon.libraries.psu.edu/Logon/?Action=10&Form=30&ReferenceNumber=123730&G
 
 (see [Publication Info for Illiad and Aeon](https://github.com/psu-libraries/psulib_blacklight/wiki/Publication-Info-Fields-Index-and-Display#publication-info-for-illiad-and-aeon) for specialized indexing)
 
+### Request Archival Materials Using Aeon
+
+Sample Aeon URL for archival materials: https://aeon.libraries.psu.edu/RemoteAuth/aeon.dll?Action=10&Form=30&ReferenceNumber=7296262&Genre=ARCHIVES&ItemTitle=Pennsylvania%20State%20University%2C%20Intercollegiate%20Athletics%2C%20Women%27s%20Ice%20Hockey%20records%2C%201998-2013&ItemAuthor=Pennsylvania%20State%20University.%20Intercollegiate%20Athletics.&Location=Special%20Collections%2C%20104%20Paterno&SubLocation=&ItemNumber=000074151295&ItemEdition=&CallNumber=8488%20box01%20GST%2FAK%2F2.01&ItemPublisher=&ItemDate=&ItemVolume=8488%20box01%20GST%2FAK%2F2.01&ItemInfo1=Unrestricted%20access.
+
+Hidden fields view:
+
+```
+<input type="hidden" name="AeonForm" value="GenericRequestManuscript">
+<input type="hidden" name="Username" value="rkt6@psu.edu">
+<input type="hidden" name="SessionID" value="F160407952U">
+<input type="hidden" name="TransactionLink" value="">
+<input type="hidden" name="ReferenceNumber" value="7296262">
+<input type="hidden" name="ItemNumber" value="000074151295">
+<input type="hidden" name="RequestType" value="Loan">
+<input type="hidden" name="DocumentType" value="Manuscript">
+<input type="hidden" name="SubLocation" value="">
+<input type="hidden" name="FormValidationOverride" value="AllRequests">
+<input type="hidden" name="SkipFieldLengthValidation" value="yes">
+```
+
+Sample Aeon URL for Journal stored in SCL (note Genre is Book): https://aeon.libraries.psu.edu/RemoteAuth/aeon.dll?Action=10&Form=30&ReferenceNumber=1290324&Genre=BOOK&ItemTitle=The%20American%20archivist&ItemAuthor=Society%20of%20American%20Archivists.&Location=Univ.%20Archives%2C%201st%20Floor%20Paterno&SubLocation=&ItemNumber=000074190393&ItemEdition=&CallNumber=CD3020.A45%20v.73%20no.2%202010&ItemPublisher=Society%20of%20American%20Archivists.&ItemDate=&ItemVolume=CD3020.A45%20v.73%20no.2%202010&ItemInfo1=
+
+Hidden fields view:
+
+```<input type="hidden" name="AeonForm" value="GenericRequestMonograph">
+<input type="hidden" name="Username" value="rkt6@psu.edu">
+<input type="hidden" name="SessionID" value="F160407952U">
+<input type="hidden" name="TransactionLink" value="">
+<input type="hidden" name="ReferenceNumber" value="1290324">
+<input type="hidden" name="ItemNumber" value="000072060179">
+<input type="hidden" name="ItemInfo1" value="">
+<input type="hidden" name="RequestType" value="Loan">
+<input type="hidden" name="DocumentType" value="Monograph">
+<input type="hidden" name="SkipFieldLengthValidation" value="yes">
+<input type="hidden" name="SubLocation" value="">```
+
+Sample Aeon URL for Rare Book: https://aeon.libraries.psu.edu/RemoteAuth/aeon.dll?Action=10&Form=30&ReferenceNumber=753201&Genre=BOOK&ItemTitle=A%20discourse%20delivered%20in%20the%20church%20in%20Brattle%20Street%2C%20in%20Boston%2C%20Tuesday%2C%20June%2011th%2C%201799%20%3A%20before%20the%20Humane%20Society%20of%20the%20Commonwealth%20of%20Massachusettts&ItemAuthor=Hurd%2C%20Isaac%2C%201756-1844.&Location=Rare%20Books%20%26amp%3B%20Mss%2C%201st%20Floor%20Paterno&SubLocation=&ItemNumber=000026920030&ItemEdition=&CallNumber=VK1300.H8H8&ItemPublisher=J.%20%26amp%3B%20T.%20Fleet%2C&ItemDate=1799.&ItemVolume=VK1300.H8H8&ItemInfo1=
+
+Hidden fields view:
+
+```
+<input type="hidden" name="AeonForm" value="GenericRequestMonograph">
+<input type="hidden" name="Username" value="rkt6@psu.edu">
+<input type="hidden" name="SessionID" value="F160407952U">
+<input type="hidden" name="TransactionLink" value="">
+<input type="hidden" name="ReferenceNumber" value="753201">
+<input type="hidden" name="ItemNumber" value="000026920030">
+<input type="hidden" name="ItemInfo1" value="">
+<input type="hidden" name="RequestType" value="Loan">
+<input type="hidden" name="DocumentType" value="Monograph">
+<input type="hidden" name="SkipFieldLengthValidation" value="yes">
+<input type="hidden" name="SubLocation" value="">
+```
+
+Sample Aeon URL for Rare Book "Stored Offsite": https://aeon.libraries.psu.edu/RemoteAuth/aeon.dll?Action=10&Form=30&ReferenceNumber=844994&Genre=BOOK&ItemTitle=Piety%20and%20arms%20%3A%20a%20sermon%2C%20preached%20at%20the%20request%20of%20the%20Ancient%20and%20honourable%20artillery%20company%2C%20in%20Boston%2C%20June%203%2C%201799%3B%20the%20anniversary%20of%20their%20election%20of%20officers&ItemAuthor=Emerson%2C%20William%2C%201769-1811.&Location=Stored%20offsite.%20Ask%20at%20Special%20Collections%2C%20104%20Paterno&SubLocation=&ItemNumber=000014540790&ItemEdition=&CallNumber=UA258.A42%201799&ItemPublisher=Printed%20by%20Manning%20%26amp%3B%20Loring%2C&ItemDate=1799.&ItemVolume=UA258.A42%201799&ItemInfo1=
+
+Hidden fields view:
+
+```
+<input type="hidden" name="AeonForm" value="GenericRequestMonograph">
+<input type="hidden" name="Username" value="rkt6@psu.edu">
+<input type="hidden" name="SessionID" value="F160407952U">
+<input type="hidden" name="TransactionLink" value="">
+<input type="hidden" name="ReferenceNumber" value="844994">
+<input type="hidden" name="ItemNumber" value="000014540790">
+<input type="hidden" name="ItemInfo1" value="">
+<input type="hidden" name="RequestType" value="Loan">
+<input type="hidden" name="DocumentType" value="Monograph">
+<input type="hidden" name="SkipFieldLengthValidation" value="yes">
+<input type="hidden" name="SubLocation" value="">
+```
+
+Field reference: 
+
+-     ReferenceNumber: catkey
+-     Genre: If itemTypeID == ARCHIVES then Genre = ARCHIVES, else Genre = BOOK.
+-     ItemTitle: 245ab title
+-     ItemAuthor: personal, corporate, or meeting author (1xx, not 7xx)
+-     Location: currentLocationID mapped
+-     ItemEdition: edition_display_ssm
+-     Call Number: CallInfo/callNumber
+-     ItemPublisher: publisher (260b:264|*1|b)
+-     ItemDate: 260c:264|*1|c
+-     ItemNumber: ItemInfo/itemID (which is the Barcode)
+-     ItemInfo1: restrictions_access_note_ssm
+
 ### Error Message when WebServices Not Available
 
 If WebServices cannot be reached, the following error message should be displayed instead of Availability: "Please check back shortly for item availability or [ask a librarian](https://libraries.psu.edu/ask) for assistance." (this is the first draft of error message, review with team.)
