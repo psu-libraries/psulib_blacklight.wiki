@@ -33,6 +33,7 @@
    *  [Access Facet](Access-Facet)
    *  [Call Numbers](Call-Number-Index-and-Display)
    *  [OCLC Number](OCLC-Number)
+   *  [Endowment Codes and Names](Endowment-Codes-and-Names)
 *  [Tests](#)
    *  [Acceptance Tests](Acceptance-Tests)
    *  [Regression Testing](Regression-Testing)
