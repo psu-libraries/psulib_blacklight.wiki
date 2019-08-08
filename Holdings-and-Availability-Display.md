@@ -222,6 +222,10 @@ Field reference:
 -     ItemNumber: ItemInfo/itemID (which is the Barcode)
 -     ItemInfo1: restrictions_access_note_ssm
 
+Trigger: If the item is in library `UP-SPECCOL`, add a link to "Request Material" to each item. (leave current location text too). e.g. https://cat.libraries.psu.edu/uhtbin/cgisirsi/x/0/0/57/5/0?searchdata1=22076422%7BCKEY%7D&searchfield1=GENERAL%5ESUBJECT%5EGENERAL%5E%5E&user_id=WEBSERVER 
+
+... if the item currentLocationID is `ARKTHESES` or `AH-X-TRANS`, keep current linking (note -- I don't know if these two have overlaps, it's possible there are no ARKTHESES or AH-X-TRANS in UP-SPECCOL?)
+
 ### Error Message when WebServices Not Available
 
 If WebServices cannot be reached, the following error message should be displayed instead of Availability: "Please check back shortly for item availability or [ask a librarian](https://libraries.psu.edu/ask) for assistance." (this is the first draft of error message, review with team.)
