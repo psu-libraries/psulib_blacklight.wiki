@@ -156,7 +156,7 @@ https://aeon.libraries.psu.edu/Logon/?Action=10&Form=30&ReferenceNumber=123730&G
 
 #### Sample Aeon URLs for archival materials
 * Sample Aeon URL for archival materials:  
-https://aeon.libraries.psu.edu/RemoteAuth/aeon.dll?Action=10&Form=30&ReferenceNumber=7296262&Genre=ARCHIVES&ItemTitle=Pennsylvania%20State%20University%2C%20Intercollegiate%20Athletics%2C%20Women%27s%20Ice%20Hockey%20records%2C%201998-2013&ItemAuthor=Pennsylvania%20State%20University.%20Intercollegiate%20Athletics.&Location=Special%20Collections%2C%20104%20Paterno&SubLocation=&ItemNumber=000074151295&ItemEdition=&CallNumber=8488%20box01%20GST%2FAK%2F2.01&ItemPublisher=&ItemDate=&ItemVolume=8488%20box01%20GST%2FAK%2F2.01&ItemInfo1=Unrestricted%20access.
+https://aeon.libraries.psu.edu/RemoteAuth/aeon.dll?Action=10&Form=30&ReferenceNumber=7296262&Genre=ARCHIVES&ItemTitle=Pennsylvania%20State%20University%2C%20Intercollegiate%20Athletics%2C%20Women%27s%20Ice%20Hockey%20records%2C%201998-2013&ItemAuthor=Pennsylvania%20State%20University.%20Intercollegiate%20Athletics.&Location=Special%20Collections%2C%20104%20Paterno&SubLocation=&ItemNumber=000074151295&ItemEdition=&CallNumber=8488%20box01%20GST%2FAK%2F2.01&ItemPublisher=&ItemDate=&ItemInfo1=Unrestricted%20access.
   * Hidden fields view:
   ```
   <input type="hidden" name="AeonForm" value="GenericRequestManuscript">
@@ -173,7 +173,7 @@ https://aeon.libraries.psu.edu/RemoteAuth/aeon.dll?Action=10&Form=30&ReferenceNu
   ```
 
 * Sample Aeon URL for Journal stored in SCL (note Genre is Book):  
-https://aeon.libraries.psu.edu/RemoteAuth/aeon.dll?Action=10&Form=30&ReferenceNumber=1290324&Genre=BOOK&ItemTitle=The%20American%20archivist&ItemAuthor=Society%20of%20American%20Archivists.&Location=Univ.%20Archives%2C%201st%20Floor%20Paterno&SubLocation=&ItemNumber=000074190393&ItemEdition=&CallNumber=CD3020.A45%20v.73%20no.2%202010&ItemPublisher=Society%20of%20American%20Archivists.&ItemDate=&ItemVolume=CD3020.A45%20v.73%20no.2%202010&ItemInfo1=
+https://aeon.libraries.psu.edu/RemoteAuth/aeon.dll?Action=10&Form=30&ReferenceNumber=1290324&Genre=BOOK&ItemTitle=The%20American%20archivist&ItemAuthor=Society%20of%20American%20Archivists.&Location=Univ.%20Archives%2C%201st%20Floor%20Paterno&SubLocation=&ItemNumber=000074190393&ItemEdition=&CallNumber=CD3020.A45%20v.73%20no.2%202010&ItemPublisher=Society%20of%20American%20Archivists.&ItemDate=&ItemInfo1=
   * Hidden fields view:
   ```
   <input type="hidden" name="AeonForm" value="GenericRequestMonograph">
@@ -190,7 +190,7 @@ https://aeon.libraries.psu.edu/RemoteAuth/aeon.dll?Action=10&Form=30&ReferenceNu
   ```
 
 * Sample Aeon URL for Rare Book:  
-https://aeon.libraries.psu.edu/RemoteAuth/aeon.dll?Action=10&Form=30&ReferenceNumber=753201&Genre=BOOK&ItemTitle=A%20discourse%20delivered%20in%20the%20church%20in%20Brattle%20Street%2C%20in%20Boston%2C%20Tuesday%2C%20June%2011th%2C%201799%20%3A%20before%20the%20Humane%20Society%20of%20the%20Commonwealth%20of%20Massachusettts&ItemAuthor=Hurd%2C%20Isaac%2C%201756-1844.&Location=Rare%20Books%20%26amp%3B%20Mss%2C%201st%20Floor%20Paterno&SubLocation=&ItemNumber=000026920030&ItemEdition=&CallNumber=VK1300.H8H8&ItemPublisher=J.%20%26amp%3B%20T.%20Fleet%2C&ItemDate=1799.&ItemVolume=VK1300.H8H8&ItemInfo1=
+https://aeon.libraries.psu.edu/RemoteAuth/aeon.dll?Action=10&Form=30&ReferenceNumber=753201&Genre=BOOK&ItemTitle=A%20discourse%20delivered%20in%20the%20church%20in%20Brattle%20Street%2C%20in%20Boston%2C%20Tuesday%2C%20June%2011th%2C%201799%20%3A%20before%20the%20Humane%20Society%20of%20the%20Commonwealth%20of%20Massachusettts&ItemAuthor=Hurd%2C%20Isaac%2C%201756-1844.&Location=Rare%20Books%20%26amp%3B%20Mss%2C%201st%20Floor%20Paterno&SubLocation=&ItemNumber=000026920030&ItemEdition=&CallNumber=VK1300.H8H8&ItemPublisher=J.%20%26amp%3B%20T.%20Fleet%2C&ItemDate=1799.&ItemInfo1=
   * Hidden fields view:
   ```
   <input type="hidden" name="AeonForm" value="GenericRequestMonograph">
@@ -207,7 +207,7 @@ https://aeon.libraries.psu.edu/RemoteAuth/aeon.dll?Action=10&Form=30&ReferenceNu
   ```
 
 * Sample Aeon URL for Rare Book "Stored Offsite":  
-https://aeon.libraries.psu.edu/RemoteAuth/aeon.dll?Action=10&Form=30&ReferenceNumber=844994&Genre=BOOK&ItemTitle=Piety%20and%20arms%20%3A%20a%20sermon%2C%20preached%20at%20the%20request%20of%20the%20Ancient%20and%20honourable%20artillery%20company%2C%20in%20Boston%2C%20June%203%2C%201799%3B%20the%20anniversary%20of%20their%20election%20of%20officers&ItemAuthor=Emerson%2C%20William%2C%201769-1811.&Location=Stored%20offsite.%20Ask%20at%20Special%20Collections%2C%20104%20Paterno&SubLocation=&ItemNumber=000014540790&ItemEdition=&CallNumber=UA258.A42%201799&ItemPublisher=Printed%20by%20Manning%20%26amp%3B%20Loring%2C&ItemDate=1799.&ItemVolume=UA258.A42%201799&ItemInfo1=
+https://aeon.libraries.psu.edu/RemoteAuth/aeon.dll?Action=10&Form=30&ReferenceNumber=844994&Genre=BOOK&ItemTitle=Piety%20and%20arms%20%3A%20a%20sermon%2C%20preached%20at%20the%20request%20of%20the%20Ancient%20and%20honourable%20artillery%20company%2C%20in%20Boston%2C%20June%203%2C%201799%3B%20the%20anniversary%20of%20their%20election%20of%20officers&ItemAuthor=Emerson%2C%20William%2C%201769-1811.&Location=Stored%20offsite.%20Ask%20at%20Special%20Collections%2C%20104%20Paterno&SubLocation=&ItemNumber=000014540790&ItemEdition=&CallNumber=UA258.A42%201799&ItemPublisher=Printed%20by%20Manning%20%26amp%3B%20Loring%2C&ItemDate=1799.&ItemInfo1=
   * Hidden fields view:
   ```
   <input type="hidden" name="AeonForm" value="GenericRequestMonograph">
