@@ -177,12 +177,12 @@ https://aeon.libraries.psu.edu/RemoteAuth/aeon.dll?Action=10&Form=30&ReferenceNu
   * Hidden fields view:
   ```
   <input type="hidden" name="AeonForm" value="GenericRequestMonograph">
-  <input type="hidden" name="Username" value="rkt6@psu.edu">
-  <input type="hidden" name="SessionID" value="F160407952U">
+  <input type="hidden" name="Username" value="bzk60@psu.edu">
+  <input type="hidden" name="SessionID" value="U191355892B">
   <input type="hidden" name="TransactionLink" value="">
   <input type="hidden" name="ReferenceNumber" value="1290324">
-  <input type="hidden" name="ItemNumber" value="000072060179">
-  <input type="hidden" name="ItemInfo1" value="">  
+  <input type="hidden" name="ItemNumber" value="000074190393">
+  <input type="hidden" name="ItemInfo1" value="">
   <input type="hidden" name="RequestType" value="Loan">
   <input type="hidden" name="DocumentType" value="Monograph">
   <input type="hidden" name="SkipFieldLengthValidation" value="yes">
