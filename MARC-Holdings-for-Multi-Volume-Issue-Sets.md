@@ -22,4 +22,10 @@ Each section _should_ start with an 852.
 
 ## Index and Grouping
 
+
+
+Note: Stanford puts these all in one big field with " -|- " separating each value. Blank if no value (e.g. `library code -|- location code -|-  -|- public note -|- dates`.
+
 ## Display
+
+Use library and location codes to pair the indexed fields with the
