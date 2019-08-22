@@ -39,6 +39,7 @@ Each section should be grouped with one 852 and the following 866/867/868 fields
 Gathering example records.
 
 868s in: 1199576
+all three in: 189479 (which is also very long)
 
 Note: Stanford puts these all in one big field with " -|- " separating each value. Blank if no value (e.g. `library code -|- location code -|-  -|- public note -|- dates`.
 
