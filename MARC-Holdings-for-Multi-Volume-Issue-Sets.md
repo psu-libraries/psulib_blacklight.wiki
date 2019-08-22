@@ -9,6 +9,15 @@ These fields have two foreseeable challenges:
 
 ## MARC Fields
 
+| MARC field | description | expected formatting | label | usage |
+| --- | --- | --- | --- | --- |
+|  |  |  |  |  |
+|  |  |  |  |  |
+|  |  |  |  |  |
+|  |  |  |  |  |
+|  |  |  |  |  |
+|  |  |  |  |  |
+
 ## Index and Grouping
 
 ## Display
