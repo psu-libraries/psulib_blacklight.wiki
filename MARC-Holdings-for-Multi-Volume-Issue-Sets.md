@@ -22,10 +22,28 @@ Each section _should_ start with an 852.
 
 ## Index and Grouping
 
+Each section should be grouped with one 852 and the following 866/867/868 fields. Encountering another 852 field should restart the grouping. Encountering something other than 86* should stop the process. So we might get the following groupings:
 
+```
+852
+866
+852
+869
+852
+866
+852
+867
+868
+```
+
+Gathering example records.
 
 Note: Stanford puts these all in one big field with " -|- " separating each value. Blank if no value (e.g. `library code -|- location code -|-  -|- public note -|- dates`.
 
 ## Display
 
-Use library and location codes to pair the indexed fields with the
+Use library and location codes to pair the indexed fields with the holdings/availability display. Things we will need to check for:
+
+- do we have records where we get more than one grouping for a holdings entry or should we just expect at most one of these 852 sets per holdings/availability?
+- how do we set up field display in a way that isn't too expansive?
+- some data is wrong (e.g. 1220805 - see classic cat). How can we check this for updating/improvement?
