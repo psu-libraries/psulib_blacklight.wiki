@@ -15,7 +15,7 @@ Each section _should_ start with an 852.
 | --- | --- | --- | --- | --- |
 | 852b | library code | uses library code | none | should exist on every record with this data |
 | 852c | location code | uses location codes | none | should exist on every record with this data |
-| 852hi | the two parts of the call number. Join subfields (space-separated). | call number | Call no. | should exist on every record with this data |
+| 852hi | the two parts of the call number. Join subfields (space-separated). | call number (possibly brief note on call number, but it's all basically text) | Call no. | should exist on every record with this data |
 | 866az | data about core materials. Join subfields (space-separated). | free text | ? | will exist on most records |
 | 867az | data about supplements. Join subfields (space-separated). | free text | ? | will only exist if supplements being described |
 | 868az | data about indexes. Join subfields (space-separated). | free text | ? | will only exist if indexes being described |
