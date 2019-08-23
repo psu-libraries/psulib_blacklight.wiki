@@ -55,7 +55,7 @@ Hidden fields view:
   ```
 
 Sample Aeon URL for Journal stored in SCL (note Genre is Book):  
-https://aeon.libraries.psu.edu/RemoteAuth/aeon.dll?Action=10&Form=20&value=GenericRequestMonograph&ReferenceNumber=1290324&Genre=BOOK&ItemTitle=The%20American%20archivist&ItemAuthor=Society%20of%20American%20Archivists.&Location=Univ.%20Archives%2C%201st%20Floor%20Paterno&SubLocation=&ItemNumber=000074190393&ItemEdition=&CallNumber=CD3020.A45%20v.73%20no.2%202010&ItemPublisher=Society%20of%20American%20Archivists.&ItemDate=&ItemInfo1=
+https://aeon.libraries.psu.edu/RemoteAuth/aeon.dll?Action=10&Form=20&value=GenericRequestMonograph&ReferenceNumber=1290324&Genre=BOOK&ItemTitle=The%20American%20archivist&ItemAuthor=&Location=Univ.%20Archives%2C%201st%20Floor%20Paterno&SubLocation=&ItemNumber=000074190393&ItemEdition=&CallNumber=CD3020.A45%20v.73%20no.2%202010&ItemPublisher=Society%20of%20American%20Archivists.&ItemDate=&ItemInfo1=
 
 Hidden fields view:
   ```
