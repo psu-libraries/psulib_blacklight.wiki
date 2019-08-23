@@ -118,7 +118,7 @@ https://psu-illiad-oclc-org.ezaccess.libraries.psu.edu/illiad/upm/illiad.dll/Ope
 - Request Scan - Guest  
 https://psu.illiad.oclc.org/illiad/upm/lending/lendinglogon.html
 - View in Special Collections  
-https://aeon.libraries.psu.edu/Logon/?Action=10&Form=20&ReferenceNumber=123730&Genre=BOOK&ItemTitle=Ecology%20of%20the%20wild-trapped%20and%20transplanted%20ring-necked%20pheasant%20near%20Centre%20Hall%2C%20Pennsylvania&ItemAuthor=Myers%2C%20James%20E.&Location=Archival%20Thesis&SubLocation=&ItemNumber=000052322808&ItemEdition=&CallNumber=Thesis%201968mMyers%2CJE&ItemPublisher=%5Bpublisher%20not%20identified%5D%2C&ItemDate=1968.&ItemVolume=Thesis%201968mMyers%2CJE&ItemInfo1=
+https://aeon.libraries.psu.edu/Logon/?Action=10&Form=20&ReferenceNumber=123730&Value=GenericRequestMonograph&Genre=BOOK&ItemTitle=Ecology%20of%20the%20wild-trapped%20and%20transplanted%20ring-necked%20pheasant%20near%20Centre%20Hall%2C%20Pennsylvania&ItemAuthor=Myers%2C%20James%20E.&Location=Archival%20Thesis&SubLocation=&ItemNumber=000052322808&ItemEdition=&CallNumber=Thesis%201968mMyers%2CJE&ItemPublisher=%5Bpublisher%20not%20identified%5D%2C&ItemDate=1968.&ItemVolume=Thesis%201968mMyers%2CJE&ItemInfo1=
 
 #### Aeon mappings for Archival Theses:
 
