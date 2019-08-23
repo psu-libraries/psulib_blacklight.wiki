@@ -118,12 +118,12 @@ https://psu-illiad-oclc-org.ezaccess.libraries.psu.edu/illiad/upm/illiad.dll/Ope
 - Request Scan - Guest  
 https://psu.illiad.oclc.org/illiad/upm/lending/lendinglogon.html
 - View in Special Collections  
-https://aeon.libraries.psu.edu/Logon/?Action=10&Form=20&ReferenceNumber=123730&Value=GenericRequestMonograph&Genre=BOOK&ItemTitle=Ecology%20of%20the%20wild-trapped%20and%20transplanted%20ring-necked%20pheasant%20near%20Centre%20Hall%2C%20Pennsylvania&ItemAuthor=Myers%2C%20James%20E.&Location=Archival%20Thesis&SubLocation=&ItemNumber=000052322808&ItemEdition=&CallNumber=Thesis%201968mMyers%2CJE&ItemPublisher=%5Bpublisher%20not%20identified%5D%2C&ItemDate=1968.&ItemVolume=Thesis%201968mMyers%2CJE&ItemInfo1=
+https://aeon.libraries.psu.edu/Logon/?Action=10&Form=30&ReferenceNumber=123730&Genre=BOOK&ItemTitle=Ecology%20of%20the%20wild-trapped%20and%20transplanted%20ring-necked%20pheasant%20near%20Centre%20Hall%2C%20Pennsylvania&ItemAuthor=Myers%2C%20James%20E.&Location=Archival%20Thesis&SubLocation=&ItemNumber=000052322808&ItemEdition=&CallNumber=Thesis%201968mMyers%2CJE&ItemPublisher=%5Bpublisher%20not%20identified%5D%2C&ItemDate=1968.&ItemVolume=Thesis%201968mMyers%2CJE&ItemInfo1=
 
 #### Aeon mappings for Archival Theses:
 
 - ReferenceNumber: catkey
-- Genre: If itemTypeID == ARCHIVES then `Genre = ARCHIVES`, else `Genre = BOOK`. For ArchivalTheses, this should always be BOOK.
+- Genre: If itemTypeID == ARCHIVES then Genre = ARCHIVES, else Genre = BOOK.
 - ItemTitle: 245ab title (title_245ab_tsim)
 - ItemAuthor: personal, corporate, or meeting author (1xx, not 7xx)
 - Location: currentLocationID mapped
@@ -133,7 +133,6 @@ https://aeon.libraries.psu.edu/Logon/?Action=10&Form=20&ReferenceNumber=123730&V
 - ItemDate: 260c:264|*1|c
 - ItemNumber: ItemInfo/itemID (which is the Barcode)
 - ItemInfo1: restrictions_access_note_ssm (will mostly be blank)
-- Value: if itemTypeID == ARCHIVES then `Value=GenericRequestManuscript`, else `Value=GenericRequestMonograph`.
 
 (see [Publication Info for Illiad and Aeon](https://github.com/psu-libraries/psulib_blacklight/wiki/Publication-Info-Fields-Index-and-Display#publication-info-for-illiad-and-aeon) for specialized indexing)
 
@@ -144,7 +143,6 @@ https://aeon.libraries.psu.edu/Logon/?Action=10&Form=20&ReferenceNumber=123730&V
 
 #### Aeon mappings for Archival Materials:
 - ReferenceNumber: catkey
-- Genre: If itemTypeID == ARCHIVES then Genre = ARCHIVES, else Genre = BOOK.
 - ItemTitle: 245ab title
 - ItemAuthor: personal, corporate, or meeting author (1xx, not 7xx)
 - Location: currentLocationID mapped
@@ -154,7 +152,17 @@ https://aeon.libraries.psu.edu/Logon/?Action=10&Form=20&ReferenceNumber=123730&V
 - ItemDate: 260c:264|*1|c
 - ItemNumber: ItemInfo/itemID (which is the Barcode)
 - ItemInfo1: restrictions_access_note_ssm
-- Value: ?
+- Genre: see below
+- Value: see below
+
+Genre & Value logic:
+
+```If itemTypeID == ARCHIVES
+then
+    Genre = ARCHIVES && Value=GenericRequestManuscript
+else
+    Genre = BOOK && Value=GenericRequestMonograph
+```
 
 #### Sample Aeon URLs for archival materials
 * Sample Aeon URL for archival materials:  
