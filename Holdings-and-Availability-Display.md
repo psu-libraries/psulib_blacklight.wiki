@@ -109,7 +109,7 @@ Display the values from the following XPaths in the following fields:
 
 ### Request Digitization of Archival Thesis
 
-We don't lend Archival Theses, so we include links which sends the user to a digitization request in Illiad or to request in Aeon to use the item in Special Collections. (Note, we may want to start by implementing the Illiad links and then address Aeon when we get to Aeon work).
+We don't lend Archival Theses, so we include links which sends the user to a digitization request in Illiad or to request in Aeon to use the item in Special Collections. 
 
 If `currentLocationID` of an individual item is `ARKTHESES` or `AH-X-TRANS`, display the following links:
 
@@ -154,6 +154,7 @@ https://aeon.libraries.psu.edu/Logon/?Action=10&Form=30&ReferenceNumber=123730&G
 - ItemDate: 260c:264|*1|c
 - ItemNumber: ItemInfo/itemID (which is the Barcode)
 - ItemInfo1: restrictions_access_note_ssm
+- Value: ?
 
 #### Sample Aeon URLs for archival materials
 * Sample Aeon URL for archival materials:  
