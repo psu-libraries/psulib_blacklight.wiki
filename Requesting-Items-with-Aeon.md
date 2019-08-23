@@ -37,7 +37,7 @@ else
 ### Sample Aeon URLs for archival materials
 
 Sample Aeon URL for archival materials:  
-`https://aeon.libraries.psu.edu/RemoteAuth/aeon.dll?Action=10&Form=20&Value=GenericRequestManuscript&ReferenceNumber=7296262&Genre=ARCHIVES&ItemTitle=Pennsylvania%20State%20University%2C%20Intercollegiate%20Athletics%2C%20Women%27s%20Ice%20Hockey%20records%2C%201998-2013&ItemAuthor=Pennsylvania%20State%20University.%20Intercollegiate%20Athletics.&Location=Special%20Collections%2C%20104%20Paterno&SubLocation=&ItemNumber=000074151295&ItemEdition=&CallNumber=8488%20box01%20GST%2FAK%2F2.01&ItemPublisher=&ItemDate=&ItemInfo1=Unrestricted%20access.`
+https://aeon.libraries.psu.edu/RemoteAuth/aeon.dll?Action=10&Form=20&Value=GenericRequestManuscript&ReferenceNumber=7296262&Genre=ARCHIVES&ItemTitle=Pennsylvania%20State%20University%2C%20Intercollegiate%20Athletics%2C%20Women%27s%20Ice%20Hockey%20records%2C%201998-2013&ItemAuthor=Pennsylvania%20State%20University.%20Intercollegiate%20Athletics.&Location=Special%20Collections%2C%20104%20Paterno&SubLocation=&ItemNumber=000074151295&ItemEdition=&CallNumber=8488%20box01%20GST%2FAK%2F2.01&ItemPublisher=&ItemDate=&ItemInfo1=Unrestricted%20access.
 
 Hidden fields view:
   ```
