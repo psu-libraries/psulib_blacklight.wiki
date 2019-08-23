@@ -39,7 +39,8 @@ Each section should be grouped with one 852 and the following 866/867/868 fields
 
 Gathering example records:
 
-- 866s in:
+- 852s (in all of the below)
+- simple 866s in: 20270157, 20025307, 2155687, 2042113
 - 868s in: 1199576, 127466, 821732, 1199576
 - 868, 867, *and* 868 in: 189479 (also very long fields)
 
