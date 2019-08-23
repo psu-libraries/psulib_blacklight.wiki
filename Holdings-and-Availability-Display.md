@@ -123,7 +123,7 @@ https://aeon.libraries.psu.edu/Logon/?Action=10&Form=30&ReferenceNumber=123730&G
 #### Aeon mappings for Archival Theses:
 
 - ReferenceNumber: catkey
-- Genre: If itemTypeID == ARCHIVES then Genre = ARCHIVES, else Genre = BOOK. For ArchivalTheses, this should always be BOOK.
+- Genre: If itemTypeID == ARCHIVES then `Genre = ARCHIVES`, else `Genre = BOOK`. For ArchivalTheses, this should always be BOOK.
 - ItemTitle: 245ab title (title_245ab_tsim)
 - ItemAuthor: personal, corporate, or meeting author (1xx, not 7xx)
 - Location: currentLocationID mapped
@@ -133,9 +133,7 @@ https://aeon.libraries.psu.edu/Logon/?Action=10&Form=30&ReferenceNumber=123730&G
 - ItemDate: 260c:264|*1|c
 - ItemNumber: ItemInfo/itemID (which is the Barcode)
 - ItemInfo1: restrictions_access_note_ssm (will mostly be blank)
-
-if itemTypeID == ARCHIVES then URL "Value" should be `Value=GenericRequestManuscript`, else it should be `Value=GenericRequestMonograph`.
-
+- Value: if itemTypeID == ARCHIVES then `Value=GenericRequestManuscript`, else `Value=GenericRequestMonograph`.
 
 (see [Publication Info for Illiad and Aeon](https://github.com/psu-libraries/psulib_blacklight/wiki/Publication-Info-Fields-Index-and-Display#publication-info-for-illiad-and-aeon) for specialized indexing)
 
