@@ -27,8 +27,8 @@ See the [holds and ILL page](https://github.com/psu-libraries/psulib_blacklight/
 
 Genre & Value logic:
 
-```If itemTypeID == ARCHIVES
-then
+```
+If itemTypeID == ARCHIVES
     Genre = ARCHIVES && Value=GenericRequestManuscript
 else
     Genre = BOOK && Value=GenericRequestMonograph
