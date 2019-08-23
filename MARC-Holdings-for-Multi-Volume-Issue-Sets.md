@@ -41,6 +41,7 @@ Gathering example records:
 
 - 852s (in all of the below)
 - simple 866s in: 20270157, 20025307, 2155687, 2042113
+- 867s: 1681275, 1979901, 1994409, 2004296, 2065914, 15417033, 15417373, 2701356 (boundwith), 2701384 (boundwith), 3276182 (boundwith)
 - 868s in: 1199576, 127466, 821732, 1199576
 - 868, 867, *and* 868 in: 189479 (also very long fields)
 
