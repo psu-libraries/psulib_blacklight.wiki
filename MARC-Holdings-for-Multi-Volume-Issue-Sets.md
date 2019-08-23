@@ -28,18 +28,20 @@ Each section should be grouped with one 852 and the following 866/867/868 fields
 852
 866
 852
-869
+868
 852
 866
 852
+866
 867
 868
 ```
 
-Gathering example records.
+Gathering example records:
 
-868s in: 1199576
-all three in: 189479 (which is also very long)
+- 866s in:
+- 868s in: 1199576, 127466, 821732, 1199576
+- 868, 867, *and* 868 in: 189479 (also very long fields)
 
 Note: Stanford puts these all in one big field with " -|- " separating each value. Blank if no value (e.g. `library code -|- location code -|-  -|- public note -|- dates`.
 
