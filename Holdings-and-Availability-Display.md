@@ -85,7 +85,6 @@ Display the values from the following XPaths in the following fields:
    - primary author (person/corporation/meeting)
    - isbn
    - date: from 264|\1|c or 264|\4|c
-   - OCLC no
    - call number
    - where did you find this item cited (the new catalog URL)
 
