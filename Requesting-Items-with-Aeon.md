@@ -24,7 +24,7 @@ See the [holds and ILL page](https://github.com/psu-libraries/psulib_blacklight/
 - ItemInfo1: restrictions_access_note_ssm
 - Genre: see below
 - Value: see below
-- **(new)** Sub-location: We will want to add the 799a field(s) if it exists. This would only be 799a, it may repeat. We can either index this in Traject or pull directly from WebServices using: https://cat.libraries.psu.edu:9443/symwsbc/rest/standard/lookupTitleInfo?clientID=BCPAC&titleID=107&includeAvailabilityInfo=true&includeItemInfo=true&includeBoundTogether=true&marcEntryID=799 (downside would be changing the webservices call to add that field and parse the resulting XML). Thanks, Maryam for the additional option!
+- **(new)** Sub-location: We will want to add the 799a field(s) if it exists. This would only be 799a, it may repeat. We can either index this in Traject or pull directly from WebServices using: https://cat.libraries.psu.edu:9443/symwsbc/rest/standard/lookupTitleInfo?clientID=BCPAC&titleID=107&includeAvailabilityInfo=true&includeItemInfo=true&includeBoundTogether=true&marcEntryID=799 (downside would be changing the webservices call to add that field and parse the resulting XML). Thanks, Maryam for the additional option! Updated the Rare Book sample below with it -- note, I put a `;` between repeating 799as.
 
 Genre & Value logic:
 
@@ -74,21 +74,21 @@ Hidden fields view:
   ```
 
 Sample Aeon URL for Rare Book:  
-https://aeon.libraries.psu.edu/RemoteAuth/aeon.dll?Action=10&Form=20&value=GenericRequestMonograph&ReferenceNumber=753201&Genre=BOOK&ItemTitle=A%20discourse%20delivered%20in%20the%20church%20in%20Brattle%20Street%2C%20in%20Boston%2C%20Tuesday%2C%20June%2011th%2C%201799%20%3A%20before%20the%20Humane%20Society%20of%20the%20Commonwealth%20of%20Massachusettts&ItemAuthor=Hurd%2C%20Isaac%2C%201756-1844.&Location=Rare%20Books%20%26amp%3B%20Mss%2C%201st%20Floor%20Paterno&SubLocation=&ItemNumber=000026920030&ItemEdition=&CallNumber=VK1300.H8H8&ItemPublisher=J.%20%26amp%3B%20T.%20Fleet%2C&ItemDate=1799.&ItemInfo1=
+https://aeon.libraries.psu.edu/RemoteAuth/aeon.dll?Action=10&Form=30&ReferenceNumber=107%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20&Genre=BOOK&Location=Rare%20Books%20%26%20Mss%2C%201st%20Floor%20Paterno%2C%20American%20Lit.%20Coll.&ItemNumber=000021534850%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20&CallNumber=AP2.O354%201870%2F71&ItemTitle=The%20Christmas%20locket&ItemAuthor=&ItemEdition=&ItemPublisher=Roberts%20brothers%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20&ItemPlace=Boston&ItemDate=1870-&SubLocation=Christmas%3B%20Nathaniel%20Hawthorne&ItemInfo1=
 
 Hidden fields view:
   ```
-  <input type="hidden" name="AeonForm" value="GenericRequestMonograph">
-  <input type="hidden" name="Username" value="rkt6@psu.edu">
-  <input type="hidden" name="SessionID" value="F160407952U">
-  <input type="hidden" name="TransactionLink" value="">
-  <input type="hidden" name="ReferenceNumber" value="753201">
-  <input type="hidden" name="ItemNumber" value="000026920030">
-  <input type="hidden" name="ItemInfo1" value="">
-  <input type="hidden" name="RequestType" value="Loan">
-  <input type="hidden" name="DocumentType" value="Monograph">
-  <input type="hidden" name="SkipFieldLengthValidation" value="yes">
-  <input type="hidden" name="SubLocation" value="">
+<input type="hidden" name="AeonForm" value="GenericRequestMonograph">
+<input type="hidden" name="Username" value="rkt6@psu.edu">
+<input type="hidden" name="SessionID" value="V104544412Q">
+<input type="hidden" name="TransactionLink" value="">
+<input type="hidden" name="ReferenceNumber" value="107">
+<input type="hidden" name="ItemNumber" value="000021534850">
+<input type="hidden" name="ItemInfo1" value="">
+<input type="hidden" name="RequestType" value="Loan">
+<input type="hidden" name="DocumentType" value="Monograph">
+<input type="hidden" name="SkipFieldLengthValidation" value="yes">
+<input type="hidden" name="SubLocation" value="Christmas; Nathaniel Hawthorne">
   ```
 
 Sample Aeon URL for Rare Book "Stored Offsite":  
