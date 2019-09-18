@@ -66,7 +66,7 @@ HERSHEY: College of Medicine (Hershey)
 LEHIGHVLY: Lehigh Valley
 MONTALTO: Mont Alto
 NEWKEN: New Kensington
-SCHUYLKILL: Shuylkill
+SCHUYLKILL: Schuylkill
 SHENANGO: Shenango
 UP-ANNEX: Annex
 UP-ARCHIT: Architecture & Landscape Architecture Library
