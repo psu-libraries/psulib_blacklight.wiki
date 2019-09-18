@@ -71,7 +71,7 @@ LEHIGHVLY: Lehigh Valley
 MONTALTO: Mont Alto
 NEWKEN: New Kensington
 ONLINE: Online
-SCHUYLKILL: Shuylkill
+SCHUYLKILL: Schuylkill
 SERIAL-SRV: 
 SHENANGO: Shenango
 UP-ANNEX: Annex
