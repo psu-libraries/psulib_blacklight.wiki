@@ -4,11 +4,25 @@ This will require integration with Symphony's Web Services and PSU's auth.
 
 These don't have to look/function exactly the same as current Cat account. Focus on reducing duplication and streamlining functions like renewing all. Data available through Web Services may restrict what we can offer.
 
+At the bottom of main summary page + each page, include links to our major policies pages:
+
+* 
+
+## Summary Page
+
+Numbers and links for:
+
+* items checked out
+* overdue items
+* holds (available for pickup and outstanding holds differentiated, possibly some color highlights)
+* fines (if exist)
+
 ## Checkouts/Renewals
 
 * View list of items checked out
 * Select and renew individual items (if renewals possible)
 * Renew all items checked out (if renewals possible, confirmation message should note what wasn't renewed)
+* If the person has fines, a link to the fines page.
 
 ## Holds Management
 
@@ -28,7 +42,7 @@ This may be a place where we retain the original form at first and eventually wo
 
 # Documenting Current My Account
 
-The *My Account* page allows users to view their checkouts, renew items, view and manage holds, and update their address in the system. In the current Cat, it does not engage at all with Illiad or Medianet but does display PALCI records since they have temporary records created in Sirsi Workflows. The account pages all include a message `** To ensure that your personal data is not seen by others, remember to close this window. **` along with a red Close button. (note, we don't need to include this)
+The *My Account* page allows users to view their checkouts, renew items, view and manage holds, and update their address in the system. In the current Cat, it does not engage at all with Illiad or Medianet but does display PALCI records since they have temporary records created in Sirsi Workflows. The account pages all include a message `** To ensure that your personal data is not seen by others, remember to close this window. **` along with a red Close button. (note, we don't need to include this, this is just documentation of what we have now)
 
 ## Account Summary
 
@@ -70,7 +84,7 @@ Two sections, "Ready for Pickup" and "Outstanding Holds"
 
 Ready for Pickup displays a table with the following fields:
 
-* Title (includes link to record)
+* Title Display (includes link to record)
 * Availability
 * Pickup at
 * Expires
@@ -89,8 +103,8 @@ Actions:
 * Expires
 * Status (e..g. Active)
 
-Selecting holds then has a complex process by which you can either tick a box to turn the Edit Select Holds button into a "Cancel Selected Holds" button _or_ you can change pickup location or not needed after date. Canceling holds includes dialog box to confirm.
+Selecting holds then has a complex process by which you can either tick a box to turn the Edit Select Holds button into a "Cancel Selected Holds" button _or_ you can change pickup location or not needed after date. Canceling holds includes dialog box to confirm. Note issue with word "Cancel" to close without changing as well as to actually cancel hold.
 
 ## Update Address
 
-When viewing this page, a link in the blue nav bar brings one to the Update Address page. This specifically updates one's patron record in Symphony.
+This brings on currently to a page written in -- was it C? -- anyway, we can choose to update that later on since it's v. different and not built into the cat.
