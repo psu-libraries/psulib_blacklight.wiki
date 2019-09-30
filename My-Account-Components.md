@@ -6,7 +6,7 @@ These don't have to look/function exactly the same as current Cat account. Focus
 
 ## Checkouts/Renewals
 
-* View list of items checked out (same data as above)
+* View list of items checked out
 * Select and renew individual items (if renewals possible)
 * Renew all items checked out (if renewals possible, confirmation message should note what wasn't renewed)
 
@@ -28,7 +28,7 @@ This may be a place where we retain the original form at first and eventually wo
 
 # Documenting Current My Account
 
-The *My Account* page allows users to view their checkouts, renew items, view and manage holds, and update their address in the system. In the current Cat, it does not engage at all with Illiad or Medianet but does display PALCI records since they have temporary records created in Sirsi Workflows. The account pages all include a message `** To ensure that your personal data is not seen by others, remember to close this window. **` along with a red Close button.
+The *My Account* page allows users to view their checkouts, renew items, view and manage holds, and update their address in the system. In the current Cat, it does not engage at all with Illiad or Medianet but does display PALCI records since they have temporary records created in Sirsi Workflows. The account pages all include a message `** To ensure that your personal data is not seen by others, remember to close this window. **` along with a red Close button. (note, we don't need to include this)
 
 ## Account Summary
 
@@ -38,6 +38,7 @@ Displays numbers for:
 * holds available for pickup (under subheading Holds)
 * outstanding holds (under subheading Holds)
 * overdue items
+* fines
 
 Displays any kind of message about the account, e.g. that I owed $3 for returning a recalled book late.
 
@@ -49,10 +50,10 @@ Displays summary of total items checked out at the top of the page. Displays num
 
 Displays a table of items checked out with the following data values:
 
-* Title/Author (includes link to the book's catalog record)
+* Title display field  (includes link to the book's catalog record )
 * Times renewed
 * Due (if recalled, original and new due dates + "Recalled" are displayed)
-* Status
+* Status (possibly add color highlights like Stanford?)
 * You owe
 
 Actions:
