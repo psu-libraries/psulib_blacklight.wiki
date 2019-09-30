@@ -6,7 +6,9 @@ These don't have to look/function exactly the same as current Cat account. Focus
 
 At the bottom of main summary page + each page, include links to our major policies pages:
 
-* 
+* [Borrowing privileges: information about loan periods, check out limits, and more](https://libraries.psu.edu/services/borrow-renew/borrowing-privileges)
+* [Questions about your library account?](https://libraries.psu.edu/services/borrow-renew)
+* [Information about library user privacy](https://libraries.psu.edu/services/about-lending-services/user-privacy)
 
 ## Summary Page
 
