@@ -22,9 +22,9 @@ See the [holds and ILL page](https://github.com/psu-libraries/psulib_blacklight/
 - ItemDate: 260c:264|*1|c
 - ItemNumber: ItemInfo/itemID (which is the Barcode)
 - ItemInfo1: restrictions_access_note_ssm
-- Genre: see below
-- Value: see below
-- **(new)** Sub-location: We will want to add the 799a field(s) if it exists. This would only be 799a, it may repeat. We can either index this in Traject or pull directly from WebServices using: https://cat.libraries.psu.edu:9443/symwsbc/rest/standard/lookupTitleInfo?clientID=BCPAC&titleID=107&includeAvailabilityInfo=true&includeItemInfo=true&includeBoundTogether=true&marcEntryID=799 (downside would be changing the webservices call to add that field and parse the resulting XML). Thanks, Maryam for the additional option! Updated the Rare Book sample below with it -- note, I put a `;` between repeating 799as.
+- Genre: See below
+- Value: See below
+- **(new)** Sub-location: 799a field if it exists, can be multivalued and joined with `; ` as seperator. See `Rare Book sample` below.
 
 Genre & Value logic:
 
