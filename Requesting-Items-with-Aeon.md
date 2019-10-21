@@ -24,7 +24,7 @@ See the [holds and ILL page](https://github.com/psu-libraries/psulib_blacklight/
 - ItemInfo1: restrictions_access_note_ssm
 - Genre: See below
 - Value: See below
-- **(new)** SubLocation: 799a field if it exists, can be multivalued and joined with `; ` as separator. See `Rare Book sample` below.
+- **(new)** SubLocation: 799a field if it exists, can be multivalued and joined with separator `; `. See `Rare Book sample` below.
 
 Genre & Value logic:
 
