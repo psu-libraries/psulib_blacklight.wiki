@@ -70,13 +70,40 @@ Neither will be displayed on single item page or search results page. The data w
 
 ## Updating Locations
 
-While Libraries will rarely change name and can be done manually, Locations are frequently added, retired, or change names -- both temporarily and permanently. A list of locations and associated labels is available here: https://cat.libraries.psu.edu/uhtbin/Lists/locations
+While Libraries will rarely change name and can be done manually, Locations are frequently added, retired, or change names -- both temporarily and permanently. A list of locations and associated labels is available here: https://cat.libraries.psu.edu/uhtbin/Lists/locations 
 
-When adding values to the controlled list of locations, the following tests should be run.
+Fields needed from this page are: Name, Shadow, and Description. There's no reason not to include Shadow. In doing manual updates, I've turned the scraped page into a CSV formatted as:
+
+```
+Name,Holdable,Shadow,Description
+ACAD-BLDG,Yes,No,"Submit request for annexed material"
+ACQ-ORD,No,Yes,"Acquisitions Services - Acquisitions Order Record"
+ACQREF-UP,No,No,"Acquisitions Services, 126 Paterno Library - Reference Coll."
+AEROSPACE,No,No,"Rare Books & Mss, 1st Floor Paterno, Aerospace Collection"
+...
+```
+
+When adding updating the current list of locations, the following tests should be run:
 
 ### Test for New Locations
 
+Use the following steps to add new locations as keys.
+
+1. Test all `Name` values against location keys, e.g. `ACAD-BLDG`.
+2. If a Name value is NOT in keys, test whether it is Shadow is yes or no.
+3. If `Shadow == No`, then add to the file as key-value `"Name": "Description"`
+
+Example:
+
+1. ATRIUM-DVD is not in current location keys.
+2. Test whether ATRIUM-DVD Shadow == No.
+3. Because Shadow == No, add `"ATRIUM-DVD": "Pattee - 1st Floor, Franklin Atrium, Leisure Viewing Col"`
+
+May need to test whether any breaking characters have been introduced. M-Dashes occasionally make it in and cause issues.
+
 ### Test for New Labels
+
+
 
 ## Libraries and Locations Translation maps
 
