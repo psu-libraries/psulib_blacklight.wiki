@@ -18,7 +18,10 @@
 * Search by library in Advanced Search
 
 ### Locations
-TBD, see appendix for first draft.
+
+`949l` - location code
+
+* search by location in Advanced search
 
 ## Libraries and Locations Facet
 
@@ -40,11 +43,21 @@ For facets, we will follow the model of IU Cat in breaking things apart by Campu
 ## Libraries and Locations Advanced Search
 Libraries (as one group, not subdivided) and Locations will be options on the Advanced Search page.
 
+Index locations using the label mapping currently stored in https://github.com/psu-libraries/psulib_blacklight/blob/2eec0480a497082d71cb6063049a08205fc3625b/app/javascript/psulib_blacklight/javascripts/libraries_locations.json#L1-L702 (n.b. line numbers may change). As with libraries, an item may be in multiple locations. Add controlled drop-down under Libraries on Advanced Search and allow multi-value search, again, as with libraries. Order alphabetically be label in advanced search (current practice, seems like the default anyway).
+
+When indexing locations for Advanced Search, exclude the following locations:
+
+[ACAD-BLDG, ANNEXPREP, ANNEX, AVAIL_SOON, AX-CATALOG, AX-CP-LP, BINDERY-DN, BINDERY-HY, BINDERY, BINDPRP-DN, BKFLOATEMP, CATALOGING, CATO2-DN, CATO-2MAPS, CATO-2, CATOFF-HY, CATO-PARK, CHECKEDOUT, DARCHIVE-P, DEPTCHARGE, DSLOFFCHRG, FILM-CTR, FILM-PSU, HC-GCS, HIGHACRES, HOLDS, ILL-BK, ILL-BR, ILLEND, ILL-HB, ILL-HY, ILL-SL, ILL-SV, ILL, ILL-UP, ILL-WB, ILL-WS, ILL-YK, IN-MARKING, INPROCESS, INTRANSIT, LAPTOP-GWY, LAPTOP-PO, LOST-FIX, MEDIA-PRES, MISSING, ONHOLD-AA, ONHOLD-AB, ONHOLD-AC, ONHOLD-BD, ONHOLD-BK, ONHOLD-BR, ONHOLD-DE, ONHOLD-DN, ONHOLD-DP, ONHOLD-DS, ONHOLD-EG, ONHOLD-EM, ONHOLD-FE, ONHOLD-GV, ONHOLD-HB, ONHOLD-HN, ONHOLD-HY, ONHOLD-LV, ONHOLD-MA, ONHOLD-MD, ONHOLD-MK, ONHOLD-MT, ONHOLD-NK, ONHOLD-PA, ONHOLD-PM, ONHOLD-PO, ONHOLD-SL, ONHOLD-SV, ONHOLD-WB, ONHOLD-WD, ONHOLD-WS, ONHOLD-YK, ONLINE-DSL, ONLINE, ON-ORDER, ORDERED, PALCI, PSUARC-GCS, RARE-GCS, REPAIR, RESHELVING, SCANGOVDOC, SCANNING, SMITH, SOFTWAREHN, SPC-ACAD, SPC-CATOII, SPC-CATOI, SPC-SCIPRK, SPC-SCISTO, STACKS-AA, STACKS-AB, STACKS-BD, STACKS-BK, STACKS-BR, STACKS-DE, STACKS-DS, STACKS-FE, STACKS-GV, STACKS-HB2, STACKS-HB3, STACKS-HN, STACKS-LV2, STACKS-LV, STACKS-MA1, STACKS-MA2, STACKS-MA, STACKS-MK, STACKS-NK, STACKS-SL, STACKS-SV, STACKS-WB, STACKS-WS, STACKS-YK, TRANSFER, UNKNOWN]
+
+This choice is intended to shorten the drop-down by removing the least useful options--non-descriptive and internal-use labels for the items. For example, it's impossible to distinguish between the different general stacks locations above. General stacks which include the library in their label (because that library does not participation in bookfloat) are not in the list above.
+
+Note: this is a first draft of exclusions and we may consider reinclusions upon request.
+
 ## Libraries and Locations Search
 Neither will be used for simple search. Faceting will allow users to narrow results.
 
 ## Libraries and Locations Display
-Neither will be displayed on single item page or search results page.
+Neither will be displayed on single item page or search results page. The data will be in the Holdings/Availability.
 
 ## Libraries and Locations Translation maps
 
@@ -168,6 +181,7 @@ ZREMOVED
 ```
 
 ## Appendix: Locations
+
 * Locations Mapping   
   `949l` - location code
 * Search by Location in Advanced Search  
