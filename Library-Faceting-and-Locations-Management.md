@@ -68,6 +68,16 @@ Neither will be used for simple search. Faceting will allow users to narrow resu
 ## Libraries and Locations Display
 Neither will be displayed on single item page or search results page. The data will be in the Holdings/Availability.
 
+## Updating Locations
+
+While Libraries will rarely change name and can be done manually, Locations are frequently added, retired, or change names -- both temporarily and permanently. A list of locations and associated labels is available here: https://cat.libraries.psu.edu/uhtbin/Lists/locations
+
+When adding values to the controlled list of locations, the following tests should be run.
+
+### Test for New Locations
+
+### Test for New Labels
+
 ## Libraries and Locations Translation maps
 
 All Libraries:
