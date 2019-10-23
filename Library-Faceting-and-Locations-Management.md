@@ -87,7 +87,7 @@ When adding updating the current list of locations, the following tests should b
 
 ### Test for New Locations
 
-Use the following steps to add new locations as keys.
+Use the following steps to add new locations as key/value.
 
 1. Test all `Name` values against location keys, e.g. `ACAD-BLDG`.
 2. If a Name value is NOT in keys, test whether it is Shadow is yes or no.
@@ -103,7 +103,12 @@ May need to test whether any breaking characters have been introduced. M-Dashes 
 
 ### Test for New Labels
 
+1. Test each key/value in locations (it should have all non-shadow, etc., locations we plan to use because of the add new locations performed above) and Name/Description pair to see if these have changed. NOTE: Because of weird spacing issues corrected in Blacklight, it is necessary to **strip spaces** in this comparison.
+2. Test whether current Blacklight map value is "Copy unavailable, request via Interlibrary Loan." Because the locations syntax is inconsistent on these and we standardized to the previous phrase, we don't want to automatically update changes.
+3. If the strip-space values are not a match AND it is not an ILL syntax issue, update value to match what's in Locations.
+4. Email list of updates performed for manual review?
 
+Note: I will need to get `DSLSIADISP` updated to remove the M-Dash. Right now I just don't update it when doing manual updates.
 
 ## Libraries and Locations Translation maps
 
