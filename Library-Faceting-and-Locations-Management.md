@@ -41,9 +41,16 @@ For facets, we will follow the model of IU Cat in breaking things apart by Campu
 - Penn State Law
 
 ## Libraries and Locations Advanced Search
+
+### Libraries Advanced Search
+
 Libraries (as one group, not subdivided) and Locations will be options on the Advanced Search page.
 
-Index locations using the label mapping currently stored in https://github.com/psu-libraries/psulib_blacklight/blob/2eec0480a497082d71cb6063049a08205fc3625b/app/javascript/psulib_blacklight/javascripts/libraries_locations.json#L1-L702 (n.b. line numbers may change). As with libraries, an item may be in multiple locations. Add controlled drop-down under Libraries on Advanced Search and allow multi-value search, again, as with libraries. Order alphabetically be label in advanced search (current practice, seems like the default anyway).
+### Locations Advanced Search
+
+* Index locations using the label mapping currently stored in https://github.com/psu-libraries/psulib_blacklight/blob/2eec0480a497082d71cb6063049a08205fc3625b/app/javascript/psulib_blacklight/javascripts/libraries_locations.json#L1-L702 (n.b. line numbers may change). As with libraries, an record may have items in multiple locations. Possibly move to YAML?
+* Add controlled drop-down under Libraries on Advanced Search and allow multi-value search, again, as with libraries.
+* Order alphabetically be label in advanced search (current practice, seems like the default anyway).
 
 When indexing locations for Advanced Search, exclude the following locations:
 
