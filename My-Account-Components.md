@@ -18,14 +18,14 @@ Numbers and links for:
 
 * items checked out
 * overdue items
-* holds (available for pickup and outstanding holds differentiated, possibly some color highlights)
-* fines (if exist)
+* holds (including # available)
+* alerts (Overdue, Fines, & Holds Available)
 
-## Checkouts/Renewals
+## Items Checked Out/Renewals
 
 * View list of items checked out
 * Select and renew individual items (if renewals possible)
-* Renew all items checked out (if renewals possible, confirmation message should note what wasn't renewed)
+* Renew all items checked out (if renewals possible, confirmation message should note what wasn't renewed / why if possible)
 * If the person has fines, a link to the fines page.
 
 ## Holds Management
@@ -33,8 +33,12 @@ Numbers and links for:
 * View holds which are currently available for pickup
 * Cancel holds which are currently available for pickup
 * View outstanding holds
-* Edit outstanding holds (pickup location & date no longer needed)
+* Edit outstanding holds (either or both: pickup location & date no longer needed)
 * Cancel outstanding holds
+
+## Placing Holds
+
+Performed in BlackCat interface.
 
 ## Update Address
 
@@ -44,7 +48,9 @@ Retain original form for now. Link from Account summary page. Document form's fu
 
 * Use Illiad data to add ILLs to list of items checked out, even if this requires linking back to Illiad to manage them.
 
-# Documenting Current My Account
+# Documenting CAT's My Account
+
+(This area contains information about My Account in The CAT as we learn more nuances of current features. It should be consulted for information about how things currently work. It should be updated as we learn more. It is not the place to address how a current feature should be changed.)
 
 The *My Account* page allows users to view their checkouts, renew items, view and manage holds, and update their address in the system. In the current Cat, it does not engage at all with Illiad or Medianet but does display PALCI records since they have temporary records created in Sirsi Workflows. The account pages all include a message `** To ensure that your personal data is not seen by others, remember to close this window. **` along with a red Close button. (note, we don't need to include this, this is just documentation of what we have now)
 
@@ -111,4 +117,4 @@ Selecting holds then has a complex process by which you can either tick a box to
 
 ## Update Address
 
-This brings on currently to a page written in -- was it C? -- anyway, we can choose to update that later on since it's v. different and not built into the cat.
+This brings on currently to a page written in -- was it C?
