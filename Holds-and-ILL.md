@@ -1,3 +1,21 @@
+# Replicating Hold Function
+
+Display for I Want It button should continue to follow current rules. Hold screen should do the following:
+
+* If single item (see below) allow user to select pickup location and date no longer wanted.
+* If multiple items (see below) allow user to select which items are wanted as well as pickup location & date no longer wanted.
+* Confirm details.
+* Allow user to return to whatever they were doing or otherwise stay in the same ecosystem.
+
+## Determining Single and Multiple Items
+
+* Example of many copies of single item: [Amish Quilt](https://catalog.libraries.psu.edu/catalog/483630)
+* Example of several copies of multiple-itme: [Alien Quadrilogy](https://catalog.libraries.psu.edu/catalog/2890523)
+
+# Long-Term Goal: No Recalls
+
+We should evaluate how difficult this would be to achieve and determine whether it should be done in the initial release or later on.
+
 If the item is holdable, display an "I Want It" button which uses logic defined during the "I Want It" conversations with Access Services to either:
 
 * Put a hold on available items
