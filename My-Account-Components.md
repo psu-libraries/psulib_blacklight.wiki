@@ -38,7 +38,7 @@ Numbers and links for:
 
 ## Update Address
 
-Retain original form for now. Link from Account summary page. Document form's functions and update as later improvement.
+Retain original form for now. Link from Account summary page. Document form's functions and update as later improvement. Note: because of security flaws, this should be done sooner rather than later after initial release.
 
 # Eventual Features
 
