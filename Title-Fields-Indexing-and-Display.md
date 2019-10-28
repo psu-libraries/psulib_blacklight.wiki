@@ -23,7 +23,7 @@ Some goals of title indexing:
 | 505t | formatted contents note title |
 | 740 | added entry - uncontrolled/alternate title | 
 | 76x-78x subfield `st` | linking entry fields - uniform title and title |
-| 790-799 | local added entry - personal name / corporate name / meeting name / uniform title |
+| 790-798 | local added entry - personal name / corporate name / meeting name / uniform title |
 
 ## Title Search
 - Main Title
@@ -99,7 +99,6 @@ Some goals of title indexing:
      796lktmnoprs
      797lktmnoprs
      798lktmnoprs
-     799alktmnoprs
      ```
      - In cases from `505t` trailing ` --` should be sliced  off.
 - Series Title   
