@@ -10,6 +10,8 @@ At the bottom of main summary page + each page, include links to our major polic
 * [Questions about your library account?](https://libraries.psu.edu/services/borrow-renew)
 * [Information about library user privacy](https://libraries.psu.edu/services/about-lending-services/user-privacy)
 
+Include persistent link to _Update Address_: https://cat.libraries.psu.edu/uhtbin/psu_change_address_form?password=xxxxx&user_id=xxxxx
+
 ## Summary Page
 
 Numbers and links for:
