@@ -36,7 +36,7 @@ Numbers and links for:
 
 ## Update Address
 
-This may be a place where we retain the original form at first and eventually work in a new way of working with the same form.
+Retain original form for now. Link from Account summary page. Document form's functions and update as later improvement.
 
 # Eventual Features
 
