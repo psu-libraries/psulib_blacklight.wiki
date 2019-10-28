@@ -38,7 +38,7 @@ Numbers and links for:
 
 ## Placing Holds
 
-Performed in BlackCat interface.
+Performed in BlackCat interface. See: [Holds documentation](https://github.com/psu-libraries/psulib_blacklight/wiki/Holds-and-ILL)
 
 ## Update Address
 
