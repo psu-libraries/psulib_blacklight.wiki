@@ -29,6 +29,12 @@ Note, this carries the search term from the most recent search, which is helpful
 
 ### Function: Request via ILL
 
+Title, something like "Borrow from other libraries" or something? Links to search in:
+
+- WorldCat (which has Illiad connection)
+- E-ZBorrow (Pennsylvania libraries)
+- UBorrow (Big Ten libraries)
+
 
 
 ### Tentative Display
