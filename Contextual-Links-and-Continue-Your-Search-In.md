@@ -35,13 +35,24 @@ Title, something like "Borrow from other libraries" or something? Links to searc
 - E-ZBorrow (Pennsylvania libraries)
 - UBorrow (Big Ten libraries)
 
+Where should we put this?
 
+- Search page sidebar?
+- Item view page
 
-### Tentative Display
+## Function: Search Digitized Books
 
-Right now, most people seem to only display them when you're on an item page. That doesn't do much for the point unless you have no items available or want to connect people with physical copies of e-resources (unfortunately, we can't just see if an item is only online and add ILL links if so because our print/online records are generally separate).
+[...]
 
-Can we use these to augment our error messages? Display if people have fewer than X results? No matches? Let's review the actual _point_ and consider the most meaningful way to make use of them.
+- HathiTrust
+- Google Books
+
+## Function: Search Scholarship
+
+[...]
+
+- Lionsearch
+- Google Scholar
 
 
 ## Contextual Links
