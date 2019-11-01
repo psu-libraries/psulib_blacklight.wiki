@@ -4,7 +4,7 @@ The Microforms library would like to provide digitization of microfilm/microfich
 
 Either:
 
-* Location is DOC-MICROS, MFICHE-NML, MFILM-NML, OPAQUE-NML
+* Location is MFICHE-NML, MFILM-NML, OPAQUE-NML
 
 Or:
 
