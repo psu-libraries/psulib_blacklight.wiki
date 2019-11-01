@@ -10,3 +10,11 @@ Or:
 
 * Library is UP-MICRO
 * AND format type is MICROFORM
+
+## Link Display
+
+Link should display under the Location field, similar to Aeon link. It should not substitute for Location.
+
+## Link Fields
+
+tbd once we have the Illiad form.
