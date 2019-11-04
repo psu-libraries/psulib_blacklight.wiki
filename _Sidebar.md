@@ -36,6 +36,7 @@
    *  [LCCN](LCCN)
    *  [Endowment Codes and Names](Endowment-Codes-and-Names)
 *  [My Account](https://github.com/psu-libraries/psulib_blacklight/wiki/My-Account-Components)
+   *  [Test Account Guidelines](Test-User-Types-for-My-Account)
 *  [Tests](#)
    *  [Acceptance Tests](Acceptance-Tests)
    *  [Regression Testing](Regression-Testing)
