@@ -6,7 +6,11 @@ Set of sample users for testing My Account situations and statuses. Developed fr
 |---|---|
 | UNDERGRAD | Undergraduate. |
 | GRAD | Doctoral student. |
-| FACULTY |  Faculty.|
+| FACULTY |  Faculty |
+| STAFF | Staff |
+| SCHOLAR | Visiting scholar, other short-term acct |
+| UNENROLLED | Graduated or left but still have account activity |
+| RETIREE | Retired |
 | COMMUNITYBORROWER | Community borrowers with limited privileges. |
 
 ## Problem Users
@@ -17,6 +21,7 @@ Basic users, each with a handful of problems or complex cases. Intended to test 
 |---|---|
 | PROBLEM-UNDERGRAD | Undergrad. Has lost assumed items, replacement & processing fines. Course Reserves checkout (short term loan).  |
 | PROBLEM-GRAD | Doctoral student. Blocked. Has a lost assumed item and replacement & processing fine and a Claims returned item. |
+| PROBLEM-UNENROLLED | Unenrolled but has two books still checked out, overdue |
 | PROBLEM-FACULTY |  Faculty.  Has a recalled item. |
 | PROBLEM-COMMUNITYBORROWER | No bills. Possibly one overdue book? |
 
@@ -28,10 +33,10 @@ Users to test a single account state.
 |---|---|
 | BARRED | User is Barred |
 | BLOCKED | User is Blocked |
-| EXPIRED | User is Expired |
 | NOTHING | User has no history |
-| ALLTHEBOOKS | User has over 750 charges |
-| 300BOOKS | User has over 300 charges |
+| ALLTHEBOOKS | User has over 450 and under 500 charges |
+| 500BOOKS | User has exactly 500 charges, max allowed for faculty/staff/retirees/grads |
 | 100BOOKS | User has over 100 charges |
+| 20BOOKS | User is undergrad with 20 books exactly |
 
 
