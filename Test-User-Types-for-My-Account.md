@@ -26,15 +26,12 @@ Users to test a single account state.
 
 | User Name | Notes |
 |---|---|
-|   |   |
-|   |   |
-|   |   |
-|   |   |
-|   |   |
-|   |   |
-|   |   |
-|   |   |
-|   |   |
-|   |   |
+| BARRED | User is Barred |
+| BLOCKED | User is Blocked |
+| EXPIRED | User is Expired |
+| NOTHING | User has no history |
+| ALLTHEBOOKS | User has over 750 charges |
+| 300BOOKS | User has over 300 charges |
+| 100BOOKS | User has over 100 charges |
 
 
