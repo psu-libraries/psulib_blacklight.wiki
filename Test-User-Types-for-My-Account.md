@@ -37,6 +37,7 @@ Users to test a single account state.
 | ALLTHEBOOKS | User has over 450 and under 500 charges |
 | 500BOOKS | User has exactly 500 charges, max allowed for faculty/staff/retirees/grads |
 | 100BOOKS | User has over 100 charges |
-| 20BOOKS | User is undergrad with 20 books exactly |
+| 200BOOKS | User is undergrad with 200 books exactly, max allowed for undergrads |
 
+See [Borrowing Policies](https://libraries.psu.edu/services/borrow-renew/borrowing-privileges) for more specifics.
 
