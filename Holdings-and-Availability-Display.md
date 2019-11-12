@@ -65,6 +65,21 @@ Parent XML field: `ItemInfo` - minimum one occurrence? (bound-withs?)
 
 See [sample course reserve data](https://github.com/psu-libraries/psulib_blacklight/wiki/Holdings-and-Availability-Display#on-course-reserve-and-regular-shelf-sample-data) for sample data including due date.
 
+Reserve rules and mappings:
+
+```
+RES-24HOUR: Reserve 24 hour loan
+RES-24HRTE: Reserve 24 hour loan, no renewals, tech overdue fee, 24hr grace
+RES-2HOUR: Reserve 2 hour loan
+RES-2HRRNW: Reserve 2 hour loan w/ 1 renewal
+RES-30MIN: Reserve 30 minute loan
+RES-4HOUR: Reserve 4 hour loan
+RES-5DAY: Reserve 5 day loan
+RES-6HOUR: Reserve 6 hour loan
+RES-7DAY: Reserve 7 day loan
+RES-OVERNT: Reserve overnight loan
+```
+
 ### Bound With Info
 
 if `/numberOfBoundwithLinks` != 0, then check each for bound with in each entry field and display info about it below. We could also choose to check for `/BoundwithLinkInfo` exists.
