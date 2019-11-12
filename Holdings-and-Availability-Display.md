@@ -60,11 +60,14 @@ Parent XML field: `ItemInfo` - minimum one occurrence? (bound-withs?)
 | currentLocationID | required | Use to display where it currently is | including CHECKEDOUT, etc. |
 | chargeable | required | Currently not using. | values: true/false. Essentially whether a book is on hand or not. Reference books and others which require special handling are still chargeable->true. See example below for an item which is ON-ORDER but chargeable... |
 | itemTypeID | required | use to display an item type | [map exists in system](https://cat.libraries.psu.edu/uhtbin/Lists/item_types) |
+| reserveCirculationRule | only if on course reserve | use to display information about the lending period for an item on course reserve | (add map) |
+| dueDate | only exists if item is checked out. only **use** if reserveCirculationRule exists | use to display when a checked out item on course reserve is expected back | formatted with - 2019-12-19T00:00:00.550-05:00 (this is apparently 12:22pm?) |
+
+See [sample course reserve data](https://github.com/psu-libraries/psulib_blacklight/wiki/Holdings-and-Availability-Display#on-course-reserve-and-regular-shelf-sample-data) for sample data including due date.
 
 ### Bound With Info
 
-if `/numberOfBoundwithLinks` != 0, then we . We could also choose to check for `/BoundwithLinkInfo` exists.
-
+if `/numberOfBoundwithLinks` != 0, then check each for bound with in each entry field and display info about it below. We could also choose to check for `/BoundwithLinkInfo` exists.
 
 ## Display Fields
 
