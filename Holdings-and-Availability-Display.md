@@ -546,6 +546,125 @@ Label: Availability
 </LookupTitleInfoResponse>
 ```
 
+### Course Reserve Sample Data
+
+```
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<LookupTitleInfoResponse xmlns="http://schemas.sirsidynix.com/symws/standard">
+    <TitleInfo>
+        <titleID>9131355</titleID>
+        <TitleAvailabilityInfo>
+            <totalCopiesAvailable>2</totalCopiesAvailable>
+            <libraryWithAvailableCopies>Penn State Erie</libraryWithAvailableCopies>
+            <libraryWithAvailableCopies>Penn State Wilkes-Barre</libraryWithAvailableCopies>
+            <totalResvCopiesAvailable>2</totalResvCopiesAvailable>
+            <libraryWithAvailableResvCopies>Penn State Abington</libraryWithAvailableResvCopies>
+            <libraryWithAvailableResvCopies>Penn State Brandywine</libraryWithAvailableResvCopies>
+            <locationOfFirstAvailableItem>STACKS-WS</locationOfFirstAvailableItem>
+            <holdable>true</holdable>
+            <bookable>false</bookable>
+        </TitleAvailabilityInfo>
+        <CallInfo>
+            <libraryID>ABINGTON</libraryID>
+            <classificationID>LC</classificationID>
+            <callNumber>GN346.S86 2012</callNumber>
+            <numberOfCopies>2</numberOfCopies>
+            <ItemInfo>
+                <itemID>000075221997</itemID>
+                <itemTypeID>BOOKFLOAT</itemTypeID>
+                <currentLocationID>MISSING</currentLocationID>
+                <homeLocationID>STACKS-AB</homeLocationID>
+                <chargeable>false</chargeable>
+                <fixedTimeBooking>false</fixedTimeBooking>
+                <staffNote>{GOBI}</staffNote>
+            </ItemInfo>
+            <ItemInfo>
+                <itemID>000080300380</itemID>
+                <itemTypeID>BOOKFLOAT</itemTypeID>
+                <currentLocationID>RESERVE-AB</currentLocationID>
+                <homeLocationID>STACKS-FE</homeLocationID>
+                <chargeable>true</chargeable>
+                <reserveCollectionID>RESERVE-AB</reserveCollectionID>
+                <reserveCirculationRule>RES-2HOUR</reserveCirculationRule>
+                <fixedTimeBooking>false</fixedTimeBooking>
+            </ItemInfo>
+        </CallInfo>
+        <CallInfo>
+            <libraryID>BEHREND</libraryID>
+            <classificationID>LC</classificationID>
+            <callNumber>GN346.S86 2012</callNumber>
+            <numberOfCopies>2</numberOfCopies>
+            <ItemInfo>
+                <itemID>000080334989</itemID>
+                <itemTypeID>BOOKFLOAT</itemTypeID>
+                <currentLocationID>CHECKEDOUT</currentLocationID>
+                <homeLocationID>STACKS-BD</homeLocationID>
+                <dueDate>2019-12-19T00:00:00.842-05:00</dueDate>
+                <chargeable>false</chargeable>
+                <fixedTimeBooking>false</fixedTimeBooking>
+            </ItemInfo>
+            <ItemInfo>
+                <itemID>000078113480</itemID>
+                <itemTypeID>BOOKFLOAT</itemTypeID>
+                <currentLocationID>STACKS-WS</currentLocationID>
+                <homeLocationID>STACKS-WS</homeLocationID>
+                <chargeable>true</chargeable>
+                <fixedTimeBooking>false</fixedTimeBooking>
+            </ItemInfo>
+        </CallInfo>
+        <CallInfo>
+            <libraryID>BRANDYWINE</libraryID>
+            <classificationID>LC</classificationID>
+            <callNumber>GN346.S86 2012</callNumber>
+            <numberOfCopies>1</numberOfCopies>
+            <ItemInfo>
+                <itemID>000078616066</itemID>
+                <itemTypeID>BOOK</itemTypeID>
+                <currentLocationID>RESERVE-WS</currentLocationID>
+                <homeLocationID>STACKS-DE</homeLocationID>
+                <chargeable>true</chargeable>
+                <reserveCollectionID>RESERVE-WS</reserveCollectionID>
+                <reserveCirculationRule>RES-2HOUR</reserveCirculationRule>
+                <fixedTimeBooking>false</fixedTimeBooking>
+            </ItemInfo>
+        </CallInfo>
+        <CallInfo>
+            <libraryID>WILKESBAR</libraryID>
+            <classificationID>LC</classificationID>
+            <callNumber>GN346.S86 2012</callNumber>
+            <numberOfCopies>1</numberOfCopies>
+            <ItemInfo>
+                <itemID>000078223486</itemID>
+                <itemTypeID>REF-ITEM</itemTypeID>
+                <currentLocationID>REFRES-WB</currentLocationID>
+                <homeLocationID>REFRES-WB</homeLocationID>
+                <chargeable>true</chargeable>
+                <fixedTimeBooking>false</fixedTimeBooking>
+            </ItemInfo>
+        </CallInfo>
+        <CallInfo>
+            <libraryID>UP-PAT</libraryID>
+            <classificationID>LC</classificationID>
+            <callNumber>GN346.S86 2012</callNumber>
+            <numberOfCopies>1</numberOfCopies>
+            <ItemInfo>
+                <itemID>000072646960</itemID>
+                <itemTypeID>BOOK</itemTypeID>
+                <currentLocationID>CHECKEDOUT</currentLocationID>
+                <homeLocationID>PATERNO-2</homeLocationID>
+                <dueDate>2019-11-12T12:22:00.842-05:00</dueDate>
+                <chargeable>false</chargeable>
+                <reserveCollectionID>RESERVE-PA</reserveCollectionID>
+                <reserveCirculationRule>RES-2HRRNW</reserveCirculationRule>
+                <fixedTimeBooking>false</fixedTimeBooking>
+                <staffNote>{GOBI}</staffNote>
+            </ItemInfo>
+        </CallInfo>
+        <numberOfBoundwithLinks>0</numberOfBoundwithLinks>
+    </TitleInfo>
+</LookupTitleInfoResponse>
+```
+
 ### Multiple Items/Volumes, 1 Checked Out Sample Data
 
 ```
