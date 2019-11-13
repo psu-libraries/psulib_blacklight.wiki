@@ -928,3 +928,209 @@ Label: Availability
       </ItemInfo>
   </CallInfo>
 ```
+
+## In Transit Info
+
+We've had a request from some circulation workers that we show what "In Transit" actually means. Right now, we just have the field currentLocationID = "INTRANSIT" which has no real content they can use.
+
+### Sample Data
+
+```<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<LookupTitleInfoResponse xmlns="http://schemas.sirsidynix.com/symws/standard">
+    <TitleInfo>
+        <titleID>28319046</titleID>
+        <TitleAvailabilityInfo>
+            <totalCopiesAvailable>23</totalCopiesAvailable>
+            <libraryWithAvailableCopies>Penn State Abington</libraryWithAvailableCopies>
+            <libraryWithAvailableCopies>Penn State Beaver</libraryWithAvailableCopies>
+            <libraryWithAvailableCopies>Penn State Erie</libraryWithAvailableCopies>
+            <libraryWithAvailableCopies>Penn State Berks</libraryWithAvailableCopies>
+            <libraryWithAvailableCopies>Penn State Fayette</libraryWithAvailableCopies>
+            <libraryWithAvailableCopies>Penn State Mont Alto</libraryWithAvailableCopies>
+            <libraryWithAvailableCopies>Penn State New Kensington</libraryWithAvailableCopies>
+            <libraryWithAvailableCopies>Penn State Schuylkill</libraryWithAvailableCopies>
+            <libraryWithAvailableCopies>Penn State Shenango</libraryWithAvailableCopies>
+            <libraryWithAvailableCopies>Penn State Scranton</libraryWithAvailableCopies>
+            <libraryWithAvailableCopies>Penn State York</libraryWithAvailableCopies>
+            <libraryWithAvailableCopies>Pattee Library and Paterno Library Stacks
+                (UP)</libraryWithAvailableCopies>
+            <totalResvCopiesAvailable>1</totalResvCopiesAvailable>
+            <libraryWithAvailableResvCopies>Penn State Greater
+                Allegheny</libraryWithAvailableResvCopies>
+            <locationOfFirstAvailableItem>ON-ORDER</locationOfFirstAvailableItem>
+            <holdable>true</holdable>
+            <bookable>false</bookable>
+        </TitleAvailabilityInfo>
+        <CallInfo>
+            <libraryID>ALTOONA</libraryID>
+            <classificationID>LC</classificationID>
+            <callNumber>BF76.7.P83 2020</callNumber>
+            <numberOfCopies>4</numberOfCopies>
+            <ItemInfo>
+                <itemID>000073580942</itemID>
+                <itemTypeID>BOOKFLOAT</itemTypeID>
+                <currentLocationID>INTRANSIT</currentLocationID>
+                <homeLocationID>STACKS-AA</homeLocationID>
+                <transitSourceLibraryID>UP-PAT</transitSourceLibraryID>
+                <transitDestinationLibraryID>ALTOONA</transitDestinationLibraryID>
+                <transitReason>LIBRARY</transitReason>
+                <transitDate>2019-11-13T11:29:00.041-05:00</transitDate>
+                <chargeable>true</chargeable>
+                <fixedTimeBooking>false</fixedTimeBooking>
+            </ItemInfo>
+            <ItemInfo>
+                <itemID>000073581123</itemID>
+                <itemTypeID>BOOKFLOAT</itemTypeID>
+                <currentLocationID>INTRANSIT</currentLocationID>
+                <homeLocationID>STACKS-AA</homeLocationID>
+                <transitSourceLibraryID>UP-PAT</transitSourceLibraryID>
+                <transitDestinationLibraryID>ALTOONA</transitDestinationLibraryID>
+                <transitReason>LIBRARY</transitReason>
+                <transitDate>2019-11-13T11:30:00.041-05:00</transitDate>
+                <chargeable>true</chargeable>
+                <fixedTimeBooking>false</fixedTimeBooking>
+            </ItemInfo>
+            <ItemInfo>
+                <itemID>000073581215</itemID>
+                <itemTypeID>BOOKFLOAT</itemTypeID>
+                <currentLocationID>INTRANSIT</currentLocationID>
+                <homeLocationID>STACKS-AA</homeLocationID>
+                <transitSourceLibraryID>UP-PAT</transitSourceLibraryID>
+                <transitDestinationLibraryID>ALTOONA</transitDestinationLibraryID>
+                <transitReason>LIBRARY</transitReason>
+                <transitDate>2019-11-13T11:31:00.041-05:00</transitDate>
+                <chargeable>true</chargeable>
+                <fixedTimeBooking>false</fixedTimeBooking>
+            </ItemInfo>
+            <ItemInfo>
+                <itemID>000073581604</itemID>
+                <itemTypeID>BOOKFLOAT</itemTypeID>
+                <currentLocationID>INTRANSIT</currentLocationID>
+                <homeLocationID>STACKS-AA</homeLocationID>
+                <transitSourceLibraryID>UP-PAT</transitSourceLibraryID>
+                <transitDestinationLibraryID>ALTOONA</transitDestinationLibraryID>
+                <transitReason>LIBRARY</transitReason>
+                <transitDate>2019-11-13T11:28:00.041-05:00</transitDate>
+                <chargeable>true</chargeable>
+                <fixedTimeBooking>false</fixedTimeBooking>
+            </ItemInfo>
+        </CallInfo>
+        <CallInfo>
+            <libraryID>HARRISBURG</libraryID>
+            <classificationID>LC</classificationID>
+            <callNumber>BF76.7.P83 2020</callNumber>
+            <numberOfCopies>7</numberOfCopies>
+            <ItemInfo>
+                <itemID>000081461493</itemID>
+                <itemTypeID>REF-ITEM</itemTypeID>
+                <currentLocationID>INTRANSIT</currentLocationID>
+                <homeLocationID>REF-HB</homeLocationID>
+                <transitSourceLibraryID>UP-PAT</transitSourceLibraryID>
+                <transitDestinationLibraryID>HARRISBURG</transitDestinationLibraryID>
+                <transitReason>LIBRARY</transitReason>
+                <transitDate>2019-11-13T10:11:00.041-05:00</transitDate>
+                <chargeable>true</chargeable>
+                <numberOfHolds>1</numberOfHolds>
+                <fixedTimeBooking>false</fixedTimeBooking>
+            </ItemInfo>
+            <ItemInfo>
+                <itemID>000081460618</itemID>
+                <itemTypeID>REF-ITEM</itemTypeID>
+                <currentLocationID>INTRANSIT</currentLocationID>
+                <homeLocationID>REF-HB</homeLocationID>
+                <transitSourceLibraryID>UP-PAT</transitSourceLibraryID>
+                <transitDestinationLibraryID>HARRISBURG</transitDestinationLibraryID>
+                <transitReason>LIBRARY</transitReason>
+                <transitDate>2019-11-13T10:13:00.041-05:00</transitDate>
+                <chargeable>true</chargeable>
+                <numberOfHolds>1</numberOfHolds>
+                <fixedTimeBooking>false</fixedTimeBooking>
+            </ItemInfo>
+            <ItemInfo>
+                <itemID>000081461509</itemID>
+                <itemTypeID>REF-ITEM</itemTypeID>
+                <currentLocationID>INTRANSIT</currentLocationID>
+                <homeLocationID>REF-HB</homeLocationID>
+                <transitSourceLibraryID>UP-PAT</transitSourceLibraryID>
+                <transitDestinationLibraryID>HARRISBURG</transitDestinationLibraryID>
+                <transitReason>LIBRARY</transitReason>
+                <transitDate>2019-11-13T10:14:00.041-05:00</transitDate>
+                <chargeable>true</chargeable>
+                <numberOfHolds>1</numberOfHolds>
+                <fixedTimeBooking>false</fixedTimeBooking>
+            </ItemInfo>
+            <ItemInfo>
+                <itemID>000081461516</itemID>
+                <itemTypeID>REF-ITEM</itemTypeID>
+                <currentLocationID>INTRANSIT</currentLocationID>
+                <homeLocationID>REF-HB</homeLocationID>
+                <transitSourceLibraryID>UP-PAT</transitSourceLibraryID>
+                <transitDestinationLibraryID>HARRISBURG</transitDestinationLibraryID>
+                <transitReason>LIBRARY</transitReason>
+                <transitDate>2019-11-13T10:15:00.041-05:00</transitDate>
+                <chargeable>true</chargeable>
+                <numberOfHolds>1</numberOfHolds>
+                <fixedTimeBooking>false</fixedTimeBooking>
+            </ItemInfo>
+            <ItemInfo>
+                <itemID>000081459445</itemID>
+                <itemTypeID>REF-ITEM</itemTypeID>
+                <currentLocationID>INTRANSIT</currentLocationID>
+                <homeLocationID>REF-HB</homeLocationID>
+                <transitSourceLibraryID>UP-PAT</transitSourceLibraryID>
+                <transitDestinationLibraryID>HARRISBURG</transitDestinationLibraryID>
+                <transitReason>LIBRARY</transitReason>
+                <transitDate>2019-11-13T10:16:00.041-05:00</transitDate>
+                <chargeable>true</chargeable>
+                <numberOfHolds>1</numberOfHolds>
+                <fixedTimeBooking>false</fixedTimeBooking>
+            </ItemInfo>
+            <ItemInfo>
+                <itemID>000081459452</itemID>
+                <itemTypeID>REF-ITEM</itemTypeID>
+                <currentLocationID>INTRANSIT</currentLocationID>
+                <homeLocationID>REF-HB</homeLocationID>
+                <transitSourceLibraryID>UP-PAT</transitSourceLibraryID>
+                <transitDestinationLibraryID>HARRISBURG</transitDestinationLibraryID>
+                <transitReason>LIBRARY</transitReason>
+                <transitDate>2019-11-13T10:17:00.041-05:00</transitDate>
+                <chargeable>true</chargeable>
+                <numberOfHolds>1</numberOfHolds>
+                <fixedTimeBooking>false</fixedTimeBooking>
+            </ItemInfo>
+            <ItemInfo>
+                <itemID>000081249305</itemID>
+                <itemTypeID>REF-ITEM</itemTypeID>
+                <currentLocationID>INTRANSIT</currentLocationID>
+                <homeLocationID>REF-HB</homeLocationID>
+                <transitSourceLibraryID>UP-PAT</transitSourceLibraryID>
+                <transitDestinationLibraryID>HARRISBURG</transitDestinationLibraryID>
+                <transitReason>LIBRARY</transitReason>
+                <transitDate>2019-11-13T10:18:00.041-05:00</transitDate>
+                <chargeable>true</chargeable>
+                <numberOfHolds>1</numberOfHolds>
+                <fixedTimeBooking>false</fixedTimeBooking>
+            </ItemInfo>
+        </CallInfo>
+        <CallInfo>
+            <libraryID>SHENANGO</libraryID>
+            <classificationID>LC</classificationID>
+            <callNumber>BF76.7.P83 2020</callNumber>
+            <numberOfCopies>1</numberOfCopies>
+            <ItemInfo>
+                <itemID>000081463121</itemID>
+                <itemTypeID>BOOK</itemTypeID>
+                <currentLocationID>INTRANSIT</currentLocationID>
+                <homeLocationID>RESERVE-SV</homeLocationID>
+                <transitSourceLibraryID>UP-PAT</transitSourceLibraryID>
+                <transitDestinationLibraryID>SHENANGO</transitDestinationLibraryID>
+                <transitReason>HOLD</transitReason>
+                <transitDate>2019-11-13T10:42:00.041-05:00</transitDate>
+                <chargeable>true</chargeable>
+                <numberOfHolds>1</numberOfHolds>
+                <fixedTimeBooking>false</fixedTimeBooking>
+            </ItemInfo>
+        </CallInfo>
+        <numberOfBoundwithLinks>0</numberOfBoundwithLinks>
+    </TitleInfo>
+</LookupTitleInfoResponse>```
