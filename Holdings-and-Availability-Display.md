@@ -931,7 +931,18 @@ Label: Availability
 
 ## In Transit Info
 
-We've had a request from some circulation workers that we show what "In Transit" actually means. Right now, we just have the field currentLocationID = "INTRANSIT" which has no real content they can use.
+We've had a request from some circulation workers that we show what "In Transit" actually means. Right now, we just have the field currentLocationID = "INTRANSIT" which has no real content they can use. Students ask things like where it's going and when. We have system type information in the following fields:
+
+| code | definition | sample value |
+| --- | --- | --- |
+| transitSourceLibraryID | library ID from which the item is coming | UP-PAT |
+| transitDestinationLibraryID | library ID of destination library | ALTOONA |
+| transitReason | ??? | LIBRARY |
+| transitDate | date/time it went in transit? | 2019-11-13T11:29:00.041-05:00 at 11:29am? |
+
+We could use this to display something like:
+
+**In Transit from Pattee and Paterno Libraries to Altoona (updated: 2019-11-13 11:29am)**
 
 ### Sample Data
 
