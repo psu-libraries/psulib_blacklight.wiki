@@ -63,6 +63,8 @@ Parent XML field: `ItemInfo` - minimum one occurrence? (bound-withs?)
 | reserveCirculationRule | only if on course reserve | use to display information about the lending period for an item on course reserve | [map exists in system](https://cat.libraries.psu.edu/uhtbin/Lists/circrules) |
 | dueDate | only exists if item is checked out. only **use** if reserveCirculationRule exists | use to display when a checked out item on course reserve is expected back | formatted with - 2019-12-19T00:00:00.550-05:00 (this is apparently 12:22pm?) |
 
+**NOTE**: reserveCollectionID is used to provide the locationID of where the book is actually on reserve. It may be worth looking into whether this always matches the currentLocationID.
+
 See [sample course reserve data](https://github.com/psu-libraries/psulib_blacklight/wiki/Holdings-and-Availability-Display#on-course-reserve-and-regular-shelf-sample-data) for sample data including due date.
 
 Reserve rules and mappings:
