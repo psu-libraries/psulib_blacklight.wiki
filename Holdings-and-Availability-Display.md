@@ -937,7 +937,7 @@ We've had a request from some circulation workers that we show what "In Transit"
 | --- | --- | --- |
 | transitSourceLibraryID | library ID from which the item is coming | UP-PAT |
 | transitDestinationLibraryID | library ID of destination library | ALTOONA |
-| transitReason | ??? | LIBRARY |
+| transitReason | values include: LIBRARY, HOLD | LIBRARY |
 | transitDate | date/time it went in transit? | 2019-11-13T11:29:00.041-05:00 at 11:29am? |
 
 We could use this to display something like:
