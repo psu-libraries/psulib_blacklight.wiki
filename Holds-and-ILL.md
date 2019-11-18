@@ -185,6 +185,169 @@ If these were all the same item, there would be no problem, but since they're se
 </LookupTitleInfoResponse>
 ```
 
+## Response with Reference and Not-Reference Copies
+
+In theory each volume should be requestable because one copy is available and we don't have to tell people where it's coming from. What happens if we send a request to the reference copy? What response do we get? We shouldn't be able to put these on hold.
+
+```
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<LookupTitleInfoResponse xmlns="http://schemas.sirsidynix.com/symws/standard">
+    <TitleInfo>
+        <titleID>8160141</titleID>
+        <TitleAvailabilityInfo>
+            <totalCopiesAvailable>10</totalCopiesAvailable>
+            <libraryWithAvailableCopies>Penn State Beaver</libraryWithAvailableCopies>
+            <libraryWithAvailableCopies>Penn State Harrisburg</libraryWithAvailableCopies>
+            <totalResvCopiesAvailable>0</totalResvCopiesAvailable>
+            <locationOfFirstAvailableItem>REF-BR</locationOfFirstAvailableItem>
+            <holdable>true</holdable>
+            <bookable>false</bookable>
+        </TitleAvailabilityInfo>
+        <CallInfo>
+            <libraryID>BEAVER</libraryID>
+            <classificationID>LC</classificationID>
+            <callNumber>HV6779.S63 2012 v.1</callNumber>
+            <numberOfCopies>1</numberOfCopies>
+            <ItemInfo>
+                <itemID>000074690374</itemID>
+                <itemTypeID>REF-ITEM</itemTypeID>
+                <currentLocationID>REF-BR</currentLocationID>
+                <homeLocationID>REF-BR</homeLocationID>
+                <chargeable>true</chargeable>
+                <fixedTimeBooking>false</fixedTimeBooking>
+            </ItemInfo>
+        </CallInfo>
+        <CallInfo>
+            <libraryID>BEAVER</libraryID>
+            <classificationID>LC</classificationID>
+            <callNumber>HV6779.S63 2012 v.2</callNumber>
+            <numberOfCopies>1</numberOfCopies>
+            <ItemInfo>
+                <itemID>000074690381</itemID>
+                <itemTypeID>REF-ITEM</itemTypeID>
+                <currentLocationID>REF-BR</currentLocationID>
+                <homeLocationID>REF-BR</homeLocationID>
+                <chargeable>true</chargeable>
+                <fixedTimeBooking>false</fixedTimeBooking>
+            </ItemInfo>
+        </CallInfo>
+        <CallInfo>
+            <libraryID>BEAVER</libraryID>
+            <classificationID>LC</classificationID>
+            <callNumber>HV6779.S63 2012 v.3</callNumber>
+            <numberOfCopies>1</numberOfCopies>
+            <ItemInfo>
+                <itemID>000074690398</itemID>
+                <itemTypeID>REF-ITEM</itemTypeID>
+                <currentLocationID>REF-BR</currentLocationID>
+                <homeLocationID>REF-BR</homeLocationID>
+                <chargeable>true</chargeable>
+                <fixedTimeBooking>false</fixedTimeBooking>
+            </ItemInfo>
+        </CallInfo>
+        <CallInfo>
+            <libraryID>BEAVER</libraryID>
+            <classificationID>LC</classificationID>
+            <callNumber>HV6779.S63 2012 v.4</callNumber>
+            <numberOfCopies>1</numberOfCopies>
+            <ItemInfo>
+                <itemID>000074690404</itemID>
+                <itemTypeID>REF-ITEM</itemTypeID>
+                <currentLocationID>REF-BR</currentLocationID>
+                <homeLocationID>REF-BR</homeLocationID>
+                <chargeable>true</chargeable>
+                <fixedTimeBooking>false</fixedTimeBooking>
+            </ItemInfo>
+        </CallInfo>
+        <CallInfo>
+            <libraryID>BEAVER</libraryID>
+            <classificationID>LC</classificationID>
+            <callNumber>HV6779.S63 2012 v.5</callNumber>
+            <numberOfCopies>1</numberOfCopies>
+            <ItemInfo>
+                <itemID>000074690343</itemID>
+                <itemTypeID>REF-ITEM</itemTypeID>
+                <currentLocationID>REF-BR</currentLocationID>
+                <homeLocationID>REF-BR</homeLocationID>
+                <chargeable>true</chargeable>
+                <fixedTimeBooking>false</fixedTimeBooking>
+            </ItemInfo>
+        </CallInfo>
+        <CallInfo>
+            <libraryID>HARRISBURG</libraryID>
+            <classificationID>LC</classificationID>
+            <callNumber>HV6779.S63 2012 v.1</callNumber>
+            <numberOfCopies>1</numberOfCopies>
+            <ItemInfo>
+                <itemID>000074173167</itemID>
+                <itemTypeID>BOOKFLOAT</itemTypeID>
+                <currentLocationID>STACKS-HB3</currentLocationID>
+                <homeLocationID>STACKS-HB3</homeLocationID>
+                <chargeable>true</chargeable>
+                <fixedTimeBooking>false</fixedTimeBooking>
+            </ItemInfo>
+        </CallInfo>
+        <CallInfo>
+            <libraryID>HARRISBURG</libraryID>
+            <classificationID>LC</classificationID>
+            <callNumber>HV6779.S63 2012 v.2</callNumber>
+            <numberOfCopies>1</numberOfCopies>
+            <ItemInfo>
+                <itemID>000074207756</itemID>
+                <itemTypeID>BOOKFLOAT</itemTypeID>
+                <currentLocationID>STACKS-HB3</currentLocationID>
+                <homeLocationID>STACKS-HB3</homeLocationID>
+                <chargeable>true</chargeable>
+                <fixedTimeBooking>false</fixedTimeBooking>
+            </ItemInfo>
+        </CallInfo>
+        <CallInfo>
+            <libraryID>HARRISBURG</libraryID>
+            <classificationID>LC</classificationID>
+            <callNumber>HV6779.S63 2012 v.3</callNumber>
+            <numberOfCopies>1</numberOfCopies>
+            <ItemInfo>
+                <itemID>000074207749</itemID>
+                <itemTypeID>BOOKFLOAT</itemTypeID>
+                <currentLocationID>STACKS-HB3</currentLocationID>
+                <homeLocationID>STACKS-HB3</homeLocationID>
+                <chargeable>true</chargeable>
+                <fixedTimeBooking>false</fixedTimeBooking>
+            </ItemInfo>
+        </CallInfo>
+        <CallInfo>
+            <libraryID>HARRISBURG</libraryID>
+            <classificationID>LC</classificationID>
+            <callNumber>HV6779.S63 2012 v.4</callNumber>
+            <numberOfCopies>1</numberOfCopies>
+            <ItemInfo>
+                <itemID>000074207732</itemID>
+                <itemTypeID>BOOKFLOAT</itemTypeID>
+                <currentLocationID>STACKS-HB3</currentLocationID>
+                <homeLocationID>STACKS-HB3</homeLocationID>
+                <chargeable>true</chargeable>
+                <fixedTimeBooking>false</fixedTimeBooking>
+            </ItemInfo>
+        </CallInfo>
+        <CallInfo>
+            <libraryID>HARRISBURG</libraryID>
+            <classificationID>LC</classificationID>
+            <callNumber>HV6779.S63 2012 v.5</callNumber>
+            <numberOfCopies>1</numberOfCopies>
+            <ItemInfo>
+                <itemID>000074207725</itemID>
+                <itemTypeID>BOOKFLOAT</itemTypeID>
+                <currentLocationID>STACKS-HB3</currentLocationID>
+                <homeLocationID>STACKS-HB3</homeLocationID>
+                <chargeable>true</chargeable>
+                <fixedTimeBooking>false</fixedTimeBooking>
+            </ItemInfo>
+        </CallInfo>
+        <numberOfBoundwithLinks>0</numberOfBoundwithLinks>
+    </TitleInfo>
+</LookupTitleInfoResponse>
+```
+
 ## Response with LOST-type item
 
 This is a sample response for a record with a lost-type item and a replacement item. Only the replacement item is returned. I have several others -- this one is intended to demonstrate the response.
