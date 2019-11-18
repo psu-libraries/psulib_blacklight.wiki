@@ -7,10 +7,20 @@ Display for I Want It button should continue to follow current rules. Hold scree
 * Confirm details.
 * Allow user to return to whatever they were doing or otherwise stay in the same ecosystem.
 
-## Determining Single and Multiple Items
+## Determining Single and Multiple Volumes
 
-* Example of many copies of single item: [Amish Quilt](https://catalog.libraries.psu.edu/catalog/483630)
-* Example of several copies of multiple-item + missing copy: [Alien Quadrilogy](https://catalog.libraries.psu.edu/catalog/2890523)
+We will need to determine the logic for building this function. What is the WebServices Response when you attempt to put one of these on hold? Does that hold cues we can use to determine whether we should show checkboxes to allow people to select which volume(s) they want? If so, does it also have appropriate data for determining what shouldn't be allowed to be put on hold?
+
+If a record has many copies of a single volume, the hold placement screen should simply have you select pickup and date needed by.
+
+If a record has multiple volumes (whether one or many copies), the hold placement screen should only allow you to select items for which a hold can be successfully placed (see Missing, Lost, and Other Unavailable Items).
+
+* Example of many copies of single volume: [Amish Quilt](https://catalog.libraries.psu.edu/catalog/483630)
+* Example of several copies of multiple volumes + missing copy: [Alien Quadrilogy](https://catalog.libraries.psu.edu/catalog/2890523)
+
+## Missing, Lost, and Other Unavailable Items
+
+Items which are missing, lost, or on ILL/Course Reserve/Reference cannot be put on hold. We will need to determine the logic whereby we determine this info. Data is at the bottom.
 
 # Long-Term Goal: No Recalls
 
@@ -38,11 +48,11 @@ There will be times where some items are not currently available and others are.
 
 For display of active holds (and eventually ILL) see [required components of the My Account page](https://github.com/psu-libraries/psulib_blacklight/wiki/My-Account-Components).
 
-## Sample Data for Missing and Lost Books
+# Sample Data for Missing and Lost Books
 
 When a book is LOST, LOST-CLAIM, LOST-ASSUM, or LOST-PAID, it simply doesn't show up in the WebServices response. What we have to worry about is probably putting holds on MISSING books or on books of which one volume-type is on ILL/ILL-only/otherwise unavailable.
 
-### Response with Missing Item
+## Response with Missing Item
 
 When an item is missing but there are other things on the record, it remains holdable. Therefore we will probably need to test the `currentLocationID` when displaying items which can be put on hold.
 
@@ -107,7 +117,7 @@ When an item is missing but there are other things on the record, it remains hol
 </LookupTitleInfoResponse>
 ```
 
-### Response with ILL Item and On Hold Item
+## Response with ILL Item and On Hold Item
 
 This title has one volume checked out to ILL. Attempts to put this on hold will fail. One volume is currently being held for someone else. That's fine, it can be put on hold. It'll just go in the queue. The third volume is 
 
@@ -175,7 +185,7 @@ If these were all the same item, there would be no problem, but since they're se
 </LookupTitleInfoResponse>
 ```
 
-### Response with LOST-type item
+## Response with LOST-type item
 
 This is a sample response for a record with a lost-type item and a replacement item. Only the replacement item is returned. I have several others -- this one is intended to demonstrate the response.
 
