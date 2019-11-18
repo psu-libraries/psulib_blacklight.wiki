@@ -107,6 +107,74 @@ When an item is missing but there are other things on the record, it remains hol
 </LookupTitleInfoResponse>
 ```
 
+### Response with ILL Item and On Hold Item
+
+This title has one volume checked out to ILL. Attempts to put this on hold will fail. One volume is currently being held for someone else. That's fine, it can be put on hold. It'll just go in the queue. The third volume is 
+
+If these were all the same item, there would be no problem, but since they're separate volumes, only those in some locations can be put on hold. What should our tests be to see whether there's one or more volumes?
+
+```
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<LookupTitleInfoResponse xmlns="http://schemas.sirsidynix.com/symws/standard">
+    <TitleInfo>
+        <titleID>21330963</titleID>
+        <TitleAvailabilityInfo>
+            <totalCopiesAvailable>1</totalCopiesAvailable>
+            <libraryWithAvailableCopies>Penn State Berks</libraryWithAvailableCopies>
+            <totalResvCopiesAvailable>0</totalResvCopiesAvailable>
+            <locationOfFirstAvailableItem>STACKS-BK</locationOfFirstAvailableItem>
+            <holdable>true</holdable>
+            <bookable>false</bookable>
+        </TitleAvailabilityInfo>
+        <CallInfo>
+            <libraryID>BERKS</libraryID>
+            <classificationID>LC</classificationID>
+            <callNumber>HV7911.F589A3 2014 v.1</callNumber>
+            <numberOfCopies>1</numberOfCopies>
+            <ItemInfo>
+                <itemID>000079963404</itemID>
+                <itemTypeID>BOOKFLOAT</itemTypeID>
+                <currentLocationID>ILL</currentLocationID>
+                <homeLocationID>STACKS-BK</homeLocationID>
+                <dueDate>2020-03-30T00:00:00.345-04:00</dueDate>
+                <chargeable>false</chargeable>
+                <fixedTimeBooking>false</fixedTimeBooking>
+            </ItemInfo>
+        </CallInfo>
+        <CallInfo>
+            <libraryID>BERKS</libraryID>
+            <classificationID>LC</classificationID>
+            <callNumber>HV7911.F589A3 2014 v.2</callNumber>
+            <numberOfCopies>1</numberOfCopies>
+            <ItemInfo>
+                <itemID>000079959056</itemID>
+                <itemTypeID>BOOKFLOAT</itemTypeID>
+                <currentLocationID>STACKS-BK</currentLocationID>
+                <homeLocationID>STACKS-BK</homeLocationID>
+                <chargeable>true</chargeable>
+                <fixedTimeBooking>false</fixedTimeBooking>
+            </ItemInfo>
+        </CallInfo>
+        <CallInfo>
+            <libraryID>BERKS</libraryID>
+            <classificationID>LC</classificationID>
+            <callNumber>HV7911.F589A3 2014 v.3</callNumber>
+            <numberOfCopies>1</numberOfCopies>
+            <ItemInfo>
+                <itemID>000079957878</itemID>
+                <itemTypeID>BOOKFLOAT</itemTypeID>
+                <currentLocationID>ONHOLD-PA</currentLocationID>
+                <homeLocationID>STACKS-BK</homeLocationID>
+                <chargeable>true</chargeable>
+                <numberOfHolds>1</numberOfHolds>
+                <fixedTimeBooking>false</fixedTimeBooking>
+            </ItemInfo>
+        </CallInfo>
+        <numberOfBoundwithLinks>0</numberOfBoundwithLinks>
+    </TitleInfo>
+</LookupTitleInfoResponse>
+```
+
 ### Response with LOST-type item
 
 This is a sample response for a record with a lost-type item and a replacement item. Only the replacement item is returned. I have several others -- this one is intended to demonstrate the response.
