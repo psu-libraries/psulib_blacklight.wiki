@@ -10,7 +10,7 @@ Display for I Want It button should continue to follow current rules. Hold scree
 ## Determining Single and Multiple Items
 
 * Example of many copies of single item: [Amish Quilt](https://catalog.libraries.psu.edu/catalog/483630)
-* Example of several copies of multiple-itme: [Alien Quadrilogy](https://catalog.libraries.psu.edu/catalog/2890523)
+* Example of several copies of multiple-item + missing copy: [Alien Quadrilogy](https://catalog.libraries.psu.edu/catalog/2890523)
 
 # Long-Term Goal: No Recalls
 
@@ -37,3 +37,110 @@ There will be times where some items are not currently available and others are.
 ## Active Holds/My Account
 
 For display of active holds (and eventually ILL) see [required components of the My Account page](https://github.com/psu-libraries/psulib_blacklight/wiki/My-Account-Components).
+
+## Sample Data for Missing and Lost Books
+
+When a book is LOST, LOST-CLAIM, LOST-ASSUM, or LOST-PAID, it simply doesn't show up in the WebServices response. What we have to worry about is probably putting holds on MISSING books or on books of which one volume-type is on ILL/ILL-only/otherwise unavailable.
+
+### Response with Missing Item
+
+When an item is missing but there are other things on the record, it remains holdable. Therefore we will probably need to test the `currentLocationID` when displaying items which can be put on hold.
+
+```
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<LookupTitleInfoResponse xmlns="http://schemas.sirsidynix.com/symws/standard">
+    <TitleInfo>
+        <titleID>746470</titleID>
+        <TitleAvailabilityInfo>
+            <totalCopiesAvailable>2</totalCopiesAvailable>
+            <libraryWithAvailableCopies>Penn State Harrisburg</libraryWithAvailableCopies>
+            <libraryWithAvailableCopies>Annex (UP)</libraryWithAvailableCopies>
+            <totalResvCopiesAvailable>0</totalResvCopiesAvailable>
+            <locationOfFirstAvailableItem>MARSHALL</locationOfFirstAvailableItem>
+            <holdable>true</holdable>
+            <bookable>false</bookable>
+        </TitleAvailabilityInfo>
+        <CallInfo>
+            <libraryID>HARRISBURG</libraryID>
+            <classificationID>LC</classificationID>
+            <callNumber>332.024R631t</callNumber>
+            <numberOfCopies>1</numberOfCopies>
+            <ItemInfo>
+                <itemID>746470-2001</itemID>
+                <itemTypeID>BOOKFLOAT</itemTypeID>
+                <currentLocationID>MISSING</currentLocationID>
+                <homeLocationID>STACKS-HB3</homeLocationID>
+                <chargeable>false</chargeable>
+                <fixedTimeBooking>false</fixedTimeBooking>
+            </ItemInfo>
+        </CallInfo>
+        <CallInfo>
+            <libraryID>HARRISBURG</libraryID>
+            <classificationID>LC</classificationID>
+            <callNumber>HG179.R6 1953</callNumber>
+            <numberOfCopies>1</numberOfCopies>
+            <ItemInfo>
+                <itemID>000063412727</itemID>
+                <itemTypeID>BOOK</itemTypeID>
+                <currentLocationID>MARSHALL</currentLocationID>
+                <homeLocationID>MARSHALL</homeLocationID>
+                <chargeable>true</chargeable>
+                <fixedTimeBooking>false</fixedTimeBooking>
+            </ItemInfo>
+        </CallInfo>
+        <CallInfo>
+            <libraryID>UP-ANNEX</libraryID>
+            <classificationID>DEWEY</classificationID>
+            <callNumber>332.024R631t</callNumber>
+            <numberOfCopies>1</numberOfCopies>
+            <ItemInfo>
+                <itemID>000006151133</itemID>
+                <itemTypeID>BOOK</itemTypeID>
+                <currentLocationID>CATO-PARK</currentLocationID>
+                <homeLocationID>CATO-PARK</homeLocationID>
+                <chargeable>true</chargeable>
+                <fixedTimeBooking>false</fixedTimeBooking>
+            </ItemInfo>
+        </CallInfo>
+        <numberOfBoundwithLinks>0</numberOfBoundwithLinks>
+    </TitleInfo>
+</LookupTitleInfoResponse>
+```
+
+### Response with LOST-type item
+
+This is a sample response for a record with a lost-type item and a replacement item. Only the replacement item is returned. I have several others -- this one is intended to demonstrate the response.
+
+```
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<LookupTitleInfoResponse xmlns="http://schemas.sirsidynix.com/symws/standard">
+    <TitleInfo>
+        <titleID>885188</titleID>
+        <TitleAvailabilityInfo>
+            <totalCopiesAvailable>1</totalCopiesAvailable>
+            <libraryWithAvailableCopies>Pattee Library and Paterno Library Stacks
+                (UP)</libraryWithAvailableCopies>
+            <totalResvCopiesAvailable>0</totalResvCopiesAvailable>
+            <locationOfFirstAvailableItem>PATTEE-1</locationOfFirstAvailableItem>
+            <holdable>true</holdable>
+            <bookable>false</bookable>
+        </TitleAvailabilityInfo>
+        <CallInfo>
+            <libraryID>UP-PAT</libraryID>
+            <classificationID>LC</classificationID>
+            <callNumber>DT390.G2L46 1965</callNumber>
+            <numberOfCopies>1</numberOfCopies>
+            <ItemInfo>
+                <itemID>000081151516</itemID>
+                <itemTypeID>BOOK</itemTypeID>
+                <currentLocationID>PATTEE-1</currentLocationID>
+                <homeLocationID>PATTEE-1</homeLocationID>
+                <chargeable>true</chargeable>
+                <fixedTimeBooking>false</fixedTimeBooking>
+                <staffNote>{Replacement for item# 000005705559}</staffNote>
+            </ItemInfo>
+        </CallInfo>
+        <numberOfBoundwithLinks>0</numberOfBoundwithLinks>
+    </TitleInfo>
+</LookupTitleInfoResponse>
+```
