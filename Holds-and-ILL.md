@@ -18,7 +18,15 @@ If a record has multiple volumes (whether one or many copies), the hold placemen
 
 ## Missing, Lost, and Other UnHoldable Items
 
-Items which are missing, lost, or on ILL/Course Reserve/Reference cannot be put on hold. We will need to determine the logic whereby we determine this info. Data is at the bottom.
+Some items attached to a "holdable" record may not be put on hold. This may occur when copies are missing, when copies are in reference, when they're on course reserve, etc. If the record has multiple copies of a single volume, _this is not an issue_ if at least **one copy** is holdable. This should be something we can determine by checking holdable status at the TitleInfo level of the response.
+
+On items with multiple volumes and call numbers, we will need to check that at least one item of each call number is available before displaying the checkbox to put that item on hold. This should be determined by consulting the currentLocationID and homeLocationIDs:
+
+* If an item's homeLocationID and currentLocationID are [holdable locations](https://cat.libraries.psu.edu/uhtbin/Lists/locations), it should be displayed as a possible selection.
+* If neither or only one is a holdable location, it should not be displayed as a possible selection.
+* If a unique call number is in two locations, one of which is holdable and one of which is not is not, per logic above (e.g. one copy is in Reference at Berks and one is in General Stacks at Harrisburg), it should be allowed to be put on hold.
+
+See sample data for missing, etc. items.
 
 # Long-Term Goal: No Recalls
 
