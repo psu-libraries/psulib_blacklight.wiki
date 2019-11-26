@@ -9,16 +9,14 @@ Display for I Want It button should continue to follow current rules. Hold scree
 
 ## Determining Single and Multiple Volumes
 
-We will need to determine the logic for building this function. What is the WebServices Response when you attempt to put one of these on hold? Does that hold cues we can use to determine whether we should show checkboxes to allow people to select which volume(s) they want? If so, does it also have appropriate data for determining what shouldn't be allowed to be put on hold?
+If a record has many copies of a single volume, the hold placement screen should simply have you select pickup and date needed by. A single volume may be determined by identical call numbers on a bibliographic record (possibly across many CallInfo records in the webservices response).
 
-If a record has many copies of a single volume, the hold placement screen should simply have you select pickup and date needed by.
-
-If a record has multiple volumes (whether one or many copies), the hold placement screen should only allow you to select items for which a hold can be successfully placed (see Missing, Lost, and Other Unavailable Items).
+If a record has multiple volumes (whether one or many copies), the hold placement screen should display a checkbox for each unique call number value. It should only allow you to select items for which a hold can be successfully placed (see Missing, Lost, and Other UnHoldable Items).
 
 * Example of many copies of single volume: [Amish Quilt](https://catalog.libraries.psu.edu/catalog/483630)
 * Example of several copies of multiple volumes + missing copy: [Alien Quadrilogy](https://catalog.libraries.psu.edu/catalog/2890523)
 
-## Missing, Lost, and Other Unavailable Items
+## Missing, Lost, and Other UnHoldable Items
 
 Items which are missing, lost, or on ILL/Course Reserve/Reference cannot be put on hold. We will need to determine the logic whereby we determine this info. Data is at the bottom.
 
