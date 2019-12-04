@@ -18,11 +18,11 @@ Hold screen should do the following:
 * If single item (see below) allow user to select pickup location and date no longer wanted.
 * If multiple items (see below) allow user to select which items are wanted as well as pickup location & date no longer wanted.
 * Confirm details.
-* Allow user to return to whatever they were doing or otherwise stay in the same ecosystem.
+* Allow user to return to whatever they were doing or otherwise stay in the same ecosystem. (decision point: WHAT page do we load when it completes? how to they get back where they were? just use back button? Do we load their My Account when the hold has been placed?)
 
 ## Determining Single and Multiple Volumes
 
-If a record has many copies of a single volume, the hold placement screen should simply have you select pickup and date needed by. A single volume may be determined by identical call numbers on a bibliographic record (possibly across many CallInfo records in the webservices response).
+If a record has many copies of a single volume, the hold placement screen should simply have you select pickup and date needed by. A single volume may be determined by identical call numbers on a bibliographic record (possibly across many CallInfo records in the WebServices response).
 
 If a record has multiple volumes (whether one or many copies), the hold placement screen should display a checkbox for each unique call number value. It should only allow you to select items for which a hold can be successfully placed (see Missing, Lost, and Other UnHoldable Items).
 
@@ -33,13 +33,14 @@ If a record has multiple volumes (whether one or many copies), the hold placemen
 
 Some items attached to a "holdable" record may not be put on hold. This may occur when copies are missing, when copies are in reference, when they're on course reserve, etc. If the record has multiple copies of a single volume, _this is not an issue_ if at least **one copy** is holdable. This should be something we can determine by checking holdable status at the TitleInfo level of the response.
 
-On items with multiple volumes and call numbers, we will need to check that at least one item of each call number is available before displaying the checkbox to put that item on hold. This should be determined by consulting the currentLocationID and homeLocationIDs:
+On items with multiple volumes and call numbers, we will need to check that at least one item of each call number is available before displaying the checkbox to put that item on hold. This should be determined by consulting the homeLocationIDs:
 
-* If an item's homeLocationID and currentLocationID are [holdable locations](https://cat.libraries.psu.edu/uhtbin/Lists/locations), it should be displayed as a possible selection.
-* If neither or only one is a holdable location, it should not be displayed as a possible selection.
+* If an item's homeLocationID is in [holdable locations](https://cat.libraries.psu.edu/uhtbin/Lists/locations), it should be displayed as a possible selection.
 * If a unique call number is in two locations, one of which is holdable and one of which is not is not, per logic above (e.g. one copy is in Reference at Berks and one is in General Stacks at Harrisburg), it should be allowed to be put on hold.
 
 See sample data for missing, etc. items.
+
+Earlier drafts referenced currentLocationID, however the homeLocationID seems to be of primary import when placing holds. It is possible that while currentLocationID is not important for "I Want It" display, it remains important here. This should be reviewed.
 
 # Long-Term Goal: No Recalls
 
