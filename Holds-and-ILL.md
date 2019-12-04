@@ -1,6 +1,19 @@
 # Replicating Hold Function
 
-Display for I Want It button should continue to follow current rules. Hold screen should do the following:
+This currently documents how the Hold function should work in order to replicate current behaviors. We will extend this after initial release.
+
+## I Want It Button Logic
+
+Display for I Want It button should follow the following logic:
+
+* IF the WebServices response contains `holdable` == true
+* AND (whichever logical choice we decide [in this issue](https://github.com/psu-libraries/psulib_blacklight/issues/522))
+
+then display the "I Want It" button on both homepage and record page Holdings and Availability view.
+
+## Hold Screen Display
+
+Hold screen should do the following:
 
 * If single item (see below) allow user to select pickup location and date no longer wanted.
 * If multiple items (see below) allow user to select which items are wanted as well as pickup location & date no longer wanted.
