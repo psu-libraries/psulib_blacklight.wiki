@@ -16,10 +16,13 @@ Include persistent link to _Update Address_: https://cat.libraries.psu.edu/uhtbi
 
 Numbers and links for:
 
-* items checked out
-* overdue items
-* holds (including # available)
-* alerts (Overdue, Fines, & Holds Available)
+* Total items checked out
+   * Total items Overdue
+* Total items on hold
+  * Total items ready for pickup
+* Fines (total owed in $)
+* Alerts
+  * Patron Standing for `DELINQUENT`, `BARRED` and `BLOCKED` 
 
 ## Items Checked Out/Renewals
 
