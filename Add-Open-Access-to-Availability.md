@@ -1,3 +1,0 @@
-The Library downloads sets of Open Access records to enhance its collection. We want to be able to filter Open Access only records in the collection. These may be used by non-PSU people using our catalog, by professors who want to develop OA-centric reading lists and syllabi in order to promote reuse, etc. This also aligns with our strategic goal to promote open access.
-
-Rather than add another sidebar filter for now, it makes sense to consider Open Access as another form of Availability. We may test and change this later on. We will update Availability to add the field "Open Access" to "In the Library" "Online" "On Order"
