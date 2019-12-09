@@ -22,7 +22,7 @@ Numbers and links for:
   * Total items ready for pickup
 * Fines (total owed in $)
 * Alerts
-  * Patron Standing for `DELINQUENT`, `BARRED` and `BLOCKED` 
+  * Patron Standing for `DELINQUENT`, `BARRED`, `BLOCKED` and `COLLECTION`
 
 ## Items Checked Out/Renewals
 
