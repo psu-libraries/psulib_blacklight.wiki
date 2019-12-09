@@ -5,6 +5,8 @@ Access facet have three possible values (displayed in this order):
 * On Order
 * Other (will be removed)
 
+Note: we will be adding Open Access mapping to the facet, but it is derived from different fields. See [documentation of OA facet mapping](https://github.com/psu-libraries/psulib_blacklight/wiki/Open-Access-in-Access-Fields).
+
 ## Access Facet Mapping
 | field | value | access status |
 | --- | --- | --- |
