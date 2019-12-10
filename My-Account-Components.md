@@ -30,7 +30,7 @@ Numbers and links for:
   * Only `circRecordList{status} = ACTIVE` should be displayed
   * Checkouts table should include following columns:
     * Title / Author (includes link to record)
-    * Format or Item Type?
+    * Item type ([map](https://cat.libraries.psu.edu/uhtbin/Lists/item_types))
     * Times Renewed
     * Due Date - if recalled, original and new due dates + "Recalled" are displayed
     * Status - `Overdue`, `Claims Returned`
