@@ -33,7 +33,7 @@ Numbers and links for:
     * Author
     * Format or Item Type?
     * Times Renewed
-    * Due Date
+    * Due Date - if recalled, original and new due dates + "Recalled" are displayed
     * Status - `Overdue`, `Claims Returned`
     * You Owe
 * Select and renew individual items (if renewals possible)
