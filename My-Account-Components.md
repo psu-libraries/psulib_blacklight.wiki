@@ -34,7 +34,7 @@ Numbers and links for:
     * Format 
     * Times Renewed
     * Due Date
-    * Status - Overdue, Claims Returned
+    * Status - `Overdue`, `Claims Returned`
     * You Owe
 * Select and renew individual items (if renewals possible)
 * Renew all items checked out (if renewals possible, confirmation message should note what wasn't renewed / why if possible)
