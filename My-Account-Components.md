@@ -29,7 +29,7 @@ Numbers and links for:
 * View list of items checked out 
   * Only `circRecordList{status} = ACTIVE` should be displayed
   * Checkouts table should include following columns:
-    * Title
+    * Title (includes link to record)
     * Author
     * Format or Item Type?
     * Times Renewed
