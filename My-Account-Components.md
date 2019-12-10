@@ -31,7 +31,7 @@ Numbers and links for:
   * Checkouts table should include following columns:
     * Title
     * Author
-    * Format 
+    * Format or Item Type?
     * Times Renewed
     * Due Date
     * Status - `Overdue`, `Claims Returned`
