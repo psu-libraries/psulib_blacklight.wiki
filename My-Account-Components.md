@@ -32,8 +32,11 @@ Numbers and links for:
     * Title / Author (includes link to record)
     * Item type ([map](https://github.com/psu-libraries/psulib_blacklight/blob/master/app/javascript/availability/item_types.json))
     * Times Renewed
-    * Due Date - if recalled, original and new due dates + "Recalled" are displayed
-    * Status - `Overdue`, `Claims Returned`
+    * Due Date
+      * If recalled, original and new due dates + "Recalled" are displayed
+    * Status 
+      * `Overdue`, `Claims Returned`
+      * possibly add color highlights like Stanford?
     * You Owe
 * Select and renew individual items (if renewals possible)
 * Renew all items checked out (if renewals possible, confirmation message should note what wasn't renewed / why if possible)
@@ -85,10 +88,10 @@ Displays summary of total items checked out at the top of the page. Displays num
 
 Displays a table of items checked out with the following data values:
 
-* Title display field  (includes link to the book's catalog record )
+* Title display field (includes link to the book's catalog record)
 * Times renewed
 * Due (if recalled, original and new due dates + "Recalled" are displayed)
-* Status (possibly add color highlights like Stanford?)
+* Status
 * You owe
 
 Actions:
