@@ -35,6 +35,7 @@ Numbers and links for:
     * Times Renewed
     * Due Date
       * If recalled, original and new due dates + "Recalled" are displayed
+      * If time due is 11:59pm, do not display time. Otherwise display time. (times other than 11:59pm are edge cases, such as course reserves)
     * Status 
       * `Overdue`, `Claims Returned`
       * possibly add color highlights like Stanford?
