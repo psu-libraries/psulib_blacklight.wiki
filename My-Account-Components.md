@@ -40,8 +40,10 @@ Numbers and links for:
       * possibly add color highlights like Stanford?
     * You Owe
 * Select and renew individual items (if renewals possible)
-* Renew all items checked out (if renewals possible, confirmation message should note what wasn't renewed / why if possible)
+* Renew all items checked out
 * If the person has fines, a link to the fines page.
+
+Note: If not all items can be renewed, display error message above success message
 
 ## Holds Management
 
