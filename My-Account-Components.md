@@ -29,7 +29,8 @@ Numbers and links for:
 * View list of items checked out 
   * Only `circRecordList{status} = ACTIVE` should be displayed
   * Checkouts table should include following columns:
-    * Title / Author (includes link to record)
+    * If item can be renewed, checkbox.
+    * Title / Author (includes link to record) and *volume*
     * Item type ([map](https://github.com/psu-libraries/psulib_blacklight/blob/master/app/javascript/availability/item_types.json))
     * Times Renewed
     * Due Date
@@ -49,6 +50,24 @@ Numbers and links for:
 * View outstanding holds
 * Edit outstanding holds (either or both: pickup location & date no longer needed)
 * Cancel outstanding holds
+
+### Holds Display fields
+
+* Checkbox (to allow cancel or date/pickup update)
+* Title/Author, *volume*, and format. Link title to record.
+* Availability (only in holds not ready for pickup)
+* Pickup at
+* Expires
+* Status (only in holds not ready for pickup)
+
+## Bills
+
+Display fields:
+
+* Title/Author, *volume*, and format. Link title to record.
+* Reason
+* You owe
+* Date billed
 
 ## Placing Holds
 
