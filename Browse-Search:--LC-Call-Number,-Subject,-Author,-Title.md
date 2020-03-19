@@ -15,12 +15,12 @@ When indexing for browse, the fullest form of the Thing should be used. For exam
 
 ### Indexing Call Numbers
 
-Call will be the most difficult to index. We don't want to create a different call number entry for every volume on a single record. At the same time, there may be the occasional record with two different LC Call numbers. We also want to base the call number browse on where the item is _shelved_ vs. the 090... which is often correct but may not be or may not have info like the publication year.
+Call will be the most difficult to index. We don't want to create a different call number entry for every volume on a single record. At the same time, there may be the occasional record with two different LC Call numbers. We also want to base the call number browse on where the item is _shelved_ vs. the 090... which is often correct but may not exist, may not be correct, or may not have info like the publication year (which should be included IFF it's not a multi-volume instance).
 
 Other Sirsi institutions:
 
 - IU: doesn't index call for browse
-- Stanford: From Stanford's indexing for browse call # https://github.com/sul-dlss/searchworks_traject_indexer/blob/1ccca37d6cf21854fb51a008a6a7c938d21ec021/lib/traject/config/sirsi_config.rb#L2175-L2187 
+- Stanford: From Stanford's indexing for browse call # https://github.com/sul-dlss/searchworks_traject_indexer/blob/1ccca37d6cf21854fb51a008a6a7c938d21ec021/lib/traject/config/sirsi_config.rb#L2175-L2187 (note, I'm not sure this is ALL of it)
 - NCSU: need to contact, I didn't find an indexing repo on line for them.
 
 ### Indexing Subjects
