@@ -15,6 +15,8 @@ When indexing for browse, the fullest form of the Thing should be used. For exam
 
 ### Indexing Call Numbers
 
+From Stanford's indexing for browse call # https://github.com/sul-dlss/searchworks_traject_indexer/blob/1ccca37d6cf21854fb51a008a6a7c938d21ec021/lib/traject/config/sirsi_config.rb#L2175-L2187 
+
 ### Indexing Subjects
 
 ### Indexing Titles
