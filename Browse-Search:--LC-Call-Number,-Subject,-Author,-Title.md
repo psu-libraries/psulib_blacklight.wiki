@@ -27,6 +27,7 @@ In indexing for
 - https://searchworks.stanford.edu/browse?start=950036&view=gallery
 - https://catalog.lib.ncsu.edu/browse?around=lc%3ATT.0835.Q55--ISSUE000100042001&entry=NCSU2218715
 - https://franklin.library.upenn.edu/catalog?utf8=%E2%9C%93&search_field=call_number_xfacet&q=nk+9112
+- https://newcatalog.library.cornell.edu/browse?authq=NK9112+.E44+2011&browse_type=Call-Number
 
 ### Subject
 
