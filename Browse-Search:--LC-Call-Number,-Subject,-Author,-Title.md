@@ -9,6 +9,8 @@ Browse search is an advanced research tool which allows power users and library 
 - **Title:** Title browse is useful in two kinds of cases. First, left-anchored title search is a great way to do exact title matches while not being sure if it's under the full title or title/subtitle. Second, a simple view helps one fairly quickly narrow the item. Interestingly, this is one I've heard about from 2 professors (primarily in cases where they're searching very common titles). You can see it in the current cat by Quick Searching Begins With and selecting Title.
 - **Author:** this is probably the lowest value browse on its own, however it can be very useful if you only remember the author's surname, for example. It's another good one for power users and helping patrons. Try in the current cat by searching "Tchai." It's slightly different than what we'll want to develop, but it lets one see the full form of Tchaikovsky's name (which can be spelled a zillion ways) and click through to search the cat for him.
 
+The upside of adding browse for title and author is that we can easily work from what we're already indexing and once we work out Subject and Call #, these should be easy to add.
+
 ## Indexing for Browse
 
 When indexing for browse, the fullest form of the Thing should be used. For example, browse index should only contain the fullest form of the subjects. Similarly, call number should be include the year (though not the individual volume number). If we want to facet, we can already do that for Subject/Call searches.
@@ -45,9 +47,11 @@ Because we already do this, we should be easily able to create the Browse index.
 
 ### Indexing Titles
 
-
+We will use the `title_245ab_tsim`.
 
 ### Indexing Authors
+
+We will use the `author_tsim`.
 
 ## Searching to Browse 
 
