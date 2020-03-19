@@ -41,7 +41,7 @@ Public opinion—United States
 Rumor—Case studies
 ```
 
-Because we already do this, we should simply be able to reuse this indexed data to build Browse.
+Because we already do this, we should be easily able to create the Browse index. However, we will probably need to add a new field to Traject to index _only_ the LCSH ones as our current subject index includes additional cases (unless I'm missing an LCSH-only one).
 
 ### Indexing Titles
 
