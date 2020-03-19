@@ -16,3 +16,5 @@ In indexing for
 ## Searching for Browse 
 
 [match beginning of string]
+
+## Displaying for Browse
