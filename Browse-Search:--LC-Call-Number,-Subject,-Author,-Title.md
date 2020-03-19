@@ -11,9 +11,17 @@ Browse search is an advanced research tool which allows power users and library 
 
 ## Indexing for Browse
 
-In indexing for
+When indexing for browse, the fullest form of the THING should be used.
 
-## Searching for Browse 
+### Indexing Call Numbers
+
+### Indexing Subjects
+
+### Indexing Titles
+
+### Indexing Authors
+
+## Searching to Browse 
 
 [match beginning of string]
 
