@@ -11,7 +11,7 @@ Browse search is an advanced research tool which allows power users and library 
 
 ## Indexing for Browse
 
-When indexing for browse, the fullest form of the THING should be used.
+When indexing for browse, the fullest form of the Thing should be used. For example, browse index should only contain the fullest form of the subjects. Similarly, call number should be include the year (though not the individual volume number). If we want to facet, we can already do that for Subject/Call searches.
 
 ### Indexing Call Numbers
 
