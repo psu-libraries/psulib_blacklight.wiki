@@ -18,3 +18,18 @@ In indexing for
 [match beginning of string]
 
 ## Displaying for Browse
+
+## Browse in Other Catalogs
+
+### Call Number
+
+- https://catalog.princeton.edu/browse/call_numbers?search_field=browse_cn&q=NK9112
+- https://searchworks.stanford.edu/browse?start=950036&view=gallery
+- https://catalog.lib.ncsu.edu/browse?around=lc%3ATT.0835.Q55--ISSUE000100042001&entry=NCSU2218715
+- https://franklin.library.upenn.edu/catalog?utf8=%E2%9C%93&search_field=call_number_xfacet&q=nk+9112
+
+### Subject
+
+- https://catalog.princeton.edu/browse/subjects?search_field=browse_subject&q=immigration
+- https://iucat.iu.edu/browse?utf8=%E2%9C%93&q=immigration&type=subject
+- https://newcatalog.library.cornell.edu/browse?authq=quilting&start=0&browse_type=Subject
