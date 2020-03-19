@@ -25,7 +25,27 @@ Other Sirsi institutions:
 
 ### Indexing Subjects
 
+We will only be indexing Library of Congress Subject Headings for browse (at this point).
+
+- For each instance of `650 *0`
+- Index the full field with -- (or em-dash) between each subfield
+- Strip the period off the end.
+
+for example, for the record https://catalog.libraries.psu.edu/catalog/1947968/marc_view, we would have:
+
+```
+Satanism—United States—Psychological aspects
+Satanism—United States—Public opinion
+Crime—United States—Public opinion
+Public opinion—United States
+Rumor—Case studies
+```
+
+Because we already do this, we should simply be able to reuse this indexed data to build Browse.
+
 ### Indexing Titles
+
+
 
 ### Indexing Authors
 
