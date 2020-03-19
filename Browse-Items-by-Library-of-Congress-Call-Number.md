@@ -1,3 +1,5 @@
+(this is being revised by https://github.com/psu-libraries/psulib_blacklight/wiki/Browse-Search%3A--LC-Call-Number%2C-Subject%2C-Author%2C-Title/ but being left up in the meantime)
+
 The LC Call Number is used to organize (most) books and similar materials on the shelf and group like items in their primary topical area/with other books. Browsing by call number is similar to shelf browse and one way to find books related to the book in which one was interested.
 
 Because PSU Libraries' materials are spread across over two dozen physical libraries, this function would allow one to see related materials (including Annexed items) in ways which aren't possible in the current catalog (which requires one to limit browse to just the current library) or on the physical shelf.
