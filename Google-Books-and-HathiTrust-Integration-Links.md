@@ -14,9 +14,7 @@ where the `<id type>` is oclc and `<id vaule>` is the OCLC number.
 
 The JSON data structure returned is detailed in the documentation.
 
-If one item is returned,  
-If the `{usRightsString}` matches "Full view" then our link is `{itemUrl}` with the link text `Full View`  
-Else our link is `{itemUrl}?urlappend=%3Bsignon=swle:urn:mace:incommon:psu.edu` with the link text `Temporary Access` 
+If one item is returned and `usRightsString` matches `Full view`, then the link is `{itemUrl}` with the link text `Full View, otherwise `{itemUrl}?urlappend=%3Bsignon=swle:urn:mace:incommon:psu.edu` with the link text `Temporary Access`
 
 If more than one item is returned
  
