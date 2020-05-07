@@ -8,14 +8,15 @@ In the classic CAT we used the simple, single-identifier brief API request.
 
 `http://catalog.hathitrust.org/api/volumes/brief/<id type>/<id value>.json`
 
-where the the `<id type>` was oclc and `<id vaule>` we used was the OCLC number.
+where the `<id type>` is oclc and `<id vaule>` is the OCLC number.
 
 `http://catalog.hathitrust.org/api/volumes/brief/oclc/<oclc number>.json`
 
 The JSON data structure returned is detailed in the documentation.
 
-If the one item is returned,  
-If the "usRightsString" matches "Full view" we link to `itemUrl`
+If one item is returned,  
+If the `usRightsString` matches "Full view" then our link is `itemUrl`  
+Else our link is `itemUrl`?urlappend=%3Bsignon=swle:urn:mace:incommon:psu.edu`
 
 
 ## Google Books Integration Documentation
