@@ -20,7 +20,7 @@ Note: The appending of `?urlappend=%3Bsignon=swle:urn:mace:incommon:psu.edu` is 
 
 If more than one item is returned, then the link is `https:\/\/catalog.hathitrust.org\/Record\/{fromRecord}?urlappend=%3Bsignon=swle:urn:mace:incommon:psu.edu` with the link text `View multiple volumes`. 
 
-Note: The appending of `?urlappend=%3Bsignon=swle:urn:mace:incommon:psu.edu` is for the (ETAS) service. When the ETAS is over the urlappend is removed and the link text `Temporary Access` will revert back to `Limited Access`.
+Note: The appending of `?urlappend=%3Bsignon=swle:urn:mace:incommon:psu.edu` is for the (ETAS) service. When the ETAS is over the urlappend section is removed.
 
 
 
