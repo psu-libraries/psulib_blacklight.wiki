@@ -22,7 +22,7 @@ If more than one item is returned, then the link is `https:\/\/catalog.hathitrus
 
 Note: The appending of `?urlappend=%3Bsignon=swle:urn:mace:incommon:psu.edu` is for the (ETAS) service. When the ETAS is over this is removed.
 
-
+HathiTrust logo: https://www.hathitrust.org/documents/hathitrust_logos.eps
 
 ## Google Books Integration Documentation
 
