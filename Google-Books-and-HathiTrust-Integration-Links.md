@@ -14,12 +14,12 @@ where the `<id type>` is oclc and `<id vaule>` is the OCLC number.
 
 The JSON data structure returned is detailed in the documentation.
 
-If one item is returned and `usRightsString` matches `Full view`, then the link is `{itemUrl}` with the link text `Full View`, otherwise `{itemUrl}?urlappend=%3Bsignon=swle:urn:mace:incommon:psu.edu` with the link text `Temporary Access`
+If one item is returned and `usRightsString` matches `Full view`, then the link is `{itemUrl}` with the link text `Full View`, otherwise the link is `{itemUrl}?urlappend=%3Bsignon=swle:urn:mace:incommon:psu.edu` with the link text `Temporary Access`
 
 If more than one item is returned
  
 
-Note: The appending of `?urlappend=%3Bsignon=swle:urn:mace:incommon:psu.edu` is the for the Emergency Temporary Access (ETAS) service. When the ETAS is over `Temporary Access` will revert back to `Limited Access`.
+Note: The appending of `?urlappend=%3Bsignon=swle:urn:mace:incommon:psu.edu` is the for the Emergency Temporary Access (ETAS) service. When the ETAS is over the link text `Temporary Access` will revert back to `Limited Access`.
 
 
 ## Google Books Integration Documentation
