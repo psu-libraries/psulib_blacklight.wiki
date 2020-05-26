@@ -19,3 +19,5 @@ Display the following fields using the same layout as current Bento result:
 See `Box\Discovery Project\Blacklight Catalog\mockups` for `bento-digital-hathitrust.png` and `access-online-bento-blacklight-update.png` which are mockup display ideas. HathiTrust logo may need to be reduced to a square or removed entirely in order to streamline display. We will want simple display which quickly gets users to records.
 
 ## Errors
+
+PR https://git.psu.edu/i-tech/ul/-/merge_requests/144 addresses updating the error message to link to Blacklight instead, which can be done right away anyway.
