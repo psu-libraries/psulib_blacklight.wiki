@@ -2,7 +2,7 @@ Rather than rely on the Summon API as a second-hand method of searching the cata
 
 ## Search
 
-Use simple keyword search
+Use simple keyword search.
 
 ## Display Results
 
