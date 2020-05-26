@@ -13,6 +13,7 @@
     *  [Contextual Links / Continue Your Search In](https://github.com/psu-libraries/psulib_blacklight/wiki/Contextual-Links-and-Continue-Your-Search-In)
     *  [Schema.org Snippet](https://github.com/psu-libraries/psulib_blacklight/wiki/Including-Schema.org-Snippets-in-Single-Item-Code)
     *  [Google Books and HathiTrust Integration](https://github.com/psu-libraries/psulib_blacklight/wiki/Google-Books-and-HathiTrust-Integration-Links)
+    *  [Bento Integration](https://github.com/psu-libraries/psulib_blacklight/wiki/Blacklight-Search-in-Bento)
 *  [Indexing and Display](Indexing-and-Display)
    *  [Sources of CAT data](Sources-of-Data-in-The-CAT)
    *  [Display Fields](Blacklight-Catalog-Fields)
