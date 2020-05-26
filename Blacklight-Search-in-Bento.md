@@ -8,7 +8,7 @@ Use simple keyword search.
 
 Display the following fields using the same layout as current Bento result. Fields labeled NEW below are new to Bento results:
 
-* Title: (problem, we will want equivalent of `title_245ab_tsim` for which we do not have corresponding ssm.)
+* Title: (problem, we will want equivalent of `title_245ab_tsim` for which we do not have corresponding ssm.) Linked to catalog record.
 * Author: `author_person_display_ssm` OR `author_corp_display_ssm` OR `author_meeting_display_ssm` (only one should exist. Consider using "if not exists" type logic to loop through above if we want to be 1000% sure.)
 * Publication statement: `publication_display_ssm`
 * **NEW**: `full_links_struct` if possible, do simple online access link to items which are online, saving the user a click
