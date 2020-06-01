@@ -16,6 +16,7 @@ Note: we will be adding Open Access mapping to the facet, but it is derived from
 | 949m | not in the list of non-ONLINE libraries (see below) | Other |
 | 949m | in the acquisitions list (see below) | On Order |
 | 949m | ZREMOVED or XTERNAL | N/A | 
+| **In Traject Index:** HathiTrust ID | if exists | Online | 
 
 ### Possible Values and Limits on Values
 
