@@ -53,6 +53,13 @@ Display for ETAS items will not change.
 
 Our initial implementation links directly to the ETAS checkout page for individual items. While this is the most efficient way to get patrons to the item they need when a single item exists, it does not support multi-volume and serials items as well. The user will need to backtrack to the catalog record to view all volumes and may become confused. Therefore, the next enhancement involves sending
 
+### Post ETAS Considerations
+
+After the ETAS program ends, we may want to continue the process with two minor alterations:
+
+1. When indexing data, any rows with access: "deny" should no longer add **any** value to access_facet.
+2. Change ETAS text to indicate that one can search inside the item at HathiTrust.
+
 ## HathiTrust Bib API Integration Documentation
 
 Documentation on how to integrate HathiTrust using their [bibliographic API](https://www.hathitrust.org/bib_api).
