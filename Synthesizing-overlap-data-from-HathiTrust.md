@@ -40,3 +40,8 @@ sort -t, -k2 -u hathi_filtered_by_overlap_may.csv > final_overlap_may.csv
 ```
 
 We take this and we import it into our Solr repository to produce links to checkout materials from Hathi based on an existing match to OCLC number and, importantly, to affect the facet for "Access Online" so that patrons can see a much larger set of item available online.
+
+Other useful links:
+
+* [How to Add ETAS Records to Your Catalog](https://www.hathitrust.org/how-to-add-etas-records-to-your-catalog#HathiFiles)
+* [Adding HathiTrust Emergency Access Links](http://blogs.cornell.edu/discoveryandaccess/2020/04/01/adding-hathitrust-emergency-access-links/)
