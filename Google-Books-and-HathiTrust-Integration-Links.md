@@ -29,7 +29,11 @@ In item view, use same display as search result view with additional text: `By s
 
 ### Enhancement: Splitting HathiTrust ETAS and Public Domain
 
+The TSV/CSV column for access contains values: allow, deny, or is blank.
+
 ### Enhancement: Different Links for Mono and Multi/Serial Items
+
+Our initial implementation links directly to the ETAS checkout page for individual items. While this is the most efficient way to get patrons to the item they need when a single item exists, it does not support multi-volume and serials items as well. The user will need to backtrack to the catalog record to view all volumes and may become confused. Therefore, the next enhancement involves sending
 
 ## HathiTrust Bib API Integration Documentation
 
