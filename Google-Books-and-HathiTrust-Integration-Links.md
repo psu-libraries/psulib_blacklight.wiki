@@ -51,7 +51,14 @@ Display for ETAS items will not change.
 
 ### Enhancement: Different Links for Mono and Multi/Serial Items
 
-Our initial implementation links directly to the ETAS checkout page for individual items. While this is the most efficient way to get patrons to the item they need when a single item exists, it does not support multi-volume and serials items as well. The user will need to backtrack to the catalog record to view all volumes and may become confused. Therefore, the next enhancement involves sending
+Our initial implementation links directly to the checkout page (or public domain view) for individual items. While this is the most efficient way to get patrons to the item they need when a single (mono) item exists, it does not support multi-volume and serials records well. The user will need to backtrack to the catalog record to view all volumes and may become confused.
+
+Therefore, the next enhancement involves indexing IDs and generating links dependant on the item type as well as the access type. We can do this by using `htid` for records which are only `item_type`: `mono` and `ht_bib_key` for records which are `item_type`: `multi` or `item_type`: `serial`. In cases where the same OCLC # has both a row with `mono` and a row with either `multi` or `serial`, we will use the `multi/serial` option.
+
+- If item is mono: continue indexing as above. We will index the `htid` to an appropriate field (based on access) and send users directly to the checkout page or scan view.
+- If the item is multi or serial: index the `ht_bib_key` to an a appropriate field (based on access) and send the user to the catalog record.
+
+The link syntax to send the user to the catalog record is: https://catalog.hathitrust.org/Record/`ht_bib_id`?urlappend=%3Bsignon=swle:urn:mace:incommon:psu.edu (once ETAS ends, we can remove `?urlappend=%3Bsignon=swle:urn:mace:incommon:psu.edu`).
 
 ### Post ETAS Considerations
 
