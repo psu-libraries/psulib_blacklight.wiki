@@ -1,4 +1,12 @@
+## Integrating HathiTrust ETAS Links
+
+### Splitting HathiTrust ETAS and Public Domain
+
+### Different Links for Mono and Multi/Serial Items
+
 ## HathiTrust Integration Documentation
+
+### Bib API
 
 Here is the documentation on how to integrate HathiTrust using their [bibliographic API](https://www.hathitrust.org/bib_api).
 
