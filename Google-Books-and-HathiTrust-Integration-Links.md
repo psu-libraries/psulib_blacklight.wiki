@@ -6,7 +6,7 @@ To:
 - remove JavaScript,
 - and include items with HathiTrust Emergency Temporary Access Service links in the Access: Online search and facet,
 
-we will be directly indexing data from the HathiTrust overlap report. See separate documentation on [https://github.com/psu-libraries/psulib_blacklight/wiki/Synthesizing-overlap-data-from-HathiTrust](synthesizing overlap data) which includes links to how others have done similar work.
+we will be directly indexing data from the HathiTrust overlap report. See separate documentation on [synthesizing overlap data](https://github.com/psu-libraries/psulib_blacklight/wiki/Synthesizing-overlap-data-from-HathiTrust) which includes links to how others have done similar work.
 
 ### Indexing
 
