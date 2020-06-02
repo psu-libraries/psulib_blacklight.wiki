@@ -6,7 +6,7 @@ To:
 - remove JavaScript,
 - and include items with HathiTrust Emergency Temporary Access Service links in the Access: Online search and facet,
 
-we will be directly indexing data from the HathiTrust overlap report. See separate documentation on [synthesizing overlap data](https://github.com/psu-libraries/psulib_blacklight/wiki/Synthesizing-overlap-data-from-HathiTrust) which includes links to how others have done similar work.
+we will be directly indexing data from the HathiTrust overlap report. See separate documentation on [synthesizing overlap data](https://github.com/psu-libraries/psulib_blacklight/wiki/Synthesizing-overlap-data-from-HathiTrust) which includes links to how others have done similar work. Initial implementation will treat items with `access: allow` and `access: deny` (in the HathiTrust overlap report) the same. See [splitting ETAS and public domain below for more info](https://github.com/psu-libraries/psulib_blacklight/wiki/Google-Books-and-HathiTrust-Integration-Links#enhancement-splitting-hathitrust-etas-and-public-domain).
 
 ### Indexing
 
@@ -15,11 +15,11 @@ Our CSV currently pairs OCLC number and `htid`. For each Solr entry with an OCLC
 | field | data |
 | --- | --- |
 | access_facet | Online |
-| ht_id| CSV htid value |
+| ht_id | CSV htid value |
 
 (Note: `ht_id` is a placeholder field name for the HathiTrust Item ID)
 
-### Display
+### Initial Display
 
 Use `ht_id` to generate links to the resource using the following structure: `https://hdl.handle.net/2027/`ht_id`?urlappend=%3Bsignon=swle:urn:mace:incommon:psu.edu`
 
@@ -29,7 +29,25 @@ In item view, use same display as search result view with additional text: `By s
 
 ### Enhancement: Splitting HathiTrust ETAS and Public Domain
 
-The TSV/CSV column for access contains values: allow, deny, or is blank.
+Besides items temporarily available through the ETAS program, HathiTrust contains many public domain works. These do not require the user to check them out or otherwise be affiliated with Penn State. In the interest of clarity and extending usability, we should simply direct users straight to these items, rather
+
+To get this data, use the CSV column for access. Access contains the following values: allow, deny, or is blank.
+
+- Allow - the item has always been open.
+- Deny - the item is normally restricted. Items whose access is Deny are what has become available via ETAS.
+- Blank - the record doesn't have a match in HathiTrust.
+
+Our existing process filters out records with no value in access. Split the CSV into two CSVs, one with access allow and one with access deny. Index as described above, but distinguish in index field names between items which are only available through ETAS and items which are always available. 
+
+#### Display for Public Domain Items
+
+Link to the item using the url: https://hdl.handle.net/2027/`ht_open_id` where `ht_open_id` represents the `ht_id` of an object which is always open.
+
+Link text in search results should be changed to: `Access digital copy through HathiTrust`
+
+Link text in item page should be changed to: `Access digital copy through HathiTrust` and explainer text removed.
+
+Display for ETAS items will not change.
 
 ### Enhancement: Different Links for Mono and Multi/Serial Items
 
