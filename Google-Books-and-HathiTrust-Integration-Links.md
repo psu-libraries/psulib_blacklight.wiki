@@ -14,7 +14,7 @@ Our CSV currently pairs OCLC number and `htid`. For each Solr entry with an OCLC
 
 | field | data |
 | --- | --- |
-| access_facet | `Online` |
+| access_facet | Online |
 | ht_id| CSV htid value |
 
 (Note: `ht_id` is a placeholder field name for the HathiTrust Item ID)
@@ -25,7 +25,7 @@ Use `ht_id` to generate links to the resource using the following structure: `ht
 
 In search result view, display box with HathiTrust logo and link with text `Check out digital copy through HathiTrust`
 
-In `By special arrangement in response to the COVID-19 pandemic, patrons may access this resource online through the HathiTrust Emergency Temporary Access Service.`
+In item view, use same display as search result view with additional text: `By special arrangement in response to the COVID-19 pandemic, patrons may access this resource online through the HathiTrust Emergency Temporary Access Service.`
 
 ### Enhancement: Splitting HathiTrust ETAS and Public Domain
 
