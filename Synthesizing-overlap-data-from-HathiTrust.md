@@ -2,7 +2,7 @@ We are providing links for full text online digital copies of physical books in 
 
 Thanks to Chad Nelson from Temple University Libraries for posting [this article](https://chads.space/words/libraries/2020/04/27/temple-libraries-hathi-trust.html) on his process for this which we cribbed from heavily. Below are steps very similar to Chad's with a couple small changes:
 
-## Hathi full dataset process
+## HathiTrust full data process
 
 Pare the large file down to just the needed data (`htid` and `oclc`) with:
 
@@ -17,7 +17,7 @@ csvgrep -c 1,2 -r ".+" | \
 sort | uniq > hathi_full_dedupe_may.csv
 ```
 
-## Overlap report
+## Overlap report data process
 
 Take the overlap report HathiTrust provides and extract the unique set of OCLC numbers:
 
@@ -25,6 +25,8 @@ Take the overlap report HathiTrust provides and extract the unique set of OCLC n
 csvgrep -t -c 4 -r ".+" overlap_20200518_psu.tsv | \
   csvcut -c 1 | sort | uniq  > overlap_all_unique_may.csv
 ```
+
+## Synthesize
 
 Then filter the pared down Hathi data using the overlap OCLC numbers as the filter input:
 
