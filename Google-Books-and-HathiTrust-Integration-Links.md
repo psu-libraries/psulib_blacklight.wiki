@@ -1,8 +1,35 @@
 ## Integrating HathiTrust ETAS Links
 
-### Splitting HathiTrust ETAS and Public Domain
+To:
 
-### Different Links for Mono and Multi/Serial Items
+- improve load time,
+- remove JavaScript,
+- and include items with HathiTrust Emergency Temporary Access Service links in the Access: Online search and facet,
+
+we will be directly indexing data from the HathiTrust overlap report. See separate documentation on [https://github.com/psu-libraries/psulib_blacklight/wiki/Synthesizing-overlap-data-from-HathiTrust](synthesizing overlap data) which includes links to how others have done similar work.
+
+### Indexing
+
+Our CSV currently pairs OCLC number and `htid`. For each Solr entry with an OCLC number in the CSV, add the following fields to the Solr entry:
+
+| field | data |
+| --- | --- |
+| access_facet | `Online` |
+| ht_id| CSV htid value |
+
+(Note: `ht_id` is a placeholder field name for the HathiTrust Item ID)
+
+### Display
+
+Use `ht_id` to generate links to the resource using the following structure: `https://hdl.handle.net/2027/`ht_id`?urlappend=%3Bsignon=swle:urn:mace:incommon:psu.edu`
+
+In search result view, display box with HathiTrust logo and link with text `Check out digital copy through HathiTrust`
+
+In `By special arrangement in response to the COVID-19 pandemic, patrons may access this resource online through the HathiTrust Emergency Temporary Access Service.`
+
+### Enhancement: Splitting HathiTrust ETAS and Public Domain
+
+### Enhancement: Different Links for Mono and Multi/Serial Items
 
 ## HathiTrust Bib API Integration Documentation
 
