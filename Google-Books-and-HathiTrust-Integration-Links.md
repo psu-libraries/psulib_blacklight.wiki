@@ -4,11 +4,9 @@
 
 ### Different Links for Mono and Multi/Serial Items
 
-## HathiTrust Integration Documentation
+## HathiTrust Bib API Integration Documentation
 
-### Bib API
-
-Here is the documentation on how to integrate HathiTrust using their [bibliographic API](https://www.hathitrust.org/bib_api).
+Documentation on how to integrate HathiTrust using their [bibliographic API](https://www.hathitrust.org/bib_api).
 
 ### Classic CAT
 
