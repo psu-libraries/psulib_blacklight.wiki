@@ -19,7 +19,7 @@ sort | uniq > hathi_full_dedupe_may.csv
 
 ## Overlap report data process
 
-Take the overlap report HathiTrust provides and extract the unique set of OCLC numbers for records that have either some value for `access` (which would be `allow` or `deny`). The `deny` values are the ones available to checkout through ETAS:
+Take the overlap report HathiTrust provides and extract the unique set of OCLC numbers for records that have some value for `access` (which would be `allow` or `deny`). The `deny` values are the ones available to checkout through ETAS:
 
 ```sh
 csvgrep -t -c 4 -r ".+" overlap_20200518_psu.tsv | \
