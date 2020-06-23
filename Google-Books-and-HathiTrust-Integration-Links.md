@@ -29,23 +29,23 @@ In item view, use same display as search result view with additional text: `By s
 
 ### Enhancement: Splitting HathiTrust ETAS and Public Domain
 
-Besides items temporarily available through the ETAS program, HathiTrust contains many public domain works. These do not require the user to check them out or otherwise be affiliated with Penn State. In the interest of clarity and extending usability, we should simply direct users straight to these items, rather
+Besides items temporarily available through the ETAS program, HathiTrust contains many public domain works. These do not require the user to check them out or otherwise be affiliated with Penn State. In the interest of clarity and extending usability, we should simply direct users straight to these items, rather.
 
-To get this data, use the CSV column for access. Access contains the following values: allow, deny, or is blank.
+To get this data, we use the column for access in overlap file. Access contains the following values: allow, deny, or is blank.
 
-- Allow - the item has always been open.
-- Deny - the item is normally restricted. Items whose access is Deny are what has become available via ETAS.
-- Blank - the record doesn't have a match in HathiTrust.
+- `Allow` - the item has always been open.
+- `Deny` - the item is normally restricted. Items whose access is Deny are what has become available via ETAS.
+- `Blank` - the record doesn't have a match in HathiTrust.
 
-Our existing process filters out records with no value in access. Split the CSV into two CSVs, one with access allow and one with access deny. Index as described above, but distinguish in index field names between items which are only available through ETAS and items which are always available. 
+Hathi items are indexed with access values `allow` and `deny` filtering out the `blank` ones, to distinguish items only available through ETAS and items which are always available. 
 
 #### Display for Public Domain Items
+ 
+- Link to the item using the url: https://hdl.handle.net/2027/`ht_id` where `ht_id` of an object which is always open.
+- Link text in search results should be changed to: `Access digital copy through HathiTrust`
+- Link text in item page should be changed to: `Access digital copy through HathiTrust` and explainer text removed.
 
-Link to the item using the url: https://hdl.handle.net/2027/`ht_open_id` where `ht_open_id` represents the `ht_id` of an object which is always open.
-
-Link text in search results should be changed to: `Access digital copy through HathiTrust`
-
-Link text in item page should be changed to: `Access digital copy through HathiTrust` and explainer text removed.
+#### Display for ETAS
 
 Display for ETAS items will not change.
 
@@ -55,7 +55,7 @@ Our initial implementation links directly to the checkout page (or public domain
 
 Therefore, the next enhancement involves indexing IDs and generating links dependant on the item type as well as the access type. We can do this by using `htid` for records which are only `item_type`: `mono` and `ht_bib_key` for records which are `item_type`: `multi` or `item_type`: `serial`. In cases where the same OCLC # has both a row with `mono` and a row with either `multi` or `serial`, we will use the `multi/serial` option.
 
-- If item is mono: continue indexing as above. We will index the `htid` to an appropriate field (based on access) and send users directly to the checkout page or scan view.
+- If item is mono: index the `htid` to an appropriate field (based on access) and send users directly to the checkout page or scan view.
 - If the item is multi or serial: index the `ht_bib_key` to an a appropriate field (based on access) and send the user to the catalog record.
 
 The link syntax to send the user to the catalog record is: https://catalog.hathitrust.org/Record/`ht_bib_id`?urlappend=%3Bsignon=swle:urn:mace:incommon:psu.edu (once ETAS ends, we can remove `?urlappend=%3Bsignon=swle:urn:mace:incommon:psu.edu`).
