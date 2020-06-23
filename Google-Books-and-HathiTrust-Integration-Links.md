@@ -52,9 +52,7 @@ Our initial implementation links directly to the checkout page (or public domain
 Therefore, the next enhancement involves indexing IDs and generating links dependant on the item type as well as the access type. We can do this by using `htid` for records which are only `item_type`: `mono` and `ht_bib_key` for records which are `item_type`: `multi` or `item_type`: `serial`. In cases where the same OCLC # has both a row with `mono` and a row with either `multi` or `serial`, we will use the `multi/serial` option.
 
 - If item is mono: index the `htid` to an appropriate field (based on access) and send users directly to the checkout page or scan view.
-- If the item is multi or serial: index the `ht_bib_key` to an a appropriate field (based on access) and send the user to the catalog record.
-
-The link syntax to send the user to the catalog record is: https://catalog.hathitrust.org/Record/`ht_bib_id`?urlappend=%3Bsignon=swle:urn:mace:incommon:psu.edu (once ETAS ends, we can remove `?urlappend=%3Bsignon=swle:urn:mace:incommon:psu.edu`).
+- If the item is multi or serial: index the `ht_bib_key` to an a appropriate field (based on access) and send the user to the catalog record. The link syntax to send the user to the catalog record is: `https://catalog.hathitrust.org/Record/<ht_bib_key>?urlappend=%3Bsignon=swle:urn:mace:incommon:psu.edu`. Once ETAS ends, we can remove `?urlappend=%3Bsignon=swle:urn:mace:incommon:psu.edu`.
 
 ### Post ETAS Considerations
 
