@@ -19,7 +19,7 @@ Our final CSV pairs OCLC number and `htid`, `ht_bib_key` and `access` to be inde
 
 ### Initial Display
 
-- Use `ht_id` to generate links to the resource using the following structure: `https://hdl.handle.net/2027/`ht_id`?urlappend=%3Bsignon=swle:urn:mace:incommon:psu.edu`
+- Use `ht_id` to generate links to the resource using the following structure: `https://hdl.handle.net/2027/<ht_id>?urlappend=%3Bsignon=swle:urn:mace:incommon:psu.edu`
 - In search result view, display box with HathiTrust logo and link with text `Check out digital copy through HathiTrust`
 - In item view, use same display as search result view with additional text: `By special arrangement in response to the COVID-19 pandemic, patrons may access this resource online through the HathiTrust Emergency Temporary Access Service.`
 
