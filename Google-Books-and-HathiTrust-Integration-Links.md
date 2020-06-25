@@ -60,6 +60,7 @@ After the ETAS program ends, we may want to continue the process with two minor 
 
 1. When indexing data, any rows with access: "deny" should no longer add **any** value to access_facet.
 2. Change ETAS text to indicate that one can search inside the item at HathiTrust.
+3. Remove `?urlappend=%3Bsignon=swle:urn:mace:incommon:psu.edu` from the urls.
 
 ## HathiTrust Bib API Integration Documentation
 
