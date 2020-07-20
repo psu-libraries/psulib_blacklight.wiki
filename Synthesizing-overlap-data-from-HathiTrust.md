@@ -47,27 +47,27 @@ Then filter the pared down Hathi data using the overlap OCLC numbers as the filt
 
 1. Split the overlap report by item_type: mono and multi/serial
 
-```sh
-csvgrep -H -c 2 -m "mono" overlap_all_unique.csv | \
-csvcut -c 1 | \
-sort | uniq  > overlap_mono_unique.csv`
-
-csvgrep -H -c 2 -m "mono" -i overlap_all_unique.csv | \
-csvcut -c 1 | \
-sort | uniq  > overlap_multi_unique.csv`
-```
+  ```sh
+  csvgrep -H -c 2 -m "mono" overlap_all_unique.csv | \
+  csvcut -c 1 | \
+  sort | uniq  > overlap_mono_unique.csv`
+  
+  csvgrep -H -c 2 -m "mono" -i overlap_all_unique.csv | \
+  csvcut -c 1 | \
+  sort | uniq  > overlap_multi_unique.csv`
+  ```
 
 1. Filter the pared down HathiTrust data using the overlap OCLC numbers as the filter input:
 
-```sh
-csvgrep -c 1 -f overlap_mono_unique.csv hathi_full_dedupe_with_headers.csv | \
-csvcut -C 3 | \
-sort | uniq > final_hathi_mono_overlap.csv`
-
-csvgrep -c 1 -f overlap_multi_unique.csv hathi_full_dedupe_with_headers.csv | \
-csvcut -C 2 | \
-sort | uniq > final_hathi_multi_overlap.csv
-```
+  ```sh
+  csvgrep -c 1 -f overlap_mono_unique.csv hathi_full_dedupe_with_headers.csv | \
+  csvcut -C 3 | \
+  sort | uniq > final_hathi_mono_overlap.csv`
+  
+  csvgrep -c 1 -f overlap_multi_unique.csv hathi_full_dedupe_with_headers.csv | \
+  csvcut -C 2 | \
+  sort | uniq > final_hathi_multi_overlap.csv
+  ```
 
 We take these two files and import them into our Solr repository to produce links to checkout materials from Hathi based on an existing match to OCLC number and, importantly, to affect the facet for "Access Online" so that patrons can see a much larger set of item available online.
 
