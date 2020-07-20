@@ -4,44 +4,72 @@ Thanks to Chad Nelson from Temple University Libraries for posting [this article
 
 ## HathiTrust full data process
 
-Pare the large file down to just the needed data (`htid` and `oclc`) with:
+1. Download the monthly HathiTrust file from the [HathiFiles page](https://www.hathitrust.org/sites/www.hathitrust.org/files/hathifiles/).
+1. Pare the monthly file down to just the needed data: OCLC number, HathiTrust id, HathiTrust bib_key and HathiTurst access code
+   1. csvcut to limit to just the needed columns
+   1. csvgrep to eliminate rows without required fields (compact)
+   1. sort and uniq to eliminate duplicates  
 
-1. csvcut to limit to just the needed columns (htid and oclc)
-1. csvgrep to eliminate rows without required fields (compact)
-1. sort and uniq to eliminate duplicates (sort by htid, delete duplicate rows)
+   ```sh
+   gunzip -c hathi_full_#{args[:period]}.txt.gz | \
+   csvcut -t -c 8,1,4,2 -z 1310720 | \
+   csvgrep -c 1,2,3,4 -r ".+" | \
+   sort | uniq > hathi_all_dedupe.csv
+   ```
+1. Process the lines with multiple oclc's 
+   1. Extract lines with multiple oclc's
 
-```sh
-gunzip -c hathi_full_20200501.txt.gz |  \
-csvcut -t -c 1,8 -z 1310720 | \
-csvgrep -c 1,2 -r ".+" | \
-sort | uniq > hathi_full_dedupe_may.csv
-```
+   ```sh
+   csvgrep -c 1 -r "," hathi_all_dedupe_with_headers.csv > hathi_multi_oclc.csv
+   ```
+
+   1. Split multiple oclc's
+   1. Merge splitted lines to deduped full file and add back headers
+
+   ```sh
+   csvgrep -c 1 -r "," -i hathi_all_dedupe_with_headers.csv > hathi_single_oclc.csv
+   cat hathi_single_oclc.csv hathi_multi_oclc_split.csv > hathi_full_dedupe_with_headers.csv
+   ```
 
 ## Overlap report data process
 
 Take the overlap report HathiTrust provides and extract the unique set of OCLC numbers for records that have some value for `access` (which would be `allow` or `deny`). The `deny` values are the ones available to checkout through ETAS:
 
 ```sh
-csvgrep -t -c 4 -r ".+" overlap_20200518_psu.tsv | \
-  csvcut -c 1 | sort | uniq  > overlap_all_unique_may.csv
+csvgrep -t -c 4 -r ".+" #{args[:overlap_file]} | \
+csvcut -c 1,3 | \
+sort | uniq  > overlap_all_unique.csv`
 ```
 
 ## Synthesize
 
 Then filter the pared down Hathi data using the overlap OCLC numbers as the filter input:
 
-```sh
-csvgrep -c 2 -f overlap_all_unique_may.csv \
-  hathi_full_dedupe_may.csv > hathi_filtered_by_overlap_may.csv
-```
-
-Reduce the filtered overlap report to just pairs with unique oclc, first wins:
+1. Split the overlap report by item_type: mono and multi/serial
 
 ```sh
-sort -t, -k2 -u hathi_filtered_by_overlap_may.csv > final_overlap_may.csv
+csvgrep -H -c 2 -m "mono" overlap_all_unique.csv | \
+csvcut -c 1 | \
+sort | uniq  > overlap_mono_unique.csv`
+
+csvgrep -H -c 2 -m "mono" -i overlap_all_unique.csv | \
+csvcut -c 1 | \
+sort | uniq  > overlap_multi_unique.csv`
 ```
 
-We take this and we import it into our Solr repository to produce links to checkout materials from Hathi based on an existing match to OCLC number and, importantly, to affect the facet for "Access Online" so that patrons can see a much larger set of item available online.
+1. Filter the pared down HathiTrust data using the overlap OCLC numbers as the filter input:
+
+```sh
+csvgrep -c 1 -f overlap_mono_unique.csv hathi_full_dedupe_with_headers.csv | \
+csvcut -C 3 | \
+sort | uniq > final_hathi_mono_overlap.csv`
+
+csvgrep -c 1 -f overlap_multi_unique.csv hathi_full_dedupe_with_headers.csv | \
+csvcut -C 2 | \
+sort | uniq > final_hathi_multi_overlap.csv
+```
+
+We take these two files and import them into our Solr repository to produce links to checkout materials from Hathi based on an existing match to OCLC number and, importantly, to affect the facet for "Access Online" so that patrons can see a much larger set of item available online.
 
 Other useful links:
 
