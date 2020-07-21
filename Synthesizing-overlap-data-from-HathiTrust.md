@@ -69,7 +69,9 @@ Then filter the pared down Hathi data using the overlap OCLC numbers as the filt
    sort | uniq > final_hathi_multi_overlap.csv
    ```
 
-We take these two files and import them into our Solr repository to produce links to checkout materials from Hathi based on an existing match to OCLC number and, importantly, to affect the facet for "Access Online" so that patrons can see a much larger set of item available online.
+To generate these two files locally, run `RUBY_ENVIRONMENT=dev bundle exec rake hathitrust:process_hathi_overlap` on `psulib_traject` repo. Make sure to edit `hathi_overlap_path`, `hathi_load_period` and `overlap_file` settings if needed before running the `hathitrust:process_hathi_overlap` task. 
+
+Upload these two files to blackcat01qa to import them into our Solr repository to produce links to checkout materials from Hathi based on an existing match to OCLC number and, importantly, to affect the facet for "Access Online" so that patrons can see a much larger set of item available online.
 
 Other useful links:
 
