@@ -4,7 +4,7 @@ Thanks to Chad Nelson from Temple University Libraries for posting [this article
 
 ## HathiTrust full data process
 
-1. Download the monthly HathiTrust file from the [HathiFiles page](https://www.hathitrust.org/sites/www.hathitrust.org/files/hathifiles/).
+1. Download the monthly HathiTrust file from the [HathiFiles page](https://www.hathitrust.org/hathifiles).
 1. Pare the monthly file down to just the needed data: OCLC number, HathiTrust id, HathiTrust bib_key and HathiTurst access code
    1. csvcut to limit to just the needed columns
    1. csvgrep to eliminate rows without required fields (compact)
