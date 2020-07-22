@@ -11,7 +11,7 @@ Some goals of title indexing:
 | marc field | description |
 | :--- | :--- |
 | 245 | main title | 
-| 130 / 240 / 730 |  uniform title (a standardized form of the title with different intensities) |
+| 130 / 240 |  uniform title (a standardized form of the title with different intensities) |
 | 210 |  abbreviated title |
 | 222 | key title | 
 | 242 | translation of title by cataloging agency |
@@ -108,7 +108,7 @@ Some goals of title indexing:
 - **Item Lead Statement** (no label) display `245abcfgknps` *or* the vernacular title if there is one.   
   This should be used for the main title display on a record page and the linked title in a search result. No label, this is the main heading.
 - **Title** display `245abcfgknps` in the case that the Item Lead Statement is vernacular. In search results and at the item level. 
-- **Uniform Title** display `130adfklmnoprs:240adfklmnoprs:730ai` including vernacular. Uniform titles are a common way of referring to a work which can be called many things. _Item level only_.
+- **Uniform Title** display `130adfklmnoprs:240adfklmnopr` including vernacular. Uniform titles are a common way of referring to a work which can be called many things. _Item level only_.
 - **Additional Titles** display `210ab:246iabfgnp:247abcdefgnp` including vernacular. These include abbreviated/sub/alternate/former titles. _Item level only_.
 - **Related Titles** display `730adfgiklmnoprst3:740anp` including vernacular. These include added entry titles and uncontrolled/alternate titles. _Item level only_.
 - **Series Title** display `490avlx3:440anpvx` not including vernacular. _Item level only_.
