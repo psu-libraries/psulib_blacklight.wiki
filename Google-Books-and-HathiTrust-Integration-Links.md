@@ -35,6 +35,14 @@ To get this data, we use the column for access in overlap file. Access contains 
 
 Hathi items are indexed with access values `allow` and `deny` filtering out the `blank` ones, to distinguish items only available through ETAS and items which are always available. 
 
+#### Curbside Pickup Change of Logic for Public Domain
+
+**Update: 2020-08-05**
+
+During ETAS-only, we had prioritized public domain status when creating links (if `allow` AND `deny`, then `allow`). Now that we are implementing curbside pickup, we need to reverse this logic (if `allow` AND `deny`, then `deny`) as we are using deny/etas status to suppress the "I Want It" button. If an item's status is _only_ `allow`, we will continue to treat it as public domain.
+
+This will need to be reverted if we a) completely close the libraries again, b) switch to the post-ETAS public domain vs. search inside practice.
+
 #### Display for Public Domain Items
  
 - Link to the item using the url: https://hdl.handle.net/2027/`ht_id` where `ht_id` of an object which is always open.
@@ -58,7 +66,7 @@ Therefore, the next enhancement involves indexing IDs and generating links depen
 
 After the ETAS program ends, we may want to continue the process with two minor alterations:
 
-1. When indexing data, any rows with access: "deny" should no longer add **any** value to access_facet.
+1. When indexing data, any rows only with access: "deny" should no longer add **any** value to access_facet.
 2. Remove ETAS explainer text and change the link text as `Search inside at HathiTrust` to indicate that one can search inside the item at HathiTrust.
 3. Remove `?urlappend=%3Bsignon=swle:urn:mace:incommon:psu.edu` from the urls.
 
