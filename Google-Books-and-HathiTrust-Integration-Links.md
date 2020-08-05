@@ -45,7 +45,8 @@ This will need to be reverted if we a) completely close the libraries again, b) 
 
 #### Display for Public Domain Items
  
-- Link to the item using the url: https://hdl.handle.net/2027/`ht_id` where `ht_id` of an object which is always open.
+- Mono records: Link to the item using the url: https://hdl.handle.net/2027/`ht_id` where `ht_id` of an object which is always open.
+- Multi/Serial records: Link to the item using the url: https://catalog.hathitrust.org/Record/`ht_bib_key`.
 - Link text in search results should be changed to: `Access digital copy through HathiTrust`
 - Link text in item page should be changed to: `Access digital copy through HathiTrust` and explainer text removed.
 
