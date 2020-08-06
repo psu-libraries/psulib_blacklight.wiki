@@ -39,9 +39,15 @@ Hathi items are indexed with access values `allow` and `deny` filtering out the 
 
 **Update: 2020-08-05**
 
-During ETAS-only, we had prioritized public domain status when creating links (if `allow` AND `deny`, then `allow`). Now that we are implementing curbside pickup, we need to reverse this logic (if `allow` AND `deny`, then `deny`) as we are using deny/etas status to suppress the "I Want It" button. If an item's status is _only_ `allow`, we will continue to treat it as public domain.
+For Multi/Serial Records:
+
+During ETAS-only, we had prioritized public domain status when creating hathi links (if `allow` AND `deny`, then `allow`). Now that we are implementing curbside pickup, we need to reverse this logic (if `allow` AND `deny`, then `deny`) as we are using deny/etas status to suppress the "I Want It" button. If an item's status is _only_ `allow`, we will continue to treat it as public domain.
 
 This will need to be reverted if we a) completely close the libraries again, b) switch to the post-ETAS public domain vs. search inside practice.
+
+For Mono Records:
+
+We will keep prioritizing public domain status when creating hathi links (if `allow` AND `deny`, then `allow`).
 
 #### Display for Public Domain Items
  
