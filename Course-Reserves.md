@@ -10,6 +10,8 @@ Behaviors:
 * Selecting a course will take you to a list of records for items currently on course reserve for that course.
 * Viewing a record which has at least one item currently on course reserve will display some kind of course reserve link as well as the normal availability
 
+We will also want to replace the form for placing items on Course Reserves: https://libraries.psu.edu/psulib_eres/bookres
+
 # Current Nature of Course Reserves
 
 We have two kinds of thing which go on course reserve. The first is existing records, when we already have something, with a full bib record (or purchase the item but get the full bib record), and then put one or more copies on reserve. The second are brief title records, which include title/author/maybe some notes. These are created for items which are specifically added to the catalog to be put on course reserve. They generally are shadowed.
