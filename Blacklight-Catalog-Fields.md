@@ -77,7 +77,7 @@ We will also
 | Copyright Date | highest | primary |  |
 | Edition | highest | primary |  |
 | Physical Description (300/340) | highest | primary |  |
-| Additional Creators | high | primary | [temp note: moved up] |
+| Additional Creators | high | primary | |
 | Series Title | high | secondary |  |
 | Language | high | secondary |  |
 | Language Note | high | secondary |  |
@@ -109,9 +109,10 @@ Also the fields in https://github.com/psu-libraries/psulib_traject/issues/23 |
 | Related Titles | medium | tertiary | |
 | Duration | medium | tertiary | |
 | Publication Frequency | medium | tertiary | |
-| Finding Aid Note | medium | tertiary | [temporary note: moved] |
-| Provenance | medium | tertiary | [temporary note: moved] |
-| Dissertation Note | medium | tertiary |[temporary note: moved] |
+| Collection | medium | tertiary | [temporary note: added 2020-09-22] |
+| Finding Aid Note | medium | tertiary | |
+| Provenance | medium | tertiary | |
+| Dissertation Note | medium | tertiary | |
 | Audience (385) | low | tertiary | |
 | Reading Grade | low | tertiary | |
 | Interest Age | low | tertiary | |
@@ -123,12 +124,12 @@ Also the fields in https://github.com/psu-libraries/psulib_traject/issues/23 |
 | Medium of Performance | low | tertiary | |
 | Video File Characteristics | low | tertiary | |
 | Scale Note for Graphic Material | low | tertiary | |
-| Cartographic Mathematical Data | low | tertiary | |
+| Cartographic Mathematical Data | low | tertiary | [temporary note: added 2020-09-22] |
 | Digital File Characteristics | low | tertiary | |
 | Form of Work | low | tertiary | |
 | Audience Note | low | tertiary | |
 | Note | low | tertiary | |
-| Other Edition | low | tertiary | |
+| Other Edition | low | tertiary | [temporary note: added 2020-09-22] |
 | Bibliography Note | low | tertiary | |
 | With [501] | low | tertiary | |
 | Creation/Production Credits Note | low | tertiary | |
@@ -166,7 +167,7 @@ Also the fields in https://github.com/psu-libraries/psulib_traject/issues/23 |
 | Accumulation/Use | low | tertiary | |
 | Exhibitions | low | tertiary | |
 | Awards | low | tertiary | |
-| Binding Notes | medium | tertiary | (but these are so potentially big that they should stay lower) |
+| Binding Notes | medium | tertiary | |
 | Indexed By | low | tertiary | |
 | Selectively Indexed By | low | tertiary | |
 | Reviewed/Cited In | low | tertiary | |
