@@ -24,6 +24,7 @@ Some goals of title indexing:
 | 740 | added entry - uncontrolled/alternate title | 
 | 76x-78x subfield `st` | linking entry fields - uniform title and title |
 | 790-798 | local added entry - personal name / corporate name / meeting name / uniform title |
+| 793a | collection - this is keyword indexed already via previous row, but index for display as well |
 
 ## Title Search
 - Main Title
@@ -108,10 +109,11 @@ Some goals of title indexing:
 - **Item Lead Statement** (no label) display `245abcfgknps` *or* the vernacular title if there is one.   
   This should be used for the main title display on a record page and the linked title in a search result. No label, this is the main heading.
 - **Title** display `245abcfgknps` in the case that the Item Lead Statement is vernacular. In search results and at the item level. 
-- **Uniform Title** display `130adfklmnoprs:240adfklmnopr` including vernacular. Uniform titles are a common way of referring to a work which can be called many things. _Item level only_.
-- **Additional Titles** display `210ab:246iabfgnp:247abcdefgnp` including vernacular. These include abbreviated/sub/alternate/former titles. _Item level only_.
-- **Related Titles** display `730adfgiklmnoprst3:740anp` including vernacular. These include added entry titles and uncontrolled/alternate titles. _Item level only_.
-- **Series Title** display `490avlx3:440anpvx` not including vernacular. _Item level only_.
+- **Uniform Title** display `130adfklmnoprs:240adfklmnopr` including vernacular. Uniform titles are a common way of referring to a work which can be called many things.
+- **Additional Titles** display `210ab:246iabfgnp:247abcdefgnp` including vernacular. These include abbreviated/sub/alternate/former titles.
+- **Related Titles** display `730adfgiklmnoprst3:740anp` including vernacular. These include added entry titles and uncontrolled/alternate titles.
+- **Series Title** display `490avlx3:440anpvx` not including vernacular.
+- **Collection** display `793a`.
 
 ## Title Sort
 - Using `marc_sortable_title`: 245 a and b, with non-filing characters stripped off.
