@@ -128,6 +128,7 @@ Also the fields in https://github.com/psu-libraries/psulib_traject/issues/23 |
 | Form of Work | low | tertiary | |
 | Audience Note | low | tertiary | |
 | Note | low | tertiary | |
+| Other Edition | low | tertiary | |
 | Bibliography Note | low | tertiary | |
 | With [501] | low | tertiary | |
 | Creation/Production Credits Note | low | tertiary | |
