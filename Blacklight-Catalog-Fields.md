@@ -109,7 +109,7 @@ Also the fields in https://github.com/psu-libraries/psulib_traject/issues/23 |
 | Related Titles | medium | tertiary | |
 | Duration | medium | tertiary | |
 | Publication Frequency | medium | tertiary | |
-| Collection | medium | tertiary | [temporary note: added 2020-09-22] |
+| Collection | medium | tertiary | Link to quote keyword search for the collection [temporary note: added 2020-09-22] |
 | Finding Aid Note | medium | tertiary | |
 | Provenance | medium | tertiary | |
 | Dissertation Note | medium | tertiary | |
