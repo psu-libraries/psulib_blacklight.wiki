@@ -14,6 +14,7 @@ Although this info can be recorded in a number of places and mean a number of th
 | 264 | \*2 | information about how the work was distributed |
 | 264 | \*3 | Information about how the work was manufactured |
 | 264 | \*4 | Just the copyright date in subfield c. Of note, this may be in [ ] with c or with a copyright symbol or other prefix, not solely a 4-digit year date |
+| 775 | 0* | other edition entry, contains data about other editions of a work by the same publisher |
 
 No record should have both a 260 and a 264.
 
@@ -34,6 +35,7 @@ If there is a 264, there may be more than 1 of them. For the search results, we'
   * `Edition` - `edition_display_ssm` - `250ab3`
   * `Copyright Date` - `copyright_display_ssm` - `264|*4|c`
   * `Cartographic Mathematical Data` - `cartographic_math_display_ssm` - `255abcdefg`
+  * `Other Edition` - `other_edition_display_ssm` - `775|0*|iabcdefghikmnors`
 
 ## Publication Year Facet
 
