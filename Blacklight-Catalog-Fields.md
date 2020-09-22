@@ -123,6 +123,7 @@ Also the fields in https://github.com/psu-libraries/psulib_traject/issues/23 |
 | Medium of Performance | low | tertiary | |
 | Video File Characteristics | low | tertiary | |
 | Scale Note for Graphic Material | low | tertiary | |
+| Cartographic Mathematical Data | low | tertiary | |
 | Digital File Characteristics | low | tertiary | |
 | Form of Work | low | tertiary | |
 | Audience Note | low | tertiary | |
