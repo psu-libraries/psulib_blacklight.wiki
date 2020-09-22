@@ -7,6 +7,7 @@ Although this info can be recorded in a number of places and mean a number of th
 | MARC field | indicators | description |
 | --- | --- | --- |
 | 250 | n/a | edition statement |
+| 255 | n/a | cartographic mathematical data |
 | 260 | n/a | original publication statement. later broken out by 264 to handle multiple types of info using indicators |
 | 264 | \*0 | information about how the work was produced |
 | 264 | \*1 | publication statement |
@@ -32,6 +33,7 @@ If there is a 264, there may be more than 1 of them. For the search results, we'
   * `Published` - `overall_imprint_display_ssm` - `260abcefg3:264|*0|abc3:264|*1|abc3:264|*2|abc3:264|*3|abc3`
   * `Edition` - `edition_display_ssm` - `250ab3`
   * `Copyright Date` - `copyright_display_ssm` - `264|*4|c`
+  * `Cartographic Mathematical Data` - `cartographic_math_display_ssm` - `255abcdefg`
 
 ## Publication Year Facet
 
