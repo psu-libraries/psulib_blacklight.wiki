@@ -35,7 +35,7 @@ If there is a 264, there may be more than 1 of them. For the search results, we'
   * `Edition` - `edition_display_ssm` - `250ab3`
   * `Copyright Date` - `copyright_display_ssm` - `264|*4|c`
   * `Cartographic Mathematical Data` - `cartographic_math_display_ssm` - `255abcdefg`
-  * `Other Edition` - `other_edition_display_ssm` - `775|0*|iabcdefghikmnors`
+  * `Other Edition` - `other_edition_display_ssm` - `775|0*|iabcdefghkmnors`
 
 ## Publication Year Facet
 
