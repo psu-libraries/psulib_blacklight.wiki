@@ -4,7 +4,7 @@ We are separating two or three kinds of URLs (`856u`) for display/use in records
 | --- | --- | --- | --- |
 | `*1` | Version/Partial - version of the resource (sometimes this is used to link to a digitized version of the resource, which is normally `*0`) | Online Version | not displayed |
 | `*2` | Supplemental (this may be a finding aid) | Online Supplement | not displayed |
-| `*0` OR `4*` | Fulltext unless `z` or `3` contain magic words `(addendum, appendices, appendix, appendixes, cover, excerpt, executive summary, index)` that suggest it isn't. | Access Online | Access Online |
+| `*0` OR `4*` or `  ` (null null) | Fulltext unless `z` or `3` contain magic words `(addendum, appendices, appendix, appendixes, cover, excerpt, executive summary, index)` that suggest it isn't. Note (2020-11-30): two null indicators could mean anything, so this is erring on providing the link as prominently as possible and individual records can be fixed if we get complaints that they go to something other than full. | Access Online | Access Online |
 | `*0` OR `4*` | Version/Partial if `z` or `3` contain magic words `(addendum, appendices, appendix, appendixes, cover, excerpt, executive summary, index)` that suggest it isn't fulltext. | Online Version | not displayed |
 
 ## Indexing
