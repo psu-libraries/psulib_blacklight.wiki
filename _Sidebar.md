@@ -39,7 +39,7 @@
    *  [OCLC Number](OCLC-Number)
    *  [LCCN](LCCN)
    *  [Endowment Codes and Names](Endowment-Codes-and-Names)
-   *  [News & Microforms Scanning](News-Microforms-Scan-Request)
+   *  [Adding Linked to Request Scanning](Links-to-Request-Scanning)
 *  [My Account](https://github.com/psu-libraries/psulib_blacklight/wiki/My-Account-Components)
    *  [Test Account Guidelines](Test-User-Types-for-My-Account)
 *  [Tests](#)
