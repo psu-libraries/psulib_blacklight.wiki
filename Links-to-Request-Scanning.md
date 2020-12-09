@@ -30,6 +30,9 @@ Sample catkeys: `25095210`, `582071`
 
 ### Link
 
-https://libraries.psu.edu/about/libraries/donald-w-hamer-center-maps-and-geospatial-information/map-scanning-and-printing
+Position: below item location information
 
+Text: Request Scan
+
+Link: https://libraries.psu.edu/about/libraries/donald-w-hamer-center-maps-and-geospatial-information/map-scanning-and-printing
 Because this link does not allow parameters to be passed, open in _new window_ so that the person can copy/paste information into it.
