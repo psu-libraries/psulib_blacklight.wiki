@@ -4,6 +4,18 @@ Although we have other call number schemas, we can begin browse with LC Call Num
 
 ## Indexing
 
+Spoke with J.K. at Stanford, who shared the following:
+
+They create shelfkey and reverse shelfkey. Shelfkey is used to query forward and the reverse backward (using the terms component). So whatever the starting doc is, they take the shelfkey and query the terms component for the next N terms (and same w/ the reverse shelfkey). So they have N reverse shelfkeys from "before" the current document and N shelfkeys "after" the current document. They use those keys to query solr to return documents. However, this was developed several interations of Solr ago so there might be a better built-in function than the "terms" one.
+
+Some code references:
+- https://github.com/sul-dlss/searchworks_traject_indexer/pull/42
+- Indexer including shelfkeys: https://github.com/sul-dlss/searchworks_traject_indexer/blob/master/lib/traject/config/sirsi_config.rb 
+- Call # and shelfkey  parsing: https://github.com/sul-dlss/searchworks_traject_indexer/tree/master/lib/call_numbers and accompanying spec: https://github.com/sul-dlss/searchworks_traject_indexer/tree/master/spec/lib/call_numbers
+- https://github.com/sul-dlss/searchworks_traject_indexer/blob/master/spec/lib/traject/config/item_info_spec.rb 
+- examples from LC/Dewey/etc in solr docs: https://github.com/sul-dlss/searchworks_traject_indexer/tree/6ba6cbaf3453267a4a02dacdb368ac0c1542a158/spec/fixtures/files/solrmarc_example_docs 
+- and implemented: https://github.com/sul-dlss/SearchWorks/search?q=shelfkeys
+
 ### Questions
 
 How does this handle the difference between multiple call #s on the same record? e.g. if one volume ends with v.1, one with v.2, etc. or they've got years at the end, e.g. 2018/2019/2020? In some cases, there may be two or three _different_ call #s on a record besides the ending one. So do we aggregate the call #s and slice off the ending bits that don't quite match, e.g. HV 2093.A3 2019 and HV 2093.A3 2020 become HV 2093.A3 but if HV 2120.B2 2020 is also on the record, we ??? Do we come up with regex to slice off? Does Stanford's code handle this?
