@@ -1,25 +1,17 @@
-(this is being revised by https://github.com/psu-libraries/psulib_blacklight/wiki/Browse-Search%3A--LC-Call-Number%2C-Subject%2C-Author%2C-Title/ but being left up in the meantime)
+The LC Call Number is used to organize (most) books and similar materials on the shelf and group like items in their primary topical area/with other books. Browsing by call number is similar to shelf browse and one way to find books related to the book in which one was interested. Because PSU Libraries' materials are spread across over two dozen physical libraries, this function would allow one to see related materials (including Annexed items) in ways which aren't possible in the current catalog (which requires one to limit browse to just the current library) or on the physical shelf.
 
-The LC Call Number is used to organize (most) books and similar materials on the shelf and group like items in their primary topical area/with other books. Browsing by call number is similar to shelf browse and one way to find books related to the book in which one was interested.
+Although we have other call number schemas, we can begin browse with LC Call Numbers. 
 
-Because PSU Libraries' materials are spread across over two dozen physical libraries, this function would allow one to see related materials (including Annexed items) in ways which aren't possible in the current catalog (which requires one to limit browse to just the current library) or on the physical shelf.
+## Indexing
 
-Although we have other call number schemas, we can begin browse with LC Call Numbers. If we find a method (e.g. using Call # records) which lets us easily index the variety of call numbers in use, then we can open it to include all call #s.
+### Questions
 
-# Information to Display
+How does this handle the difference between multiple call #s on the same record? e.g. if one volume ends with v.1, one with v.2, etc. or they've got years at the end, e.g. 2018/2019/2020? In some cases, there may be two or three _different_ call #s on a record besides the ending one. So do we aggregate the call #s and slice off the ending bits that don't quite match, e.g. HV 2093.A3 2019 and HV 2093.A3 2020 become HV 2093.A3 but if HV 2120.B2 2020 is also on the record, we ??? Do we come up with regex to slice off? Does Stanford's code handle this?
 
-Either display the search result record, similar to current catalog, or stub which includes:
+## Information to Display
 
-* Call #
-* Library in which it exists (or) that it's in multiple libraries
-* Title
-* 1xx field (author/creator)
-* brief publication field.
+We can use our current result or just be sure we have: title, author, publication date, image.
 
-Similar to Princeton catalog.
+## Examples in Other Catalogs
 
-# Examples in Other Catalogs
-
-https://catalog.princeton.edu/browse/call_numbers?search_field=browse_cn&q=NK9112
-
-https://searchworks.stanford.edu/browse?start=950036&view=gallery
+Stanford defaults to gallery view, which is very nice. It also includes a box on the page with a nearby on shelf gallery result: https://searchworks.stanford.edu/browse?start=950036&view=gallery
