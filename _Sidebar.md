@@ -47,7 +47,7 @@
    *  [Acceptance Tests](Acceptance-Tests)
    *  [Regression Testing](Regression-Testing)
    *  [Sample Queries](Sample-Queries)
-*  [Development Setup and Notes](#)
+*  Development Setup and Notes
    *  [Development Setup](https://github.com/psu-libraries/psulib_blacklight/blob/master/README.md)
    *  [Development Strategy](Development-Strategy)
    *  [How To Use Webpacker](How-To-Use-Webpacker)
