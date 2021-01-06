@@ -5,4 +5,4 @@
 * Browsers are available and therefore we don't need to install them as part of the CI setup (required for capybara tests)
 * CodeClimate is used for reporting on test coverage and other code quality metrics using the GitHub Marketplace provided action https://github.com/paambaati/codeclimate-action (which [CodeClimate recommends](https://docs.codeclimate.com/docs/github-actions-test-coverage))
 * Gems and packages from node are cached - this was cribbed (i.e. "stolen") from https://boringrails.com/articles/building-a-rails-ci-pipeline-with-github-actions/
-* Secrets are stored in the GitHub repo, see the Secrets tab
+* Secrets are stored in the GitHub repo, see [Secrets](https://github.com/psu-libraries/psulib_blacklight/settings/secrets/actions)
