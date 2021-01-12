@@ -24,6 +24,10 @@ How does this handle the difference between multiple call #s on the same record?
 
 We can use our current result or just be sure we have: title, author, publication date, image.
 
+### Faceting
+
+Can we add some basic faceting to this display? The first use case/best case is to pull them all together across libraries but people may want to browse in just one location.
+
 ## Examples in Other Catalogs
 
 Stanford defaults to gallery view, which is very nice. It also includes a box on the page with a nearby on shelf gallery result: https://searchworks.stanford.edu/browse?start=950036&view=gallery
