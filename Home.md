@@ -3,5 +3,4 @@
 *  [Components, Features, and Functions](https://github.com/psu-libraries/psulib_blacklight/wiki/Components,-Features,-and-Functions-in-the-User-Interface)
 *  [Indexing and Display](https://github.com/psu-libraries/psulib_blacklight/wiki/Indexing-and-Display)
 *  [Development Setup](https://github.com/psu-libraries/psulib_blacklight/blob/master/README.md)
-
-[deployment info and other details](https://staff.libraries.psu.edu/libraries-strategic-technologies/blackcat)
+*  [Deployment info and other details](https://staff.libraries.psu.edu/libraries-strategic-technologies/blackcat)
