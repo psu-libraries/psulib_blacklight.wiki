@@ -14,19 +14,21 @@ The first table contains the primary field which we will use for main facet/adva
 | --- | --- | --- |
 | 008 | [35-37] (character position, not subfield) | The 3-letter code for the primary language of the work is in this character position in the 008 field. We will use it for our faceting and display |
 
-Eventually, we may consider whether it would be useful to index options for subtitles/captions. However, as a rule, 041 subfields are not going to be useful for our work. The subtitle/caption field is being recorded for reference.
+Enhancement: IF the 008 value is "mul" (and only if "mul") then we will want to check whether the 041a exists and, if so, index the language codes in the `041a` (a repeating field). 
 
 | MARC Field | subfield | description |
 | --- | --- | --- |
-| 041 | j | Language code of subtitles or captions |
+| 041 | a | Primary language code |
+
+Sometimes the 041a will also contain "mul" so in that case we'd want to make the list values unique.
 
 ## Language Fields for Facet
 
-Language as indexed from `008[35-37]` is the sidebar facet field. The language codes are translated to English names of the languages.
+Language as indexed from `008[35-37]` and possibly 041a (if multi). The language codes are translated to English names of the languages.
 
 ## Language Fields for Advanced Search
 
-Language won't be a field in Keyword search but will be in Advanced Search.
+(Same as above)
 
 ## Language Fields for Display
 
