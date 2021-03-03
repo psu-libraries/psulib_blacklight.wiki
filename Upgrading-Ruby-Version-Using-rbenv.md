@@ -1,8 +1,8 @@
 1. Install `rbenv` (see https://github.com/rbenv/rbenv)
 
-1.  Check available 2.5.x versions:
+1.  Check available 2.6.x versions:
 
-    `$ egrep "^\s+2\.5\.\d+$" <(rbenv install -l) | tail -1`
+    `$ egrep "^\s+2\.6\.\d+$" <(rbenv install -l) | tail -1`
 
     If the version is not listed, then you might need to update the ruby-build:
 
@@ -21,7 +21,7 @@
 
 1.  Install Ruby:
  
-    `$ rbenv install 2.5.3`
+    `$ rbenv install 2.6.6`
 
 1.  Check all versions:
 
@@ -29,9 +29,9 @@
 
 1.  Set it as global and/or local:
  
-    `$ rbenv global 2.5.3`
+    `$ rbenv global 2.6.6`
 
-    `$ rbenv local 2.5.3`
+    `$ rbenv local 2.6.6`
 
 1.  Need to install bundler for each version of Ruby:
 
