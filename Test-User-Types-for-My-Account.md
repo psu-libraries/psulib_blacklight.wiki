@@ -31,8 +31,8 @@ Users to test a single account state.
 
 | User Name | Notes |
 |---|---|
-| BARRED | User is Barred |
-| BLOCKED | User is Blocked |
+| BARRED | User is Barred, cannot do anything |
+| BLOCKED | User is Blocked, can renew and place holds only |
 | NOTHING | User has no history |
 | ALLTHEBOOKS | User has over 450 and under 500 charges |
 | 500BOOKS | User has exactly 500 charges, max allowed for faculty/staff/retirees/grads |
