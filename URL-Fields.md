@@ -13,11 +13,24 @@ No indexing, just storing, because searching by URL just isn't a thing.
 
 ## Link Text
 
-While the 856 fields are supposed to include link text, this text varies so widely that it's rarely useful. 
+In our MVP, we used the domain as the link text. See [this record's JSTOR link for an example](https://catalog.princeton.edu/catalog/10459748). As we enhance online access display, we'll add display of link labels and notes.
 
-Use the domain. See [this record's JSTOR link](https://catalog.princeton.edu/catalog/10459748). 
+### Link Label and Note Fields
 
-For the enormous serials solutions links, we'd want to just reduce the URL to serialssolutions.com.
+| MARC field | use for | description |
+| --- | --- | --- |
+| 856y | link label | text intended for use as a label |
+| 856z | link note | text intended for additional context about the link |
 
-Some catalogs have more advanced links, which include a name and even icon for the target website. That's not an MVP feature but we may consider it.
+Both subfields are _optional_ and a field may contain either or both. Both MAY repeat. For 856z, we can simply concatenate any repeated fields with a space. For 856y, we should only use one value.
 
+### Display
+
+The following four possibilities are based on whether there's a link label and/or a link note.
+
+1. No link label, no link note: use MVP default of displaying the domain.
+2. Link label, no link note: use link label.
+3. No link label, link note: use MVP default of displaying the domain, _followed by the link note_.
+4. Link label, link note: use link label as label for link, follow with link note. 
+
+We will enhance display further when the item belongs to one of our digital collections (based on URL value) -- Ruth needs to find the URL values (2021-03-09)
