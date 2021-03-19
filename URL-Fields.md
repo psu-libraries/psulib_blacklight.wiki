@@ -11,9 +11,17 @@ We are separating two or three kinds of URLs (`856u`) for display/use in records
 
 No indexing, just storing, because searching by URL just isn't a thing.
 
-## Link Text
+## Link Text and Display
 
 In our MVP, we used the domain as the link text. See [this record's JSTOR link for an example](https://catalog.princeton.edu/catalog/10459748). As we enhance online access display, we'll add display of link labels and notes.
+
+### Repetition
+
+While best practice would have only one `u`, one `y`, one `z`, and one `3`, only `3` is non-repeatable. This means a record could, in theory, have more than one link, text, or description. In theory, repetition should be done in sets. If it contains more than 1 set, these should be done as pairs following each `u`, e.g. `|u |y |z |u |z` etc.
+
+Recommend handling these as an array (or as an array if more than 1 exists -- but a straight-up array might avoid more testing) and pairing link[0] with label[0] and description[0], link[1] with label[1] and description[1], etc. Is there a way to account for sets?
+
+Poor data entry _could_ mean that link[1] should go with label[0] and description[0] but if we receive reports of these, we will pass on the entry to cataloging to split out the 856 fields.
 
 ### Link Label and Note Fields
 
