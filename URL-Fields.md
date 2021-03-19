@@ -27,12 +27,19 @@ Poor data entry _could_ mean that link[1] should go with label[0] and descriptio
 
 | MARC field | use for | description |
 | --- | --- | --- |
+| 8563 | link context | text to display before link |
 | 856y | link label | text intended for use as a label |
 | 856z | link note | text intended for additional context about the link |
 
-Both subfields are _optional_ and a field may contain either or both. Both MAY repeat. For 856z, we can simply concatenate any repeated fields with a space. For 856y, we should only use one value.
+All subfields are _optional_ and a field may contain either or both. Both `y` and `z` MAY repeat. For 856z, we can simply concatenate any repeated fields with a space. For 856y, we should only use one value. 
 
 ### Display
+
+Field order if all three exist, see logic below for if label/note don't exist:
+
+`3: <a href="u">y</a>, z`
+
+If the 856 contains a `3` (and it can only contain 1), display it before the link, followed by a colon and space. Otherwise do not prefix the link..
 
 The following four possibilities are based on whether there's a link label and/or a link note.
 
@@ -40,5 +47,3 @@ The following four possibilities are based on whether there's a link label and/o
 2. Link label, no link note: use link label.
 3. No link label, link note: use MVP default of displaying the domain, _followed by the link note_.
 4. Link label, link note: use link label as label for link, follow with link note. 
-
-We will enhance display further when the item belongs to one of our digital collections (based on URL value) -- Ruth needs to find the URL values (2021-03-09)
