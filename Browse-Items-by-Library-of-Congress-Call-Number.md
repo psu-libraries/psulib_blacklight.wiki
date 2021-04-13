@@ -26,6 +26,7 @@ Sample records with complexity:
 - Multiple volumes/no.s/years: https://catalog.libraries.psu.edu/catalog/4670378
 - Multiple years: https://catalog.libraries.psu.edu/catalog/285275
 - Two different LC call #s + a DDC #: https://catalog.libraries.psu.edu/catalog/2488 (the LC is the focus here)
+- Multiple volumes etc but in German!: https://catalog.libraries.psu.edu/catalog/1517657
 
 
 ## Information to Display
