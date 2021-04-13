@@ -20,14 +20,14 @@ Some code references:
 
 How does this handle the difference between multiple call #s on the same record? e.g. if one volume ends with v.1, one with v.2, etc. or they've got years at the end, e.g. 2018/2019/2020? In some cases, there may be two or three _different_ call #s on a record besides the ending one. So do we aggregate the call #s and slice off the ending bits that don't quite match, e.g. HV 2093.A3 2019 and HV 2093.A3 2020 become HV 2093.A3 but if HV 2120.B2 2020 is also on the record, we ??? Do we come up with regex to slice off? Does Stanford's code handle this?
 
-Sample records with complexity:
+Sample records with different kinds of complexity for testing:
 
+- Multiple volumes: https://catalog.libraries.psu.edu/catalog/32861539
 - Multiple volumes/years: https://catalog.libraries.psu.edu/catalog/6514822
 - Multiple volumes/no.s/years: https://catalog.libraries.psu.edu/catalog/4670378
 - Multiple years: https://catalog.libraries.psu.edu/catalog/285275
 - Two different LC call #s + a DDC #: https://catalog.libraries.psu.edu/catalog/2488 (the LC is the focus here)
 - Multiple volumes etc but in German!: https://catalog.libraries.psu.edu/catalog/1517657
-
 
 ## Information to Display
 
