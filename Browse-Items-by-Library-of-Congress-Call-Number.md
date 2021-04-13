@@ -26,7 +26,7 @@ We can use our current result or just be sure we have: title, author, publicatio
 
 ### Faceting
 
-Can we add some basic faceting to this display? The first use case/best case is to pull them all together across libraries but people may want to browse in just one location.
+We would want to be able to facet by Library so that people can also browse, for example, just records at Fayette or at PAMS.
 
 ## Examples in Other Catalogs
 
