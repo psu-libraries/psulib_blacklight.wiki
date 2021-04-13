@@ -2,6 +2,12 @@ The LC Call Number is used to organize (most) books and similar materials on the
 
 Although we have other call number schemas, we can begin browse with LC Call Numbers. 
 
+## Criteria for Indexing
+
+The first criteria would be that a thing is "In the Library." (I checked our actual code for the Access facets and the criteria for this is the same, so we can just reuse that facet.)
+
+Not every "In the Library" thing will be indexed this way. In the long term we may want to add Dewey/Government Doc (SUDOC) search & browse, but for the release we will focus on books which have LC call numbers.
+
 ## Indexing
 
 Spoke with J.K. at Stanford, who shared the following:
@@ -28,6 +34,8 @@ Sample records with different kinds of complexity for testing:
 - Multiple years: https://catalog.libraries.psu.edu/catalog/285275
 - Two different LC call #s + a DDC #: https://catalog.libraries.psu.edu/catalog/2488 (the LC is the focus here)
 - Multiple volumes etc but in German!: https://catalog.libraries.psu.edu/catalog/1517657
+
+There will also be cases where the call number is something weird like `xx(32861539.1)` - which is "Being Acquired by the Library" -- and perhaps that's the big part of it.
 
 ## Information to Display
 
