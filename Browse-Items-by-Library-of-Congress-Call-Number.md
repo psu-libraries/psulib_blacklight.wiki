@@ -38,6 +38,8 @@ Some guides to the LC Call No.
 
 #### Example Call Numbers
 
+Each of these items is a list from _one_ record, which may have multiple copies with the exact same call no, e.g. 20 copies with `E181.W46 2000` or they may have one item or they may have lots of different items disambiguated by the ending of the call numbers:
+
 - **E181.W46 2000**: E181.W46 2000
 - **Z693.3.A88E86 2019**: Z693.3.A88E86 2019
 - **E185.86.D34 2021**: E185.86.D34 2021 v.1, E185.86.D34 2021 v.2
