@@ -63,7 +63,7 @@ There will also be outliers in disciplines and we will need to figure out how to
 
 - **G4292.D4E63 2019.U5**: G4292.D4E63 2019.U5 maps 3 & 4, G4292.D4E63 2019.U5 maps 5 & 8, G4292.D4E63 2019.U5 maps 6 (the problem here is that there's a .U5 AFTER the 2019, followed by the maps thing.)
 - **PZ7.B6586Amy 2019**: Children's book at Erie
-- - **G7101.C2 s25.V4**: Map set https://catalog.libraries.psu.edu/catalog/5622587 (random s25 in the middle and then also .V4)
+- **G7101.C2 s25.V4**: Map set https://catalog.libraries.psu.edu/catalog/5622587 (random s25 in the middle and then also .V4)
 
 Other call formats, not included yet:
 
