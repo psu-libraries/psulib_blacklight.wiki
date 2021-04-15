@@ -2,13 +2,15 @@ The LC Call Number is used to organize (most) books and similar materials on the
 
 Although we have other call number schemas, we can begin browse with LC Call Numbers. 
 
-## Criteria for Indexing
+## Indexing
+
+### Criteria
 
 The first criteria would be that a thing is "In the Library." (I checked our actual code for the Access facets and the criteria for this is the same, so we can just reuse that facet.)
 
 Not every "In the Library" thing will be indexed this way. In the long term we may want to add Dewey/Government Doc (SUDOC) search & browse, but for the release we will focus on books which have LC call numbers.
 
-## Call Number Syntax
+### Call Number Syntax
 
 We will want to identify the one or more BASE call numbers for each record. A base call number is the call number without any extra volume, number, etc. data.  Base call number will contain:
 
@@ -34,7 +36,7 @@ Some guides to the LC Call No.
 - https://usg.edu/galileo/skills/unit03/libraries03_04.phtml
 - https://libguides.mit.edu/callnumbers
 
-### Example Call Numbers
+#### Example Call Numbers
 
 - **E181.W46 2000**: E181.W46 2000
 - **Z693.3.A88E86 2019**: Z693.3.A88E86 2019
@@ -43,6 +45,19 @@ Some guides to the LC Call No.
 - **PT2440.N4 1985**: PT2440.N4 1985 Bd.1 Tbd.1, PT2440.N4 1985 Bd.1 Tbd.2
 
 (Ruth note: Mentally, I wonder if there's a way to handle trimming the end bits by taking the call #s and finding the least common denominator, but it would have to account for when there's two legit but different call numbers on the same record because they're in different locations - most likely to cause this.)
+
+#### Sample Records
+
+These records have examples of things on the end which should be cut off the index for the record itself.
+
+- Multiple volumes: https://catalog.libraries.psu.edu/catalog/32861539
+- Multiple volumes/years: https://catalog.libraries.psu.edu/catalog/6514822
+- Multiple volumes/no.s/years: https://catalog.libraries.psu.edu/catalog/4670378
+- Multiple years: https://catalog.libraries.psu.edu/catalog/285275
+- Two different LC call #s + a DDC #: https://catalog.libraries.psu.edu/catalog/2488 (the LC is the focus here)
+- Multiple volumes etc but in German!: https://catalog.libraries.psu.edu/catalog/1517657
+- Map set with weird setup: https://catalog.libraries.psu.edu/catalog/5622587
+- CD: https://catalog.libraries.psu.edu/catalog/26777644
 
 There will also be outliers in disciplines and we will need to figure out how to handle these too:
 
@@ -57,7 +72,7 @@ Other call formats, not included yet:
 - Picture Books J683bla 2020 - this is our picture book collection, which uses weird numbering.
 - xx(32861539.1) - this should only happen for things being acquired and cataloged and so our criteria should exclude it.
 
-## Data
+## Data Ordering for Display & Search
 
 Output should be searchable _and_ navigable.
 
@@ -71,33 +86,6 @@ Ordering should look like:
 Stanford did this as a kind of encoded figure. We might also find a way (or a gem?) to sort the call # itself. Decision to make: How do we handle spacing within the call # (and how do we handle it for search?).
 
 Search results will land us in the middle of a browse result. Therefore we will need to build an index so that a call number is searchable (e.g. NK 9112) and we can move forward and backward. This link is an example of what that actually looks like in the CAT right now: https://cat.libraries.psu.edu/uhtbin/cgisirsi/x/0/0/57/25?&searchdata1=NK%209112&library=UP-PAT&class=LC&shadow=NO&item_type=&location=&icat1=&icat2=&maxskip=50&user_id=WEBSERVER
-
-## Sample Records
-
-These records have examples of things on the end which should be cut off the index for the record itself.
-
-- Multiple volumes: https://catalog.libraries.psu.edu/catalog/32861539
-- Multiple volumes/years: https://catalog.libraries.psu.edu/catalog/6514822
-- Multiple volumes/no.s/years: https://catalog.libraries.psu.edu/catalog/4670378
-- Multiple years: https://catalog.libraries.psu.edu/catalog/285275
-- Two different LC call #s + a DDC #: https://catalog.libraries.psu.edu/catalog/2488 (the LC is the focus here)
-- Multiple volumes etc but in German!: https://catalog.libraries.psu.edu/catalog/1517657
-- Map set with weird setup: https://catalog.libraries.psu.edu/catalog/5622587
-- CD: https://catalog.libraries.psu.edu/catalog/26777644
-
-## Indexing
-
-Spoke with J.K. at Stanford, who shared the following:
-
-They create shelfkey and reverse shelfkey. Shelfkey is used to query forward and the reverse backward (using the terms component). So whatever the starting doc is, they take the shelfkey and query the terms component for the next N terms (and same w/ the reverse shelfkey). So they have N reverse shelfkeys from "before" the current document and N shelfkeys "after" the current document. They use those keys to query solr to return documents. However, this was developed several interations of Solr ago so there might be a better built-in function than the "terms" one.
-
-Some code references:
-- https://github.com/sul-dlss/searchworks_traject_indexer/pull/42
-- Indexer including shelfkeys: https://github.com/sul-dlss/searchworks_traject_indexer/blob/master/lib/traject/config/sirsi_config.rb 
-- Call # and shelfkey  parsing: https://github.com/sul-dlss/searchworks_traject_indexer/tree/master/lib/call_numbers and accompanying spec: https://github.com/sul-dlss/searchworks_traject_indexer/tree/master/spec/lib/call_numbers
-- https://github.com/sul-dlss/searchworks_traject_indexer/blob/master/spec/lib/traject/config/item_info_spec.rb 
-- examples from LC/Dewey/etc in solr docs: https://github.com/sul-dlss/searchworks_traject_indexer/tree/6ba6cbaf3453267a4a02dacdb368ac0c1542a158/spec/fixtures/files/solrmarc_example_docs 
-- and implemented: https://github.com/sul-dlss/SearchWorks/search?q=shelfkeys
 
 ## Information to Display
 
@@ -117,3 +105,15 @@ We would want to be able to facet by Library so that people can also browse, for
 Stanford and NCSU are both Sirsi. Princeton has a different kind of browse display but it's got a helpful publication date info field so folks could disambiguate two editions. It could be a nice way to do our alt view.
 
 Stanford also includes a box on the page for an item with a nearby on shelf gallery result. We might not immediately integrate that but it's a thing to consider for the future. We could start by include a "nearby on shelf" link.
+
+Spoke with J.K. at Stanford, who shared the following:
+
+They create shelfkey and reverse shelfkey. Shelfkey is used to query forward and the reverse backward (using the terms component). So whatever the starting doc is, they take the shelfkey and query the terms component for the next N terms (and same w/ the reverse shelfkey). So they have N reverse shelfkeys from "before" the current document and N shelfkeys "after" the current document. They use those keys to query solr to return documents. However, this was developed several interations of Solr ago so there might be a better built-in function than the "terms" one.
+
+Some code references:
+- https://github.com/sul-dlss/searchworks_traject_indexer/pull/42
+- Indexer including shelfkeys: https://github.com/sul-dlss/searchworks_traject_indexer/blob/master/lib/traject/config/sirsi_config.rb 
+- Call # and shelfkey  parsing: https://github.com/sul-dlss/searchworks_traject_indexer/tree/master/lib/call_numbers and accompanying spec: https://github.com/sul-dlss/searchworks_traject_indexer/tree/master/spec/lib/call_numbers
+- https://github.com/sul-dlss/searchworks_traject_indexer/blob/master/spec/lib/traject/config/item_info_spec.rb 
+- examples from LC/Dewey/etc in solr docs: https://github.com/sul-dlss/searchworks_traject_indexer/tree/6ba6cbaf3453267a4a02dacdb368ac0c1542a158/spec/fixtures/files/solrmarc_example_docs 
+- and implemented: https://github.com/sul-dlss/SearchWorks/search?q=shelfkeys
