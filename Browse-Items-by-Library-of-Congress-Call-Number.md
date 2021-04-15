@@ -8,6 +8,83 @@ The first criteria would be that a thing is "In the Library." (I checked our act
 
 Not every "In the Library" thing will be indexed this way. In the long term we may want to add Dewey/Government Doc (SUDOC) search & browse, but for the release we will focus on books which have LC call numbers.
 
+## Call Number Syntax
+
+We will want to identify the one or more BASE call numbers for each record. A base call number is the call number without any extra volume, number, etc. data.  Base call number will contain:
+
+1. 1-3 letters
+2. 1-? numbers (I think 1-4/5, but we could regex match for higher)
+3. Possible decimal followed by more numbers
+4. "Cutter" which is a decimal, then a letter and 1-4 numbers (possibly ending with lower-case letter)
+5. Possible additional letter followed by 1-4 numbers (and a possible lower-case letter)
+6. Year
+
+It may then be followed by:
+
+* a second year (this is most common in journals, when it started publication in 1968 but this is the 1970 journals bound together)
+* a volume or number or both
+* disc numbers
+* similar information
+
+For each record, we'll want to take the 949a fields, cut off the extra stuff at the end, and determine the 1 or more base LC Call Numbers which should be assigned for search/browse purposes. See "Sample Records" below for examples.
+
+Some guides to the LC Call No.
+
+- https://www.ipl.org/div/farq/deweyFARQ.html (scroll down)
+- https://usg.edu/galileo/skills/unit03/libraries03_04.phtml
+- https://libguides.mit.edu/callnumbers
+
+### Example Call Numbers
+
+- **E181.W46 2000**: E181.W46 2000
+- **Z693.3.A88E86 2019**: Z693.3.A88E86 2019
+- **E185.86.D34 2021**: E185.86.D34 2021 v.1, E185.86.D34 2021 v.2
+- **HD87.A515**: HD87.A515 v.3 no.1-2 2011, HD87.A515 v.3 no.3-4 2011, HD87.A515 v.4 no.1-2 2012, HD87.A515 v.4 no.3-4 2012
+- **PT2440.N4 1985**: PT2440.N4 1985 Bd.1 Tbd.1, PT2440.N4 1985 Bd.1 Tbd.2
+
+(Ruth note: Mentally, I wonder if there's a way to handle trimming the end bits by taking the call #s and finding the least common denominator, but it would have to account for when there's two legit but different call numbers on the same record because they're in different locations - most likely to cause this.)
+
+There will also be outliers in disciplines and we will need to figure out how to handle these too:
+
+- **G4292.D4E63 2019.U5**: G4292.D4E63 2019.U5 maps 3 & 4, G4292.D4E63 2019.U5 maps 5 & 8, G4292.D4E63 2019.U5 maps 6 (the problem here is that there's a .U5 AFTER the 2019, followed by the maps thing.)
+- **PZ7.B6586Amy 2019**: Children's book at Erie
+- - **G7101.C2 s25.V4**: Map set https://catalog.libraries.psu.edu/catalog/5622587 (random s25 in the middle and then also .V4)
+
+Other call formats, not included yet:
+
+- A 13.28:C 26 - this is a gov doc 
+- 305.4097 BRE - Dewey Decimal System
+- Picture Books J683bla 2020 - this is our picture book collection, which uses weird numbering.
+- xx(32861539.1) - this should only happen for things being acquired and cataloged and so our criteria should exclude it.
+
+## Data
+
+Output should be searchable _and_ navigable.
+
+Ordering should look like:
+
+- KS 1002 .A59 2000 
+- KS 1002 .A59 2005
+- KS 1002 .A59a 1960
+- KS 1002 .A64 2021
+
+Stanford did this as a kind of encoded figure. We might also find a way (or a gem?) to sort the call # itself. Decision to make: How do we handle spacing within the call # (and how do we handle it for search?).
+
+Search results will land us in the middle of a browse result. Therefore we will need to build an index so that a call number is searchable (e.g. NK 9112) and we can move forward and backward. This link is an example of what that actually looks like in the CAT right now: https://cat.libraries.psu.edu/uhtbin/cgisirsi/x/0/0/57/25?&searchdata1=NK%209112&library=UP-PAT&class=LC&shadow=NO&item_type=&location=&icat1=&icat2=&maxskip=50&user_id=WEBSERVER
+
+## Sample Records
+
+These records have examples of things on the end which should be cut off the index for the record itself.
+
+- Multiple volumes: https://catalog.libraries.psu.edu/catalog/32861539
+- Multiple volumes/years: https://catalog.libraries.psu.edu/catalog/6514822
+- Multiple volumes/no.s/years: https://catalog.libraries.psu.edu/catalog/4670378
+- Multiple years: https://catalog.libraries.psu.edu/catalog/285275
+- Two different LC call #s + a DDC #: https://catalog.libraries.psu.edu/catalog/2488 (the LC is the focus here)
+- Multiple volumes etc but in German!: https://catalog.libraries.psu.edu/catalog/1517657
+- Map set with weird setup: https://catalog.libraries.psu.edu/catalog/5622587
+- CD: https://catalog.libraries.psu.edu/catalog/26777644
+
 ## Indexing
 
 Spoke with J.K. at Stanford, who shared the following:
@@ -22,21 +99,6 @@ Some code references:
 - examples from LC/Dewey/etc in solr docs: https://github.com/sul-dlss/searchworks_traject_indexer/tree/6ba6cbaf3453267a4a02dacdb368ac0c1542a158/spec/fixtures/files/solrmarc_example_docs 
 - and implemented: https://github.com/sul-dlss/SearchWorks/search?q=shelfkeys
 
-### Questions
-
-How does this handle the difference between multiple call #s on the same record? e.g. if one volume ends with v.1, one with v.2, etc. or they've got years at the end, e.g. 2018/2019/2020? In some cases, there may be two or three _different_ call #s on a record besides the ending one. So do we aggregate the call #s and slice off the ending bits that don't quite match, e.g. HV 2093.A3 2019 and HV 2093.A3 2020 become HV 2093.A3 but if HV 2120.B2 2020 is also on the record, we ??? Do we come up with regex to slice off? Does Stanford's code handle this?
-
-Sample records with different kinds of complexity for testing:
-
-- Multiple volumes: https://catalog.libraries.psu.edu/catalog/32861539
-- Multiple volumes/years: https://catalog.libraries.psu.edu/catalog/6514822
-- Multiple volumes/no.s/years: https://catalog.libraries.psu.edu/catalog/4670378
-- Multiple years: https://catalog.libraries.psu.edu/catalog/285275
-- Two different LC call #s + a DDC #: https://catalog.libraries.psu.edu/catalog/2488 (the LC is the focus here)
-- Multiple volumes etc but in German!: https://catalog.libraries.psu.edu/catalog/1517657
-
-There will also be cases where the call number is something weird like `xx(32861539.1)` - which is "Being Acquired by the Library" -- and perhaps that's the big part of it.
-
 ## Information to Display
 
 We should have: title, author, publication date, and image for the kind of bookshelf browse view. We'll also want to have a more normal title-based display for folks who might find that more useful (prominent image will be more helpful for some people/fields than others.).
@@ -47,4 +109,11 @@ We would want to be able to facet by Library so that people can also browse, for
 
 ## Examples in Other Catalogs
 
-Stanford defaults to gallery view and this is the preferred view. It also includes a box on the page for an item with a nearby on shelf gallery result: https://searchworks.stanford.edu/browse?start=950036&view=gallery We might not immediately integrate that but it's a thing to consider for the future.
+- Stanford: https://searchworks.stanford.edu/browse?start=12570385&view=gallery
+- NCSU: https://catalog.lib.ncsu.edu/browse?left=2&q=NK+9112&right=19&search_field=call_number&start=lc%3ANK.9112
+- Princeton: https://catalog.princeton.edu/browse/call_numbers?start=7443706
+- Cornell: https://newcatalog.library.cornell.edu/browse?authq=NK9112%20.H76%202020&browse_type=virtual
+
+Stanford and NCSU are both Sirsi. Princeton has a different kind of browse display but it's got a helpful publication date info field so folks could disambiguate two editions. It could be a nice way to do our alt view.
+
+Stanford also includes a box on the page for an item with a nearby on shelf gallery result. We might not immediately integrate that but it's a thing to consider for the future. We could start by include a "nearby on shelf" link.
