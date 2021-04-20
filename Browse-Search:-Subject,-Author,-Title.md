@@ -26,9 +26,9 @@ We'll match the from beginning of the string and the results will be alphabetica
 
 ## Displaying Browse Results
 
-In results, let's put a couple items before the field so that people understand they're in the middle of thing and can navigate between them.
+In results, let's put a couple items before the field so that people understand they're in the middle of thing and can navigate between them. Display numbers of results next to each so that people have an idea of how many they're going to be looking at. This is most important for subject, but would be useful for author.
 
-Results ordering: alphabetical
+Results ordering: alphabetical.
 
 ### Subject
 
@@ -49,14 +49,16 @@ we would have something like:
      - Sources
   - Social life and customs +
      - Sources
-
-How would we deal with this for clicks? Similar to how we would in the actual record where if you click African Americans you get everything that begins with that?
+ 
+How would we deal with these links for search? Similar to how we would in the actual record where if you click African Americans you get everything that begins with that? We use subject_facet for these results, so we should be able to integrate this.
 
 ### Author
 
 
 
 ### Title
+
+Simply grouping exact matches, if they exist
 
 For display, we'll want to experiment with other kinds of fields we can display... but also we may have more than one title grouped under the same place?
 
