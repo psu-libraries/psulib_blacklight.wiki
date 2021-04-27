@@ -10,23 +10,25 @@ The first criteria would be that a thing is "In the Library." (I checked our act
 
 Not every "In the Library" thing will be indexed this way. Update: after Standford data review, I'm striking the below to suggest we start with seeing how much we CAN do and leaving out what we can't. ~~In the long term we may want to add Dewey/Government Doc (SUDOC) search & browse, but for the release we will focus on books which have LC call numbers.~~
 
-~~### Call Number Syntax~~
+~~ ### Call Number Syntax~~
 
-~~We will want to identify the one or more BASE call numbers for each record. A base call number is the call number without any extra volume, number, etc. data.  Base call number will contain:
+We will want to identify the one or more BASE call numbers for each record. A base call number is the call number without any extra volume, number, etc. data. 
 
-1. 1-3 letters
-2. 1-? numbers (I think 1-4/5, but we could regex match for higher)
-3. Possible decimal followed by more numbers
-4. "Cutter" which is a decimal, then a letter and 1-4 numbers (possibly ending with lower-case letter)
-5. Possible additional letter followed by 1-4 numbers (and a possible lower-case letter)
-6. Year
+~~Base call number will contain~~
 
-It may then be followed by:
+~~1. 1-3 letters~~
+~~2. 1-? numbers (I think 1-4/5, but we could regex match for higher)~~
+~~3. Possible decimal followed by more numbers~~
+~~4. "Cutter" which is a decimal, then a letter and 1-4 numbers (possibly ending with lower-case letter)~~
+~~5. Possible additional letter followed by 1-4 numbers (and a possible lower-case letter)~~
+~~6. Year~~
 
-* a second year (this is most common in journals, when it started publication in 1968 but this is the 1970 journals bound together)
-* a volume or number or both
-* disc numbers
-* similar information
+~~It may then be followed by:~~
+
+~~* a second year (this is most common in journals, when it started publication in 1968 but this is the 1970 journals bound together)~~
+~~* a volume or number or both~~
+~~* disc numbers~~
+~~* similar information~~
 
 For each record, we'll want to take the 949a fields, cut off the extra stuff at the end, and determine the 1 or more base LC Call Numbers which should be assigned for search/browse purposes. See "Sample Records" below for examples.
 
