@@ -45,6 +45,8 @@ This field will only be used for faceting and advanced search.
 |  | contains `remote-sensing image` OR `remote sensing image` <br> (case-insensitive) |  | Remote-sensing image |
 |  | contains `slide` <br> (case-insensitive) |  | Slide |
 
+Updated 2021-04-27 to remove Microfilm/Microfiche as that's being moved to formats as part of addressing indexing bug.
+
 ##  Media Types Display
 Media Types are not displayed on single item view and search results view.
 
