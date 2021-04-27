@@ -4,11 +4,13 @@ Although we have other call number schemas, we can begin browse with LC Call Num
 
 ## Indexing
 
+If a record has more than 1 _Base_ Call # it would need to appear at the appropriate place for each Base Call #. This may include 2 records with slightly different LC Call #s as well as those where one is LC and one is local/Dewey/SUDOC/other
+
 ### Criteria
 
-The first criteria would be that a thing is "In the Library." (I checked our actual code for the Access facets and the criteria for this is the same, so we can just reuse that facet.)
+The first criteria would be that a thing is "In the Library." (I checked our actual code for the Access facets and the criteria for this is the same, so we can just reuse that facet.) BUT because this will need to work with individual item fields, we'll need to run a second check to be sure that individual items aren't in ONLINE, where the call # is just "Online" and can't be organized or ON-ORDER where the call # is something like xx(32861539.1) and has no meaning.
 
-Not every "In the Library" thing will be indexed this way. Update: after Standford data review, I'm striking the below to suggest we start with seeing how much we CAN do and leaving out what we can't. ~~In the long term we may want to add Dewey/Government Doc (SUDOC) search & browse, but for the release we will focus on books which have LC call numbers.~~
+After Standford data review, I'm striking the below to suggest we start with seeing how much we CAN do and leaving out what we can't. ~~Not every "In the Library" thing will be indexed this way. In the long term we may want to add Dewey/Government Doc (SUDOC) search & browse, but for the release we will focus on books which have LC call numbers.~~
 
 ~~ ### Call Number Syntax~~
 
@@ -36,7 +38,9 @@ Some guides to the LC Call No.
 
 - https://www.ipl.org/div/farq/deweyFARQ.html (scroll down)
 - https://usg.edu/galileo/skills/unit03/libraries03_04.phtml
-- https://libguides.mit.edu/callnumbers~~
+- https://libguides.mit.edu/callnumbers
+
+Other call numbers are mostly local practice so there are some of those below too.
 
 #### Example Call Numbers
 
@@ -47,6 +51,7 @@ Each of these items is a list from _one_ record, which may have multiple copies 
 - **E185.86.D34 2021**: E185.86.D34 2021 v.1, E185.86.D34 2021 v.2
 - **HD87.A515**: HD87.A515 v.3 no.1-2 2011, HD87.A515 v.3 no.3-4 2011, HD87.A515 v.4 no.1-2 2012, HD87.A515 v.4 no.3-4 2012
 - **PT2440.N4 1985**: PT2440.N4 1985 Bd.1 Tbd.1, PT2440.N4 1985 Bd.1 Tbd.2
+- **Microfilm D289**: Microfilm D289 reel.165, Microfilm D289 reel.65
 
 (Ruth note: Mentally, I wonder if there's a way to handle trimming the end bits by taking the call #s and finding the least common denominator, but it would have to account for when there's two legit but different call numbers on the same record because they're in different locations - most likely to cause this.)
 
@@ -62,19 +67,16 @@ These records have examples of things on the end which should be cut off the ind
 - Multiple volumes etc but in German!: https://catalog.libraries.psu.edu/catalog/1517657
 - Map set with weird setup: https://catalog.libraries.psu.edu/catalog/5622587
 - CD: https://catalog.libraries.psu.edu/catalog/26777644
+- Microfilm: https://catalog.libraries.psu.edu/catalog/2729497
+- Children's book with two different call #s: https://catalog.libraries.psu.edu/catalog/6195166 (Picture Books B682amy 2019, PZ7.B6586Amy 2019)
 
-There will also be outliers in disciplines and we will need to figure out how to handle these too:
-
-- **G4292.D4E63 2019.U5**: G4292.D4E63 2019.U5 maps 3 & 4, G4292.D4E63 2019.U5 maps 5 & 8, G4292.D4E63 2019.U5 maps 6 (the problem here is that there's a .U5 AFTER the 2019, followed by the maps thing.)
-- **PZ7.B6586Amy 2019**: Children's book at Erie
-- **G7101.C2 s25.V4**: Map set https://catalog.libraries.psu.edu/catalog/5622587 (random s25 in the middle and then also .V4)
-
-Other call formats, not included yet:
+Examples without records yet:
 
 - A 13.28:C 26 - this is a gov doc 
 - 305.4097 BRE - Dewey Decimal System
-- Picture Books J683bla 2020 - this is our picture book collection, which uses weird numbering.
-- xx(32861539.1) - this should only happen for things being acquired and cataloged and so our criteria should exclude it.
+
+Not to include:
+- xx(32861539.1) - this should only happen for things being acquired and cataloged and so our criteria of "In the Library" should exclude it.
 
 ## Data Ordering for Display & Search
 
