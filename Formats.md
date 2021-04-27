@@ -17,6 +17,7 @@ Aside: We will have a separate indexing parameter for the Media Type of the item
 | Juvenile Book | `949t = JUVENILEBK` |
 | Kit | `Leader(06) = o` OR <br> `007(0) == o` |
 | Maps, Atlases, Globes | `Leader(06) == (e OR f)` OR <br> `007(0) == (a OR d)`|
+| Microfilm/Microfiche | `949t = MICROFORM` |
 | Musical Score | `Leader(06) == (c OR d)` OR <br> `007(0) == q`|
 | Newspaper | `Leader(07) == s` AND <br> `008(21) == n` |
 | Proceeding/Congress | `Leader(12) == 1` OR <br> `008(29) == 1` OR <br> Check `6xx$v` for "Congress" and variations thereupon (mostly typos). |
@@ -53,6 +54,7 @@ Display format as a text field with label `Format`. Do not link.
 | Juvenile Book | https://fontawesome.com/icons/book |
 | Kit | https://fontawesome.com/icons/microscope |
 | Maps, Atlases, Globes | https://fontawesome.com/icons/map |
+| Microfilm/Microfiche | if we have Pro then: https://fontawesome.com/icons/film-canister, if not, then https://fontawesome.com/icons/film |
 | Musical Score | https://fontawesome.com/icons/book-open |
 | Newspaper | https://fontawesome.com/icons/newspaper |
 | Other | https://fontawesome.com/icons/scroll |
