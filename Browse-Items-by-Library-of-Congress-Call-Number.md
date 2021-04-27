@@ -1,6 +1,6 @@
-The LC Call Number is used to organize (most) books and similar materials on the shelf and group like items in their primary topical area/with other books. Browsing by call number is similar to shelf browse and one way to find books related to the book in which one was interested. Because PSU Libraries' materials are spread across over two dozen physical libraries, this function would allow one to see related materials (including Annexed items) in ways which aren't possible in the current catalog (which requires one to limit browse to just the current library) or on the physical shelf.
+The Call Number is used to organize books and similar materials on the shelf and group like items in their primary topical area/with other books. Browsing by call number is similar to shelf browse and one way to find books related to the book in which one was interested. The most common Call Number comes from the Library of Congress (LC) and is used for most materials. Because PSU Libraries' materials are spread across over two dozen physical libraries, this function would allow one to see related materials (including Annexed items) in ways which aren't possible in the current catalog (which requires one to limit browse to just the current library) or on the physical shelf.
 
-Although we have other call number schemas, we can begin browse with LC Call Numbers. 
+Although we have other call number schemas, we can begin browse with LC Call Numbers. Note: It appears that Stanford's code for indexing can handle non-LC call numbers. This would actually be really good because we want to help people browse through other things. Let's review/confirm in the code.
 
 ## Indexing
 
@@ -8,11 +8,11 @@ Although we have other call number schemas, we can begin browse with LC Call Num
 
 The first criteria would be that a thing is "In the Library." (I checked our actual code for the Access facets and the criteria for this is the same, so we can just reuse that facet.)
 
-Not every "In the Library" thing will be indexed this way. In the long term we may want to add Dewey/Government Doc (SUDOC) search & browse, but for the release we will focus on books which have LC call numbers.
+Not every "In the Library" thing will be indexed this way. Update: after Standford data review, I'm striking the below to suggest we start with seeing how much we CAN do and leaving out what we can't. ~~In the long term we may want to add Dewey/Government Doc (SUDOC) search & browse, but for the release we will focus on books which have LC call numbers.~~
 
-### Call Number Syntax
+~~### Call Number Syntax~~
 
-We will want to identify the one or more BASE call numbers for each record. A base call number is the call number without any extra volume, number, etc. data.  Base call number will contain:
+~~We will want to identify the one or more BASE call numbers for each record. A base call number is the call number without any extra volume, number, etc. data.  Base call number will contain:
 
 1. 1-3 letters
 2. 1-? numbers (I think 1-4/5, but we could regex match for higher)
@@ -34,7 +34,7 @@ Some guides to the LC Call No.
 
 - https://www.ipl.org/div/farq/deweyFARQ.html (scroll down)
 - https://usg.edu/galileo/skills/unit03/libraries03_04.phtml
-- https://libguides.mit.edu/callnumbers
+- https://libguides.mit.edu/callnumbers~~
 
 #### Example Call Numbers
 
