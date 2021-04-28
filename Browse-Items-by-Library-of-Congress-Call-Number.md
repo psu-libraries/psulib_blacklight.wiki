@@ -53,7 +53,7 @@ Each of these items is a list from _one_ record, which may have multiple copies 
 - **PT2440.N4 1985**: PT2440.N4 1985 Bd.1 Tbd.1, PT2440.N4 1985 Bd.1 Tbd.2
 - **Microfilm D289**: Microfilm D289 reel.165, Microfilm D289 reel.65
 
-(Ruth note: Mentally, I wonder if there's a way to handle trimming the end bits by taking the call #s and finding the least common denominator, but it would have to account for when there's two legit but different call numbers on the same record because they're in different locations - most likely to cause this.)
+(Ruth note: Mentally, I wonder if there's a way to handle trimming the end bits by taking the call #s and finding the least common denominator, but it would have to account for when there's two legit but different call numbers on the same record because they're in different locations. But we're more likely to need to rely on Stanford's set of various endings.)
 
 #### Sample Records
 
