@@ -71,9 +71,12 @@ These records have examples of things on the end which should be cut off the ind
 - Children's book with two different call #s: https://catalog.libraries.psu.edu/catalog/6195166 (Picture Books B682amy 2019, PZ7.B6586Amy 2019)
 - Annexed VHS call #: https://catalog.libraries.psu.edu/catalog/2435508
 - Record with ending that shouldn't be trimmed: https://catalog.libraries.psu.edu/catalog/8398041 (LB1573.7.R427 2012 Gr.3)
+- Record with ending that shouldn't be trimmed: https://catalog.libraries.psu.edu/catalog/1613181 (LB1139.L3T6 1986 plans)
 - Record with ending that shouldn't be trimmed: https://catalog.libraries.psu.edu/catalog/6598697 (LB1525.3.W552 2009 KIT2)
 - Record with ending that shouldn't be trimmed: https://catalog.libraries.psu.edu/catalog/4881406 (TS146.H69 2005 DVD set.3)
 - Record with ending that shouldn't be trimmed: https://catalog.libraries.psu.edu/catalog/4881322 (TS146.H69 2005 DVD set.4)
+- Thesis: https://catalog.libraries.psu.edu/catalog/6683621 (Thesis 2010mPerez,E)
+- Thesis: https://catalog.libraries.psu.edu/catalog/27984930 (Thesis 2019bMoore,A)
 
 Examples without records yet:
 
