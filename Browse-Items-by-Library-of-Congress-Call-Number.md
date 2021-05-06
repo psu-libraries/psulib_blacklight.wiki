@@ -1,3 +1,5 @@
+Question by/for Ruth: Should we just not trim unless there's more than one item on a record? Does the code already do that? That would take care of a lot of the issues I think...
+
 The Call Number is used to organize books and similar materials on the shelf and group like items in their primary topical area/with other books. Browsing by call number is similar to shelf browse and one way to find books related to the book in which one was interested. The most common Call Number comes from the Library of Congress (LC) and is used for most materials. Because PSU Libraries' materials are spread across over two dozen physical libraries, this function would allow one to see related materials (including Annexed items) in ways which aren't possible in the current catalog (which requires one to limit browse to just the current library) or on the physical shelf.
 
 Although we have other call number schemas, we can begin browse with LC Call Numbers. Note: It appears that Stanford's code for indexing can handle non-LC call numbers. This would actually be really good because we want to help people browse through other things. Let's review/confirm in the code.
