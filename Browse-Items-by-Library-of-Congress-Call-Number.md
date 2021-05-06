@@ -12,7 +12,7 @@ The first criteria would be that a thing is "In the Library." (I checked our act
 
 After Standford data review, I'm striking the below to suggest we start with seeing how much we CAN do and leaving out what we can't. ~~Not every "In the Library" thing will be indexed this way. In the long term we may want to add Dewey/Government Doc (SUDOC) search & browse, but for the release we will focus on books which have LC call numbers.~~
 
-~~ ### Call Number Syntax~~
+~~Call Number Syntax~~
 
 We will want to identify the one or more BASE call numbers for each record. A base call number is the call number without any extra volume, number, etc. data. 
 
@@ -51,7 +51,7 @@ Each of these items is a list from _one_ record, which may have multiple copies 
 - **E185.86.D34 2021**: E185.86.D34 2021 v.1, E185.86.D34 2021 v.2
 - **HD87.A515**: HD87.A515 v.3 no.1-2 2011, HD87.A515 v.3 no.3-4 2011, HD87.A515 v.4 no.1-2 2012, HD87.A515 v.4 no.3-4 2012
 - **PT2440.N4 1985**: PT2440.N4 1985 Bd.1 Tbd.1, PT2440.N4 1985 Bd.1 Tbd.2
-- **Microfilm D289**: Microfilm D289 reel.165, Microfilm D289 reel.65
+- **Microfilm D289**: Microfilm D289 reel.165, Microfilm D289 reel.6
 
 (Ruth note: Mentally, I wonder if there's a way to handle trimming the end bits by taking the call #s and finding the least common denominator, but it would have to account for when there's two legit but different call numbers on the same record because they're in different locations. But we're more likely to need to rely on Stanford's set of various endings.)
 
@@ -63,20 +63,32 @@ These records have examples of things on the end which should be cut off the ind
 - Multiple volumes/years: https://catalog.libraries.psu.edu/catalog/6514822
 - Multiple volumes/no.s/years: https://catalog.libraries.psu.edu/catalog/4670378
 - Multiple years: https://catalog.libraries.psu.edu/catalog/285275
-- Two different LC call #s + a DDC #: https://catalog.libraries.psu.edu/catalog/2488 (the LC is the focus here)
-- Multiple volumes etc but in German!: https://catalog.libraries.psu.edu/catalog/1517657
+- Two different LC call #s + a DDC #: https://catalog.libraries.psu.edu/catalog/2488
+- Multiple volumes etc but in German!: https://catalog.libraries.psu.edu/catalog/1517657 (should be handled by our trimming)
 - Map set with weird setup: https://catalog.libraries.psu.edu/catalog/5622587
 - CD: https://catalog.libraries.psu.edu/catalog/26777644
 - Microfilm: https://catalog.libraries.psu.edu/catalog/2729497
 - Children's book with two different call #s: https://catalog.libraries.psu.edu/catalog/6195166 (Picture Books B682amy 2019, PZ7.B6586Amy 2019)
+- Annexed VHS call #: https://catalog.libraries.psu.edu/catalog/2435508
+- Record with ending that shouldn't be trimmed: https://catalog.libraries.psu.edu/catalog/8398041 (LB1573.7.R427 2012 Gr.3)
+- Record with ending that shouldn't be trimmed: https://catalog.libraries.psu.edu/catalog/6598697 (LB1525.3.W552 2009 KIT2)
 
 Examples without records yet:
 
 - A 13.28:C 26 - this is a gov doc 
 - 305.4097 BRE - Dewey Decimal System
 
+Ok if we don't include Call Numbers that are Special Collections filing info (it's fine if some or all of these _do_ work):
+
+- 2004-0005R VF 8-4 - https://catalog.libraries.psu.edu/catalog/2688549
+- 9740 boxShare29 GST/AN/03/01
+- MG 410 box01 GST/AP/01/03 - https://catalog.libraries.psu.edu/catalog/9918627
+- MSVF AN 7607 - https://catalog.libraries.psu.edu/catalog/1824204
+
+
 Not to include:
 - xx(32861539.1) - this should only happen for things being acquired and cataloged and so our criteria of "In the Library" should exclude it.
+
 
 ## Data Ordering for Display & Search
 
