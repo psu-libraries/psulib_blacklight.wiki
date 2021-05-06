@@ -72,6 +72,8 @@ These records have examples of things on the end which should be cut off the ind
 - Annexed VHS call #: https://catalog.libraries.psu.edu/catalog/2435508
 - Record with ending that shouldn't be trimmed: https://catalog.libraries.psu.edu/catalog/8398041 (LB1573.7.R427 2012 Gr.3)
 - Record with ending that shouldn't be trimmed: https://catalog.libraries.psu.edu/catalog/6598697 (LB1525.3.W552 2009 KIT2)
+- Record with ending that shouldn't be trimmed: https://catalog.libraries.psu.edu/catalog/4881406 (TS146.H69 2005 DVD set.3)
+- Record with ending that shouldn't be trimmed: https://catalog.libraries.psu.edu/catalog/4881322 (TS146.H69 2005 DVD set.4)
 
 Examples without records yet:
 
