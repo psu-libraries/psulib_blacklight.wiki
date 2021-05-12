@@ -171,6 +171,7 @@ Also the fields in https://github.com/psu-libraries/psulib_traject/issues/23 |
 | Indexed By | low | tertiary | |
 | Selectively Indexed By | low | tertiary | |
 | Reviewed/Cited In | low | tertiary | |
+| Sub-Location | low | tertiary | | 
 
 ## Facets 
 (by display order)
