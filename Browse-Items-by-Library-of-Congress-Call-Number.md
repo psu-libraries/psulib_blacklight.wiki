@@ -1,103 +1,109 @@
-Question by/for Ruth: Should we just not trim unless there's more than one item on a record? Does the code already do that? That would take care of a lot of the issues I think...
+The Call Number is used to organize books and similar materials on the shelf and group like items in their primary topical area/with other books. Browsing by Call Number is similar to shelf browse and one way to find books related to the book in which one was interested. The most common Call Number comes from the Library of Congress (LC) and is used for most materials. Because PSU Libraries' materials are spread across over two dozen physical libraries, this function would allow one to see related materials (including Annexed items) in ways which aren't possible in the current catalog (which requires one to limit browse to just the current library) or on the physical shelf.
 
-The Call Number is used to organize books and similar materials on the shelf and group like items in their primary topical area/with other books. Browsing by call number is similar to shelf browse and one way to find books related to the book in which one was interested. The most common Call Number comes from the Library of Congress (LC) and is used for most materials. Because PSU Libraries' materials are spread across over two dozen physical libraries, this function would allow one to see related materials (including Annexed items) in ways which aren't possible in the current catalog (which requires one to limit browse to just the current library) or on the physical shelf.
-
-Although we have other call number schemas, we can begin browse with LC Call Numbers. Note: It appears that Stanford's code for indexing can handle non-LC call numbers. This would actually be really good because we want to help people browse through other things. Let's review/confirm in the code.
+Although we have other call number schemas, we can begin browse with LC Call Numbers. Note: It appears that Stanford's code for indexing can handle non-LC call numbers. This would actually be really good because we want to help people browse through other things. Let's start by seeing how many we can do and then revisit the rest.
 
 ## Indexing
 
-If a record has more than 1 _Base_ Call # it would need to appear at the appropriate place for each Base Call #. This may include 2 records with slightly different LC Call #s as well as those where one is LC and one is local/Dewey/SUDOC/other
+Our indexing process will need to consist of identifying base call numbers; transforming them into a way that we can use them for search/browse and movement backward/forward.
 
-### Criteria
+### Identify Base Call Numbers
 
-The first criteria would be that a thing is "In the Library." (I checked our actual code for the Access facets and the criteria for this is the same, so we can just reuse that facet.) BUT because this will need to work with individual item fields, we'll need to run a second check to be sure that individual items aren't in ONLINE, where the call # is just "Online" and can't be organized or ON-ORDER where the call # is something like xx(32861539.1) and has no meaning.
+Issue: https://github.com/psu-libraries/psulib_traject/issues/285
 
-After Standford data review, I'm striking the below to suggest we start with seeing how much we CAN do and leaving out what we can't. ~~Not every "In the Library" thing will be indexed this way. In the long term we may want to add Dewey/Government Doc (SUDOC) search & browse, but for the release we will focus on books which have LC call numbers.~~
+We will need to identify the one or more BASE call numbers for each record and use them for indexing. A base call number is the call number without any extra volume, number, etc. data.
 
-~~Call Number Syntax~~
+If an item location `ONLINE`:
 
-We will want to identify the one or more BASE call numbers for each record. A base call number is the call number without any extra volume, number, etc. data. 
+* ignore in this item call number processing
 
-~~Base call number will contain~~
+If record has only one item:
 
-~~1. 1-3 letters~~
-~~2. 1-? numbers (I think 1-4/5, but we could regex match for higher)~~
-~~3. Possible decimal followed by more numbers~~
-~~4. "Cutter" which is a decimal, then a letter and 1-4 numbers (possibly ending with lower-case letter)~~
-~~5. Possible additional letter followed by 1-4 numbers (and a possible lower-case letter)~~
-~~6. Year~~
+* 949a is the base call number
 
-~~It may then be followed by:~~
+To find the base call number(s) on any record record with _more than one item_:
 
-~~* a second year (this is most common in journals, when it started publication in 1968 but this is the 1970 journals bound together)~~
-~~* a volume or number or both~~
-~~* disc numbers~~
-~~* similar information~~
+* .uniq call numbers (949a)
 
-For each record, we'll want to take the 949a fields, cut off the extra stuff at the end, and determine the 1 or more base LC Call Numbers which should be assigned for search/browse purposes. See "Sample Records" below for examples.
+IF only one unique call number:
 
-Some guides to the LC Call No.
+* this is the "base" call number, process accordingly
 
-- https://www.ipl.org/div/farq/deweyFARQ.html (scroll down)
-- https://usg.edu/galileo/skills/unit03/libraries03_04.phtml
-- https://libguides.mit.edu/callnumbers
+IF more than one unique call number:
 
-Other call numbers are mostly local practice so there are some of those below too.
+* for each unique call number cut off the extra stuff at the end using regex
+* re-,uniq call numbers
+* resulting call numbers are the "base" call numbers, process accordingly
 
-#### Example Call Numbers
+For each record, we'll want to take the 949a fields, cut off the extra stuff at the end, and determine the 1 or more base call numbers which should be assigned for search/browse purposes
 
-Each of these items is a list from _one_ record, which may have multiple copies with the exact same call no, e.g. 20 copies with `E181.W46 2000` or they may have one item or they may have lots of different items disambiguated by the ending of the call numbers:
+### Example Records for Call numbers
 
-- **E181.W46 2000**: E181.W46 2000
-- **Z693.3.A88E86 2019**: Z693.3.A88E86 2019
-- **E185.86.D34 2021**: E185.86.D34 2021 v.1, E185.86.D34 2021 v.2
-- **HD87.A515**: HD87.A515 v.3 no.1-2 2011, HD87.A515 v.3 no.3-4 2011, HD87.A515 v.4 no.1-2 2012, HD87.A515 v.4 no.3-4 2012
-- **PT2440.N4 1985**: PT2440.N4 1985 Bd.1 Tbd.1, PT2440.N4 1985 Bd.1 Tbd.2
-- **Microfilm D289**: Microfilm D289 reel.165, Microfilm D289 reel.6
+####  Records with one item
 
-(Ruth note: Mentally, I wonder if there's a way to handle trimming the end bits by taking the call #s and finding the least common denominator, but it would have to account for when there's two legit but different call numbers on the same record because they're in different locations. But we're more likely to need to rely on Stanford's set of various endings.)
+These require no additional processing to identify the base call number.
 
-#### Sample Records
+| Title | Base Call # | All Call #s | Classification Type | URL |
+| --- | --- | --- | --- | --- |
+| El paria Mexicano | PQ7298.413.A468P37 2018 | PQ7298.413.A468P37 2018 | LC | https://catalog.libraries.psu.edu/catalog/28034062 |
+| Readers' theater. Grade 3 [kit]. | LB1573.7.R427 2012 Gr.3 | LB1573.7.R427 2012 Gr.3 | LC | https://catalog.libraries.psu.edu/catalog/8398041 |
+| Total [kit] : teacher organized training for acquisition of language | LB1139.L3T6 1986 plans | LB1139.L3T6 1986 plans | LC | https://catalog.libraries.psu.edu/catalog/1613181 |
+| Reader's theater [kit] : how things are made | LB1525.3.W552 2009 KIT2 | LB1525.3.W552 2009 KIT2 | LC | https://catalog.libraries.psu.edu/catalog/6598697 |
+| Consumer-operated services [kit]  | HE 20.427:C 76/2/KIT | HE 20.427:C 76/2/KIT. | SUDOC | https://catalog.libraries.psu.edu/catalog/9491885 |
+| Data sources for parameters used in predictive modeling of fire growth and smoke spread [microform] | C 13.58:85-3223 | C 13.58:85-3223 | SUDOC | https://catalog.libraries.psu.edu/catalog/8890653 |
+| Juba dance [sound recording] | Disc M14-34 | Disc M14-34 | ASIS | https://catalog.libraries.psu.edu/catalog/12559915 |
+| Beholden by sight | Thesis 2019bMoore,A | Thesis 2019bMoore,A | ASIS | https://catalog.libraries.psu.edu/catalog/27984930 |
+| Laboratory measurements of permeability reduction in naturally occuring shear bands formed in unlithified sands [electronic resource]  | Thesis 2010mPerez,E | Thesis 2010mPerez,E  | ASIS | https://catalog.libraries.psu.edu/catalog/6683621/ |
 
-These records have examples of things on the end which should be cut off the index for the record itself.
+#### Records with more than one item but ONE unique call number
 
-- Multiple volumes: https://catalog.libraries.psu.edu/catalog/32861539
-- Multiple volumes/years: https://catalog.libraries.psu.edu/catalog/6514822
-- Multiple volumes/no.s/years: https://catalog.libraries.psu.edu/catalog/4670378
-- Multiple years: https://catalog.libraries.psu.edu/catalog/285275
-- Two different LC call #s + a DDC #: https://catalog.libraries.psu.edu/catalog/2488
-- Multiple volumes etc but in German!: https://catalog.libraries.psu.edu/catalog/1517657 (should be handled by our trimming)
-- Map set with weird setup: https://catalog.libraries.psu.edu/catalog/5622587
-- CD: https://catalog.libraries.psu.edu/catalog/26777644
-- Microfilm: https://catalog.libraries.psu.edu/catalog/2729497
-- Children's book with two different call #s: https://catalog.libraries.psu.edu/catalog/6195166 (Picture Books B682amy 2019, PZ7.B6586Amy 2019)
-- Annexed VHS call #: https://catalog.libraries.psu.edu/catalog/2435508
-- Record with ending that shouldn't be trimmed: https://catalog.libraries.psu.edu/catalog/8398041 (LB1573.7.R427 2012 Gr.3)
-- Record with ending that shouldn't be trimmed: https://catalog.libraries.psu.edu/catalog/1613181 (LB1139.L3T6 1986 plans)
-- Record with ending that shouldn't be trimmed: https://catalog.libraries.psu.edu/catalog/6598697 (LB1525.3.W552 2009 KIT2)
-- Record with ending that shouldn't be trimmed: https://catalog.libraries.psu.edu/catalog/4881406 (TS146.H69 2005 DVD set.3)
-- Record with ending that shouldn't be trimmed: https://catalog.libraries.psu.edu/catalog/4881322 (TS146.H69 2005 DVD set.4)
-- Thesis: https://catalog.libraries.psu.edu/catalog/6683621 (Thesis 2010mPerez,E)
-- Thesis: https://catalog.libraries.psu.edu/catalog/27984930 (Thesis 2019bMoore,A)
+(sometimes at more than one location) This unique call number is the base call number.
 
-Examples without records yet:
+| Title | Base Call # | All Call #s | Classification Type | URL |
+| --- | --- | --- | --- | --- |
+| Beginners : the joy and transformative power of lifelong learning | BF637.S4V375 2021 | BF637.S4V375 2021 x 2 | LC | https://catalog.libraries.psu.edu/catalog/32525466 |
+| America's religious wars : the embattled heart of our public life | BL65.P7S26 2019 | BL65.P7S26 2019 x 2 | LC | https://catalog.libraries.psu.edu/catalog/27684100
+| Wolf pack | PS3552.O87658W65 2019 | PS3552.O87658W65 2019 x 2 | LC | https://catalog.libraries.psu.edu/catalog/26474082 |
+| Born in the USA [videorecording] : Muslim Americans | 63033 VHS | 63033 VHS x 2 | ASIS | https://catalog.libraries.psu.edu/catalog/2435508 |
+| Finansy sot͡sialisticheskoĭ promyshlennosti | 332.094K634f | 332.094K634f x 2 | DEWEY | https://catalog.libraries.psu.edu/catalog/1161035 |
 
-- A 13.28:C 26 - this is a gov doc 
-- 305.4097 BRE - Dewey Decimal System
+#### Records with multiple call numbers but ONE base call number
 
-Ok if we don't include Call Numbers that are Special Collections filing info (it's fine if some or all of these _do_ work):
+| Title | Base Call # | All Call #s | Classification Type | URL |
+| --- | --- | --- | --- | --- |
+| Gesammelte Werke | PT2440.N4 1985 | PT2440.N4 1985 Bd.1 Tbd.1; PT2440.N4 1985 Bd.1 Tbd.1 | LC |  https://catalog.libraries.psu.edu/catalog/1517657 |
+| Daily life of African Americans in primary documents | E185.86.D34 2021 | E185.86.D34 2021 v.1; E185.86.D34 2021 v.2; E185.86.D34 2021 v.1; E185.86.D34 2021 v.2 | LC | https://catalog.libraries.psu.edu/catalog/32861539 |
+| Nutrient requirements of swing | SF396.5.N87 | SF396.5.N87 2012; SF396.5.N87 1953; SF396.5.N87 1959; SF396.5.N87 1964; SF396.5.N87 1968; SF396.5.N87 1973; SF396.5.N87 1979; SF396.5.N87 1988; SF396.5.N87 1998 | LC | https://catalog.libraries.psu.edu/catalog/285275 |
+| Applied linguistics review | P129.A67 | P129.A67 v.1 2010; P129.A67 v.2 2011 | LC | https://catalog.libraries.psu.edu/catalog/6514822 |
+| [Ukraine 1:25 000 topographic map set] | G7101.C2 s25.V4 | G7101.C2 s25.V4 Bulganak; G7101.C2 s25.V4 Eltigen; G7101.C2 s25.V4 Kap Shelesnyj Rog; G7101.C2 s25.V4 Kap Takyl; G7101.C2 s25.V4 Kertsch; G7101.C2 s25.V4 Kossa Tschuschka; G7101.C2 s25.V4 Kutschugury; G7101.C2 s25.V4 Ljachowka; G7101.C2 s25.V4 Saporoshskaja; G7101.C2 s25.V4 Weselowka; G7101.C2 s25.V4 Wyschestebliewskaja | LC | https://catalog.libraries.psu.edu/catalog/5622587 we might have to add some kind of exceptions for a handful of records? |
+| Newsletter of the Jewish Right | Microfilm D289 | Microfilm D289 reel.65; Microfilm D289 reel.165 | ASIS | https://catalog.libraries.psu.edu/catalog/2729497 |
+| American economic journal. Economic policy | HD87.A515 | HD87.A515 v.3 no.1-2 2011; HD87.A515 v.3 no.3-4 2011; HD87.A515 v.4 no.1-2 2012; HD87.A515 v.4 no.3-4 2012; HD87.A515 v.5 no.1-2 2013; HD87.A515 v.5 no.3-4 2013; HD87.A515 v.6 no.1-2 2014; HD87.A515 v.6 no.3-4 2014; Periodical; Periodical | LC | https://catalog.libraries.psu.edu/catalog/4670378 (note, it only has ONE base call number because we are excluding "Periodical" see below) |
 
-- 2004-0005R VF 8-4 - https://catalog.libraries.psu.edu/catalog/2688549
-- 9740 boxShare29 GST/AN/03/01
-- MG 410 box01 GST/AP/01/03 - https://catalog.libraries.psu.edu/catalog/9918627
-- MSVF AN 7607 - https://catalog.libraries.psu.edu/catalog/1824204
+#### Records with multiple BASE call numbers
 
+| Title | Base Call #s | All Call #s | Classification Type | URL |
+| --- | --- | --- | --- | --- |
+| Legislative manual, state of Washington | JK9271.A201; Micro 4 PER | JK9271.A201 2019/20; JK9271.A201 2021/22; Micro 4 PER | LC / ASIS | https://catalog.libraries.psu.edu/catalog/478106 |
+Archaeology and the religion of Israel | BS1180.A34 1956; 220.091Al15a 1956; BS1180 A342a 1956 | BS1180.A34 1956; 220.091Al15a 1956; BS1180 A342a 1956 | LC / DEWEY / NLM | https://catalog.libraries.psu.edu/catalog/2488 |
+
+### Call Number Types
+
+| Code | Type | notes | URLs for guidance |
+| --- | --- | --- | --- | 
+| LC | Library of Congress | most widely-used | https://www.ipl.org/div/farq/deweyFARQ.html (scroll down); https://usg.edu/galileo/skills/unit03/libraries03_04.phtml; https://libguides.mit.edu/callnumbers |
+| LCPER | Library of Congress Periodicals | for these purposes consider identical to LC | see above |
+| ASIS | local | think "as is." this covers a wide range of call number types | we have some internal documentation but this covers many types of call number |
+| DEWEY | Dewey Decimal | less widely used than LC here | https://guides.library.appstate.edu/dewey |
+| NLM | National Library of Medicine | often similar to LC | https://research.lib.buffalo.edu/national-library-medicine-call-numbers |
+| SUDOC | Superintendent of Documents classification (SuDoc) | US government documents classification | https://www.fdlp.gov/about-fdlp/22-services/929-sudoc-classification-scheme |
 
 Not to include:
-- xx(32861539.1) - this should only happen for things being acquired and cataloged and so our criteria of "In the Library" should exclude it.
 
+- xx(32861539.1) - this should only happen for things being acquired and cataloged and so our criteria of "In the Library" should exclude it. But if not, begins with: `xx(`
+- `Periodical`
 
 ## Data Ordering for Display & Search
+
+Issue: https://github.com/psu-libraries/psulib_traject/issues/289
 
 Output should be searchable _and_ navigable.
 
@@ -108,11 +114,37 @@ Ordering should look like:
 - KS 1002 .A59a 1960
 - KS 1002 .A64 2021
 
+
+Dewey:
+
+- 746.46 CAR
+- 746.46 CHA
+- 746.461 BRI
+- 746.4612 CAR
+- 746.4613 BRI
+
+SUDOC:
+
+- HE 20.427:B 87/4/2008 
+- HE 20.427:C 76/2/KIT. 
+- HE 20.427:H 33 
+- HE 20.427:H 75/PACK. 
+- HE 20.427:IL 6/KIT 
+- HE 20.427:IN 7 
+
+ASIS:
+
+- Microfilm D302 
+- Microfilm D323 
+- Microfilm F401 
+- Microfilm F402 
+- Microfilm F402a
+
 Stanford did this as a kind of encoded figure. We might also find a way (or a gem?) to sort the call # itself. Decision to make: How do we handle spacing within the call # (and how do we handle it for search?).
 
-Search results will land us in the middle of a browse result. Therefore we will need to build an index so that a call number is searchable (e.g. NK 9112) and we can move forward and backward. This link is an example of what that actually looks like in the CAT right now: https://cat.libraries.psu.edu/uhtbin/cgisirsi/x/0/0/57/25?&searchdata1=NK%209112&library=UP-PAT&class=LC&shadow=NO&item_type=&location=&icat1=&icat2=&maxskip=50&user_id=WEBSERVER
+Search results will land us in the middle of (or a few results into) a browse result. Therefore we will need to build an index so that a call number is searchable (e.g. NK 9112) and we can move forward and backward. This link is an example of what that actually looks like in the CAT right now: https://cat.libraries.psu.edu/uhtbin/cgisirsi/x/0/0/57/25?&searchdata1=NK%209112&library=UP-PAT&class=LC&shadow=NO&item_type=&location=&icat1=&icat2=&maxskip=50&user_id=WEBSERVER
 
-## Information to Display
+## Display
 
 We should have: title, author, publication date, and image for the kind of bookshelf browse view. We'll also want to have a more normal title-based display for folks who might find that more useful (prominent image will be more helpful for some people/fields than others.).
 
