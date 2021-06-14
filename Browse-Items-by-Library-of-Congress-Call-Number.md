@@ -8,8 +8,6 @@ Our indexing process will need to consist of identifying base call numbers; tran
 
 ### Identify Base Call Numbers
 
-Issue: https://github.com/psu-libraries/psulib_traject/issues/285
-
 We will need to identify the one or more BASE call numbers for each record and use them for indexing. A base call number is the call number without any extra volume, number, etc. data.
 
 If an item location `ONLINE`:
