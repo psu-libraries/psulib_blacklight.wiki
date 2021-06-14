@@ -101,8 +101,6 @@ Not to include:
 
 ## Data Ordering for Display & Search
 
-Issue: https://github.com/psu-libraries/psulib_traject/issues/289
-
 Output should be searchable _and_ navigable.
 
 Ordering should look like:
