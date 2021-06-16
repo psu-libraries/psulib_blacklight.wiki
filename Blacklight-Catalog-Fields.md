@@ -43,6 +43,7 @@ all records will have one of these
   - Author
   - Corporate Author
   - Conference Author
+- Thesis Department
 - Format
   - all records will have  
   - spelled out or indicated via icon
@@ -71,6 +72,7 @@ We will also
 | Author | highest | primary |  |
 | Corporate Author | highest | primary |  |
 | Conference Author | highest | primary |  |
+| Thesis Department | highest | primary | will only exist on a small subset of items but very important for those items |
 | Uniform Title | highest | primary |  |
 | Additional Title | highest | primary |  |
 | Published | highest | primary |  |
