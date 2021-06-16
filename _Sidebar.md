@@ -20,7 +20,7 @@
    *  [Sources of CAT data](Sources-of-Data-in-The-CAT)
    *  [Display Fields](Blacklight-Catalog-Fields)
    *  [Title Fields](Title-Fields-Indexing-and-Display)
-   *  [Author and Creator Fields](Author-Creator-Fields-Indexing-and-Display)
+   *  [Author, Creator, and Thesis Department Fields](Author-Creator-Fields-Indexing-and-Display)
    *  [ISSNs and ISBNs](ISSNs-and-ISBNs)
    *  [URL Fields](URL-Fields)
    *  [Publication and Edition Fields](Publication-Info-Fields-Index-and-Display)
