@@ -1,6 +1,6 @@
 We are separating two or three kinds of URLs (`856u`) for display/use in records: fulltext, version or partial, and supplemental URLs. When coded correctly, URLs can be identified by the following factors. Updated 6/18 to change ordering so that we can include `4*` as a backup if not *1 or *2.
 
-**Not Fulltext Flag:** Sometimes links coded in ways that you might think are full text actually contain language in their opening `z` or `3` which indicate that they're not actually fulltext. Words to look for are: `addendum, appendices, appendix, appendixes, cover, excerpt, executive summary, index`. We've made this as `NOT_FULLTEXT` 
+**NOT_FULLTEXT Flag:** Sometimes links coded in ways that you might think are full text actually contain language in their opening `z` or `3` which indicate that they're not actually fulltext. Words to look for are: `addendum, appendices, appendix, appendixes, cover, excerpt, executive summary, index`. We've made this as `NOT_FULLTEXT` 
 
 | 856 indicator | type of link | single record label | results label |
 | --- | --- | --- | --- |
