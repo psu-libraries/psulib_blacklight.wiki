@@ -40,17 +40,17 @@ For each record, we'll want to take the 949a fields, cut off the extra stuff at 
 
 These require no additional processing to identify the base call number.
 
-| Title | Base Call # | All Call #s | Classification Type | URL |
-| --- | --- | --- | --- | --- |
-| El paria Mexicano | PQ7298.413.A468P37 2018 | PQ7298.413.A468P37 2018 | LC | https://catalog.libraries.psu.edu/catalog/28034062 |
-| Readers' theater. Grade 3 [kit]. | LB1573.7.R427 2012 Gr.3 | LB1573.7.R427 2012 Gr.3 | LC | https://catalog.libraries.psu.edu/catalog/8398041 |
-| Total [kit] : teacher organized training for acquisition of language | LB1139.L3T6 1986 plans | LB1139.L3T6 1986 plans | LC | https://catalog.libraries.psu.edu/catalog/1613181 |
-| Reader's theater [kit] : how things are made | LB1525.3.W552 2009 KIT2 | LB1525.3.W552 2009 KIT2 | LC | https://catalog.libraries.psu.edu/catalog/6598697 |
-| Consumer-operated services [kit]  | HE 20.427:C 76/2/KIT | HE 20.427:C 76/2/KIT. | SUDOC | https://catalog.libraries.psu.edu/catalog/9491885 |
-| Data sources for parameters used in predictive modeling of fire growth and smoke spread [microform] | C 13.58:85-3223 | C 13.58:85-3223 | SUDOC | https://catalog.libraries.psu.edu/catalog/8890653 |
-| Juba dance [sound recording] | Disc M14-34 | Disc M14-34 | ASIS | https://catalog.libraries.psu.edu/catalog/12559915 |
-| Beholden by sight | Thesis 2019bMoore,A | Thesis 2019bMoore,A | ASIS | https://catalog.libraries.psu.edu/catalog/27984930 |
-| Laboratory measurements of permeability reduction in naturally occuring shear bands formed in unlithified sands [electronic resource]  | Thesis 2010mPerez,E | Thesis 2010mPerez,E  | ASIS | https://catalog.libraries.psu.edu/catalog/6683621/ |
+| Title | Base Call # | All Call #s | Classification Type |
+| --- | --- | --- | --- |
+| [El paria Mexicano](https://catalog.libraries.psu.edu/catalog/28034062) | PQ7298.413.A468P37 2018 | PQ7298.413.A468P37 2018 | LC |
+| [Readers' theater. Grade 3 [kit].](https://catalog.libraries.psu.edu/catalog/8398041) | LB1573.7.R427 2012 Gr.3 | LB1573.7.R427 2012 Gr.3 | LC |
+| [Total [kit] : teacher organized training for acquisition of language](https://catalog.libraries.psu.edu/catalog/1613181) | LB1139.L3T6 1986 plans | LB1139.L3T6 1986 plans | LC |
+| [Reader's theater [kit] : how things are made](https://catalog.libraries.psu.edu/catalog/6598697) | LB1525.3.W552 2009 KIT2 | LB1525.3.W552 2009 KIT2 | LC |
+| [Consumer-operated services [kit]](https://catalog.libraries.psu.edu/catalog/9491885)  | HE 20.427:C 76/2/KIT | HE 20.427:C 76/2/KIT. | SUDOC |
+| [Data sources for parameters used in predictive modeling of fire growth and smoke spread [microform]](https://catalog.libraries.psu.edu/catalog/8890653) | C 13.58:85-3223 | C 13.58:85-3223 | SUDOC |
+| [Juba dance [sound recording]](https://catalog.libraries.psu.edu/catalog/12559915) | Disc M14-34 | Disc M14-34 | ASIS |
+| [Beholden by sight](https://catalog.libraries.psu.edu/catalog/27984930) | Thesis 2019bMoore,A | Thesis 2019bMoore,A | ASIS |
+| [Laboratory measurements of permeability reduction in naturally occuring shear bands formed in unlithified sands [electronic resource]](https://catalog.libraries.psu.edu/catalog/6683621/)  | Thesis 2010mPerez,E | Thesis 2010mPerez,E  | ASIS |
 
 #### Records with more than one item but ONE unique call number
 
