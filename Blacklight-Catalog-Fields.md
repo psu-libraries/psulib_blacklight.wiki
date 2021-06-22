@@ -57,14 +57,6 @@ all records will have one of these
 
 ## Single item view labels
 
-Regrouped per 4/15 convo. Added priorities which help define ordering and would allow us to tentatively split them up in display areas: primary, secondary, tertiary. Use ordering below, but "priority" helps us judge within those groupings.
-
-We will also
-
-- URL (or URLs)
-- Availability [eventually link call number to browse on shelf]
-- Catkey / MARC View [link on bottom of page to MARC view page]
-
 | Label | Priority | Tentative Grouping | notes | 
 | --- | --- | --- | --- |
 | Title (no label), Vernacular title display if exists (no label, just display form) OR Title / Author (245c, no label, just display form) | highest | primary |  |
@@ -80,6 +72,9 @@ We will also
 | Edition | highest | primary |  |
 | Physical Description (300/340) | highest | primary |  |
 | Additional Creators | high | primary | |
+| Access Online Links | high | primary | |
+| [Additional Links ] | high | primary | For this section, can we do something like if there's more than 5 links, we add an "Expand" aspect so that if we have a record where there's 20 links which really aren't that helpful, users can keep scrolling down | 
+| AVAILABILITY SECTION | | | |
 | Series Title | high | secondary |  |
 | Language | high | secondary |  |
 | Language Note | high | secondary |  |
