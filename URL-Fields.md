@@ -1,11 +1,13 @@
 We are separating two or three kinds of URLs (`856u`) for display/use in records: fulltext, version or partial, and supplemental URLs. When coded correctly, URLs can be identified by the following factors. Updated 6/18 to change ordering so that we can include `4*` as a backup if not *1 or *2.
 
+**Not Fulltext Flag:** Sometimes links coded in ways that you might think are full text actually contain language in their opening `z` or `3` which indicate that they're not actually fulltext. Words to look for are: `addendum, appendices, appendix, appendixes, cover, excerpt, executive summary, index`. We've made this as `NOT_FULLTEXT` 
+
 | 856 indicator | type of link | single record label | results label |
 | --- | --- | --- | --- |
-| `*1` | Version/Partial - version of the resource (sometimes this is used to link to a digitized version of the resource, which is normally `*0`) | Online Version | not displayed |
-| `*2` | Supplemental (this may be a finding aid) | Online Supplement | not displayed |
-| `*0` OR `4*` or `  ` (null null) | Fulltext unless `z` or `3` contain magic words `(addendum, appendices, appendix, appendixes, cover, excerpt, executive summary, index)` that suggest it isn't. Note (2020-11-30): two null indicators could mean anything, so this is erring on providing the link as prominently as possible and individual records can be fixed if we get complaints that they go to something other than full. | Access Online | Access Online |
-| `*0` OR `4*` | Version/Partial if `z` or `3` contain magic words `(addendum, appendices, appendix, appendixes, cover, excerpt, executive summary, index)` that suggest it isn't fulltext. | Online Version | not displayed |
+| `*1` OR (`*0` AND NOT_FULLTEXT ) | Version/Partial - version of the resource.) | Online Version | not displayed |
+| `*2` | Supplemental | Related Resources | not displayed |
+| (`*0` OR `**` ) AND **!**NOT_FULLTEXT | Fulltext | Access Online | Access Online |
+
 
 ## Indexing
 
