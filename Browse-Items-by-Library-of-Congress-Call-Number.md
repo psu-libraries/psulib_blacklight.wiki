@@ -163,7 +163,7 @@ Stanford also includes a box on the page for an item with a nearby on shelf gall
 
 Spoke with J.K. at Stanford, who shared the following:
 
-They create shelfkey and reverse shelfkey. Shelfkey is used to query forward and the reverse backward (using the terms component). So whatever the starting doc is, they take the shelfkey and query the terms component for the next N terms (and same w/ the reverse shelfkey). So they have N reverse shelfkeys from "before" the current document and N shelfkeys "after" the current document. They use those keys to query solr to return documents. However, this was developed several interations of Solr ago so there might be a better built-in function than the "terms" one.
+They create shelfkey and reverse shelfkey. Shelfkey is used to query forward and the reverse backward (using the terms component). So whatever the starting doc is, they take the shelfkey and query the terms component for the next N terms (and same w/ the reverse shelfkey). So they have N reverse shelfkeys from "before" the current document and N shelfkeys "after" the current document. They use those keys to query solr to return documents. However, this was developed several iterations of Solr ago so there might be a better built-in function than the "terms" one.
 
 Resources:
 - https://github.com/sul-dlss/searchworks_traject_indexer/pull/42
@@ -172,5 +172,4 @@ Resources:
 - https://github.com/sul-dlss/searchworks_traject_indexer/blob/master/spec/lib/traject/config/item_info_spec.rb 
 - examples from LC/Dewey/etc in solr docs: https://github.com/sul-dlss/searchworks_traject_indexer/tree/6ba6cbaf3453267a4a02dacdb368ac0c1542a158/spec/fixtures/files/solrmarc_example_docs 
 - https://github.com/sul-dlss/SearchWorks/search?q=shelfkeys
-- Regex example: https://github.com/sul-dlss/searchworks_traject_indexer/blob/master/lib/call_numbers/call_number_base.rb
  
