@@ -56,7 +56,7 @@ These examples reflect the logical order described above. Links are prefixed wit
 
 These require no additional processing to identify the base call number.
 
-| Title | Base Call # | All Call #s | Classification Type |
+| Title | Base Call # | All Call #s | Classification |
 | --- | --- | --- | --- |
 | [El paria Mexicano](https://catalog.libraries.psu.edu/catalog/28034062) | PQ7298.413.A468P37 2018 | PQ7298.413.A468P37 2018 | LC |
 | [Readers' theater. Grade 3 [kit].](https://catalog.libraries.psu.edu/catalog/8398041) | LB1573.7.R427 2012 Gr.3 | LB1573.7.R427 2012 Gr.3 | LC |
@@ -72,7 +72,7 @@ These require no additional processing to identify the base call number.
 
 (sometimes at more than one location) This unique call number is the base call number.
 
-| Title | Base Call # | All Call #s | Classification Type | URL |
+| Title | Base Call # | All Call #s | Classification | URL |
 | --- | --- | --- | --- | --- |
 | Beginners : the joy and transformative power of lifelong learning | BF637.S4V375 2021 | BF637.S4V375 2021 x 2 | LC | https://catalog.libraries.psu.edu/catalog/32525466 |
 | America's religious wars : the embattled heart of our public life | BL65.P7S26 2019 | BL65.P7S26 2019 x 2 | LC | https://catalog.libraries.psu.edu/catalog/27684100
@@ -82,23 +82,22 @@ These require no additional processing to identify the base call number.
 
 #### Records with multiple call numbers but ONE base call number
 
-| Title | Base Call # | All Call #s | Classification Type | URL |
-| --- | --- | --- | --- | --- |
-| Gesammelte Werke | PT2440.N4 1985 | PT2440.N4 1985 Bd.1 Tbd.1; PT2440.N4 1985 Bd.1 Tbd.1 | LC |  https://catalog.libraries.psu.edu/catalog/1517657 |
-| Daily life of African Americans in primary documents | E185.86.D34 2021 | E185.86.D34 2021 v.1; E185.86.D34 2021 v.2; E185.86.D34 2021 v.1; E185.86.D34 2021 v.2 | LC | https://catalog.libraries.psu.edu/catalog/32861539 |
-| Nutrient requirements of swing | SF396.5.N87 | SF396.5.N87 2012; SF396.5.N87 1953; SF396.5.N87 1959; SF396.5.N87 1964; SF396.5.N87 1968; SF396.5.N87 1973; SF396.5.N87 1979; SF396.5.N87 1988; SF396.5.N87 1998 | LC | https://catalog.libraries.psu.edu/catalog/285275 |
-| Applied linguistics review | P129.A67 | P129.A67 v.1 2010; P129.A67 v.2 2011 | LC | https://catalog.libraries.psu.edu/catalog/6514822 |
-| [Ukraine 1:25 000 topographic map set] | G7101.C2 s25.V4 | G7101.C2 s25.V4 Bulganak; G7101.C2 s25.V4 Eltigen; G7101.C2 s25.V4 Kap Shelesnyj Rog; G7101.C2 s25.V4 Kap Takyl; G7101.C2 s25.V4 Kertsch; G7101.C2 s25.V4 Kossa Tschuschka; G7101.C2 s25.V4 Kutschugury; G7101.C2 s25.V4 Ljachowka; G7101.C2 s25.V4 Saporoshskaja; G7101.C2 s25.V4 Weselowka; G7101.C2 s25.V4 Wyschestebliewskaja | LC | https://catalog.libraries.psu.edu/catalog/5622587 we might have to add some kind of exceptions for a handful of records? |
-| Newsletter of the Jewish Right | Microfilm D289 | Microfilm D289 reel.65; Microfilm D289 reel.165 | ASIS | https://catalog.libraries.psu.edu/catalog/2729497 |
-| American economic journal. Economic policy | HD87.A515 | HD87.A515 v.3 no.1-2 2011; HD87.A515 v.3 no.3-4 2011; HD87.A515 v.4 no.1-2 2012; HD87.A515 v.4 no.3-4 2012; HD87.A515 v.5 no.1-2 2013; HD87.A515 v.5 no.3-4 2013; HD87.A515 v.6 no.1-2 2014; HD87.A515 v.6 no.3-4 2014; Periodical; Periodical | LC | https://catalog.libraries.psu.edu/catalog/4670378 (note, it only has ONE base call number because we are excluding "Periodical" see below) |
+| Title | Base Call # | All Call #s | Classification |
+| --- | --- | --- | --- | 
+| [Gesammelte Werke](https://catalog.libraries.psu.edu/catalog/1517657) | PT2440.N4 1985 | PT2440.N4 1985 Bd.1 Tbd.1; PT2440.N4 1985 Bd.1 Tbd.1 | LC | 
+| [Daily life of African Americans in primary documents](https://catalog.libraries.psu.edu/catalog/32861539) | E185.86.D34 2021 | E185.86.D34 2021 v.1; E185.86.D34 2021 v.2; E185.86.D34 2021 v.1; E185.86.D34 2021 v.2 | LC | 
+| [Nutrient requirements of swing](https://catalog.libraries.psu.edu/catalog/285275) | SF396.5.N87 | SF396.5.N87 2012; SF396.5.N87 1953; SF396.5.N87 1959; SF396.5.N87 1964; SF396.5.N87 1968; SF396.5.N87 1973; SF396.5.N87 1979; SF396.5.N87 1988; SF396.5.N87 1998 | LC |
+| [Applied linguistics review](https://catalog.libraries.psu.edu/catalog/6514822) | P129.A67 | P129.A67 v.1 2010; P129.A67 v.2 2011 | LC |
+| [Ukraine 1:25 000 topographic map set](https://catalog.libraries.psu.edu/catalog/5622587) (note, we might have to add some kind of exceptions for a handful of records?)| G7101.C2 s25.V4 | G7101.C2 s25.V4 Bulganak; G7101.C2 s25.V4 Eltigen; G7101.C2 s25.V4 Kap Shelesnyj Rog; G7101.C2 s25.V4 Kap Takyl; G7101.C2 s25.V4 Kertsch; G7101.C2 s25.V4 Kossa Tschuschka; G7101.C2 s25.V4 Kutschugury; G7101.C2 s25.V4 Ljachowka; G7101.C2 s25.V4 Saporoshskaja; G7101.C2 s25.V4 Weselowka; G7101.C2 s25.V4 Wyschestebliewskaja | LC |
+| [Newsletter of the Jewish Right](https://catalog.libraries.psu.edu/catalog/2729497) | Microfilm D289 | Microfilm D289 reel.65; Microfilm D289 reel.165 | ASIS | 
+| [American economic journal. Economic policy](https://catalog.libraries.psu.edu/catalog/4670378) (note, it only has ONE base call number because we are excluding "Periodical" see below) | HD87.A515 | HD87.A515 v.3 no.1-2 2011; HD87.A515 v.3 no.3-4 2011; HD87.A515 v.4 no.1-2 2012; HD87.A515 v.4 no.3-4 2012; HD87.A515 v.5 no.1-2 2013; HD87.A515 v.5 no.3-4 2013; HD87.A515 v.6 no.1-2 2014; HD87.A515 v.6 no.3-4 2014; Periodical; Periodical | LC |
 
 #### Records with multiple BASE call numbers
 
-| Title | Base Call #s | All Call #s | Classification Type | URL |
-| --- | --- | --- | --- | --- |
-| Legislative manual, state of Washington | JK9271.A201; Micro 4 PER | JK9271.A201 2019/20; JK9271.A201 2021/22; Micro 4 PER | LC / ASIS | https://catalog.libraries.psu.edu/catalog/478106 |
-Archaeology and the religion of Israel | BS1180.A34 1956; 220.091Al15a 1956; BS1180 A342a 1956 | BS1180.A34 1956; 220.091Al15a 1956; BS1180 A342a 1956 | LC / DEWEY / NLM | https://catalog.libraries.psu.edu/catalog/2488 |
-
+| Title | Base Call #s | All Call #s | Classification |
+| --- | --- | --- | --- |
+| [Legislative manual, state of Washington](https://catalog.libraries.psu.edu/catalog/478106) | JK9271.A201; Micro 4 PER | JK9271.A201 2019/20; JK9271.A201 2021/22; Micro 4 PER | LC / ASIS | 
+| [Archaeology and the religion of Israel](https://catalog.libraries.psu.edu/catalog/2488) | BS1180.A34 1956; 220.091Al15a 1956; BS1180 A342a 1956 | BS1180.A34 1956; 220.091Al15a 1956; BS1180 A342a 1956 | LC / DEWEY / NLM |
 
 
 ## Data Ordering for Display & Search
