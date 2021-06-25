@@ -8,33 +8,49 @@ Our indexing process will need to consist of identifying base call numbers; tran
 
 ### Identify Base Call Numbers
 
-We will need to identify the one or more BASE call numbers for each record and use them for indexing. A base call number is the call number without any extra volume, number, etc. data.
+A base call number is the call number without any extra volume, number, etc. data. Identify one or more BASE call numbers for each record and use them for indexing.
 
-If an item location `ONLINE`:
+For each record, take the 949a fields, cut off the extra stuff at the end, and determine the 1 or more base call numbers which should be assigned for search/browse purposes:
 
-* ignore in this item call number processing
+* If an item location `ONLINE`, ignore in this item call number processing
+* Exclude the following exact words or forms (as qualified) from base call numbers:
+  * Beginning with `xx(` which are system-generated placeholders.
+  eg. xx(32861539.1) - this should only happen for things being acquired and cataloged and so our criteria of "In the Library" should exclude it. But if not, exclude it.
+  * `Periodical` - exact word match
+* If record has only one item, 949a is the base call number
+* If record has more than one item, uniq the call numbers (949a)
+  * If only one unique call number, this is the "base" call number
+  * If more than one unique call number:
+    * for each unique call number cut off the extra stuff at the end,
+    ```
+     VOL_PARTS = 'bd|tbd|ed|hov|iss|issue|jahrg|new ser|no|part|pts?|ser|shanah|[^a-z]t|v|vols?|vyp'
+     ADDL_VOL_PARTS = [
+      'bklet', 'box', 'carton', 'cass', 'fig', 'flat box', 'grade', 'half box',
+      'half carton', 'index', 'large folder', 'large map folder', 'lp', 'maps',
+      'map folder', 'mfilm', 'mfiche', 'os box', 'os folder', 'pl', 'reel',  'series',
+      'sheet', 'slides', 'small folder', 'small map folder', 'suppl', 'text', 'tube'
+     ]
+    ```
+    * uniq call numbers, 
+    resulting call numbers are the "base" call numbers, process accordingly
 
-If record has only one item:
+### Call Number Types
 
-* 949a is the base call number
+949w field
 
-To find the base call number(s) on any record record with _more than one item_:
+| Code | Type | notes | URLs for guidance |
+| --- | --- | --- | --- | 
+| LC | Library of Congress | most widely-used | https://www.ipl.org/div/farq/deweyFARQ.html (scroll down); https://usg.edu/galileo/skills/unit03/libraries03_04.phtml; https://libguides.mit.edu/callnumbers |
+| LCPER | Library of Congress Periodicals | for these purposes consider identical to LC | see above |
+| ASIS | local | think "as is." this covers a wide range of call number types | we have some internal documentation but this covers many types of call number |
+| DEWEY | Dewey Decimal | less widely used than LC here | https://guides.library.appstate.edu/dewey |
+| NLM | National Library of Medicine | often similar to LC | https://research.lib.buffalo.edu/national-library-medicine-call-numbers |
+| SUDOC | Superintendent of Documents classification (SuDoc) | US government documents classification | https://www.fdlp.gov/about-fdlp/22-services/929-sudoc-classification-scheme |
 
-* .uniq call numbers (949a)
-
-IF only one unique call number:
-
-* this is the "base" call number, process accordingly
-
-IF more than one unique call number:
-
-* for each unique call number cut off the extra stuff at the end using regex
-* re-,uniq call numbers
-* resulting call numbers are the "base" call numbers, process accordingly
-
-For each record, we'll want to take the 949a fields, cut off the extra stuff at the end, and determine the 1 or more base call numbers which should be assigned for search/browse purposes
 
 ### Example Records for Call numbers
+
+These examples reflect the logical order described above. Links are prefixed with the _kind_ of call numbers. 
 
 ####  Records with one item
 
@@ -83,21 +99,7 @@ These require no additional processing to identify the base call number.
 | Legislative manual, state of Washington | JK9271.A201; Micro 4 PER | JK9271.A201 2019/20; JK9271.A201 2021/22; Micro 4 PER | LC / ASIS | https://catalog.libraries.psu.edu/catalog/478106 |
 Archaeology and the religion of Israel | BS1180.A34 1956; 220.091Al15a 1956; BS1180 A342a 1956 | BS1180.A34 1956; 220.091Al15a 1956; BS1180 A342a 1956 | LC / DEWEY / NLM | https://catalog.libraries.psu.edu/catalog/2488 |
 
-### Call Number Types
 
-| Code | Type | notes | URLs for guidance |
-| --- | --- | --- | --- | 
-| LC | Library of Congress | most widely-used | https://www.ipl.org/div/farq/deweyFARQ.html (scroll down); https://usg.edu/galileo/skills/unit03/libraries03_04.phtml; https://libguides.mit.edu/callnumbers |
-| LCPER | Library of Congress Periodicals | for these purposes consider identical to LC | see above |
-| ASIS | local | think "as is." this covers a wide range of call number types | we have some internal documentation but this covers many types of call number |
-| DEWEY | Dewey Decimal | less widely used than LC here | https://guides.library.appstate.edu/dewey |
-| NLM | National Library of Medicine | often similar to LC | https://research.lib.buffalo.edu/national-library-medicine-call-numbers |
-| SUDOC | Superintendent of Documents classification (SuDoc) | US government documents classification | https://www.fdlp.gov/about-fdlp/22-services/929-sudoc-classification-scheme |
-
-Not to include:
-
-- xx(32861539.1) - this should only happen for things being acquired and cataloged and so our criteria of "In the Library" should exclude it. But if not, begins with: `xx(`
-- `Periodical`
 
 ## Data Ordering for Display & Search
 
