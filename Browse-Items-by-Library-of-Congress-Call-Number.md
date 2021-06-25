@@ -72,8 +72,8 @@ These require no additional processing to identify the base call number.
 
 (sometimes at more than one location) This unique call number is the base call number.
 
-| Title | Base Call # | All Call #s | Classification | URL |
-| --- | --- | --- | --- | --- |
+| Title | Base Call # | All Call #s | Classification |
+| --- | --- | --- | --- |
 | [Beginners : the joy and transformative power of lifelong learning](https://catalog.libraries.psu.edu/catalog/32525466) | BF637.S4V375 2021 | BF637.S4V375 2021 x 2 | LC |
 | [America's religious wars : the embattled heart of our public life](https://catalog.libraries.psu.edu/catalog/27684100) | BL65.P7S26 2019 | BL65.P7S26 2019 x 2 | LC |
 | [Wolf pack](https://catalog.libraries.psu.edu/catalog/26474082) | PS3552.O87658W65 2019 | PS3552.O87658W65 2019 x 2 | LC |
