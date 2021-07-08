@@ -86,10 +86,10 @@ all records will have one of these
 | Continues in Part | high | secondary |  |
 | Continued in Part By | high | secondary |  |
 | Formed From | high | secondary |  |
-| Asborbs | high | secondary |  |
-| Asborbed By | high | secondary |  |
-| Asborbs in Part | high | secondary |  |
-| Asborbed in Part By | high | secondary |  |
+| Absorbs | high | secondary |  |
+| Absorbed By | high | secondary |  |
+| Absorbs in Part | high | secondary |  |
+| Absorbed in Part By | high | secondary |  |
 | Separated From | high | secondary |  |
 | Split Into | high | secondary |  |
 | Merged to Form | high | secondary |  |
