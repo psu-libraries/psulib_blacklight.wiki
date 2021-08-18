@@ -1,24 +1,34 @@
 #### using qa as an example 
 kubens catalog-qa
 
-1.) Get a shell in the catalog deployment pod, and create a new collection
+1.) Get a shell in the catalog deployment pod, and create a new collection (kubectl)
 
 ```
 kubectl exec -it deployment/catalog-qa -- /bin/bash
 source /vault/secrets/config
 ```
+
+1.) Get a shell in the catalog deployment pod (rancher)
+From Rancher, click on the cluster, project, and then find the pod. The Rails pod will be called something like `catalog-qa-{{some_hash}}`
+
+
 create next version of collection
 ```
 bundle exec rake solr:create_collection
 bundle exec rake solr:last_incremented_collection
 ```
 
-2.) Get a shell in the traject pod, and run traject
+
+2.) Get a shell in the traject pod, and run traject (kubectl)
 
 ```
 kubectl exec -it deployment/catalog-qa-traject -- /bin/bash
 source /vault/secrets/config
 ```
+
+2.) Get a shell in the traject pod, and run traject (rancher)
+Log into rancher, click on the cluster, project and find the pod. the traject pod will be called something like `catalog-qa-traject-{{hash}}`
+Click on the hamburger menu, and choose execute shell. 
 
 ```
 bundle exec rake traject:index_async['/data/symphony_data/full_extracts/','psulib-blacklight_v5']
