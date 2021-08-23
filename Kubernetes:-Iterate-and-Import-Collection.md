@@ -10,7 +10,8 @@ kubens catalog-qa
        ```
 
     1. Using Rancher  
-       > From Rancher, click on the cluster, project, and then find the pod. The Rails pod will be called something like `catalog-qa-{{some_hash}}`
+       1. Click on the cluster, project, and then find the pod.  
+          The Rails pod will be called something like `catalog-qa-{{some_hash}}`
 
 1. Create a new collection
 
@@ -34,7 +35,7 @@ kubens catalog-qa
        ````
 
     1. Using Rancher  
-       1. Log into rancher, click on the cluster, project and find the pod.  
+       1. Click on the cluster, project and find the pod.  
           The traject pod will be called something like `catalog-qa-traject-{{hash}}`
        1. Click on the hamburger menu, and choose `Execute Shell`.
 
