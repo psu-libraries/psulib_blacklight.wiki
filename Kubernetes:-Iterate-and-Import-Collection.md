@@ -12,12 +12,16 @@ source /vault/secrets/config
 From Rancher, click on the cluster, project, and then find the pod. The Rails pod will be called something like `catalog-qa-{{some_hash}}`
 
 
-create next version of collection
-```
-bundle exec rake solr:create_collection
-bundle exec rake solr:last_incremented_collection
-```
+- Create the next version of collection:
 
+  ```
+  bundle exec rake solr:create_collection
+  ```
+- Check the collection name:
+
+  ```
+  bundle exec rake solr:last_incremented_collection
+  ```
 
 2.) Get a shell in the traject pod, and run traject (kubectl)
 
