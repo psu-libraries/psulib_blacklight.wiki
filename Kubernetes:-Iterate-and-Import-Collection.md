@@ -34,14 +34,19 @@ kubens catalog-qa
        ````
 
     1. Using Rancher  
-       > Log into rancher, click on the cluster, project and find the pod. the traject pod will be called something like `catalog-qa-traject-{{hash}}`
-       > Click on the hamburger menu, and choose execute shell. 
+       1. Log into rancher, click on the cluster, project and find the pod.  
+          The traject pod will be called something like `catalog-qa-traject-{{hash}}`
+       1. Click on the hamburger menu, and choose `Execute Shell`.
 
 1. Run traject for indexing  
-   
+   using `psulib-blacklight_v5` as the last incremented collection:  
    ```
    bundle exec rake traject:index_async['/data/symphony_data/full_extracts/','psulib-blacklight_v5']
    ```
+1. Check the traject logs
+   1. Log into rancher, click on the cluster, project and find the pod.  
+      The traject pod will be called something like `catalog-qa-traject-{{hash}}`
+   1. Click on the hamburger menu, and choose `View Logs`.
 
 1. Check on the status of traject
 https://catalog.qa.k8s.libraries.psu.edu/sidekiq
