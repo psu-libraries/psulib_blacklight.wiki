@@ -77,10 +77,10 @@ Because the regular subject_facet allows for all kinds of subject-type fields an
 
 For subject browse facet (subject_browse_facet?), index:
 
-650|*0|abcdgvxyz:650|*1|abcdgvxyz:650|*3|abcdgvxyz:650|*3|abcdgvxyz
+`650|*0|abcdgvxyz:650|*1|abcdgvxyz:650|*3|abcdgvxyz:650|*3|abcdgvxyz`
 
 ALSO
 
-IF '650|*7|2'.downcase == 'pst' THEN index 650|*7|abcdgvxyz
+`IF '650|*7|2'.downcase == 'pst'` THEN index `650|*7|abcdgvxyz`
 
 Sample catkeys for the pst test: 713144, 15419115, 29252939
