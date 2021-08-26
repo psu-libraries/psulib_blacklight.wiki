@@ -71,12 +71,16 @@ Subjects are grouped under the overall label `Subject` and then ordered in displ
 
 Subjects are indexed as text with a `—` separator replacing v, x, y, and z and creates a hierarchical split for links to search where clicking on `History` in `Aesthetics—History` takes you to a search for the full term but `Aesthetics` is just linked to Aesthetics.
 
-## Subject Browse (post Initial Release)
+## Subject Browse (updated 2021-08-26)
 
-Eventually, we will need to be able to supply some kind of "browse subjects." This is different than searching by subject, as it lists linked subjects in alphabetical order. e.g.:
+Because the regular subject_facet allows for all kinds of subject-type fields and they don't belong well together in an ordered list, we're going to limit our subjects to "topic" (long story how topic is a subset of subject). The facet is mostly simple but we'll want to add one set of PSU-specific subjects to it, which will require a test (650|*7| can be a lot of different kinds of subjects and they're specified in subfield 2). It's supposed to be PSt, but since typoes happne, we'll be safer downcasing it to catch any edge cases.
 
-- Aesthetics
-- Aesthetics—History
-- Aesthetics—History—20th century
+For subject browse facet (subject_browse_facet?), index:
 
-so that if one clicks on `Aesthetics—History`, one finds oneself on a browse page which includes the term above/below. One can then navigate forward and backward through all indexed subjects. This is not MVP 1. However, whatever we can do now to index that would be helpful. Of note, unlike linked subjects in display, browse uses exact matches to only the terms using the record. An entry with `Aesthetics—History` would _only_ show up under `Aesthetics—History`, not also `Aesthetics` so we don't have to worry about parsing those down.
+650|*0|abcdgvxyz:650|*1|abcdgvxyz:650|*3|abcdgvxyz:650|*3|abcdgvxyz
+
+ALSO
+
+IF '650|*7|2'.downcase == 'pst' THEN index 650|*7|abcdgvxyz
+
+Sample catkeys for the pst test: 713144, 15419115, 29252939
