@@ -31,7 +31,7 @@ kubens catalog-qa
        
        ````
        kubectl exec -it deployment/catalog-qa-traject -- /bin/bash`
-       source /vault/secrets/config`
+       source /vault/secrets/config
        ````
 
     1. Using Rancher  
@@ -53,13 +53,16 @@ kubens catalog-qa
 https://catalog.qa.k8s.libraries.psu.edu/sidekiq
 
 1. Connect to Solr
-
     1. Get solr credentials 
+        1. Using `kubectl`
         
-       ```
-       kubectl exec deployment/catalog-qa -- env | grep SETTINGS__solr
-       ```
-     
+           ```
+           kubectl exec deployment/catalog-qa -- env | grep SETTINGS__solr
+           ```
+        1. Using Rancher  
+           ```
+           env | grep SETTINGS__solr 
+           ```     
     1. Visit https://catalog.qa.k8s.libraries.psu.edu/solr and smash in the credentials from above.
 
 1. Flip the collection   
@@ -74,3 +77,7 @@ Once the indexing is done, and after any verification takes place -- we can upda
 
 
 
+
+***
+
+***
