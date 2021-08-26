@@ -1,5 +1,4 @@
-#### using qa as an example 
-kubens catalog-qa
+>  Note: Using qa as an example `kubens catalog-qa`  
 
 1. Get a shell in the catalog deployment pod  
     1. Using `kubectl`
