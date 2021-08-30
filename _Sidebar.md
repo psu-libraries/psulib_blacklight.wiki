@@ -47,6 +47,7 @@
    *  [Acceptance Tests](Acceptance-Tests)
    *  [Regression Testing](Regression-Testing)
    *  [Sample Queries](Sample-Queries)
+   *  [Search Result Expectations](Search-Match-and-Weight-Testing)
 *  Development Setup and Notes
    *  [Development Setup](https://github.com/psu-libraries/psulib_blacklight/blob/master/README.md)
    *  [Development Strategy](Development-Strategy)
