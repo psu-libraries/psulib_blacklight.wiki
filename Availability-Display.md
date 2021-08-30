@@ -1,4 +1,4 @@
-# Holdings and Availability
+# Availability
 
 For Bound-Withs, see [Holdings and Availability for Bound-Withs](https://github.com/psu-libraries/psulib_blacklight/wiki/Holdings-and-Availability-for-Bound-Withs).
 
