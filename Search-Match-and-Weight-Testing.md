@@ -3,7 +3,7 @@ The challenge in creating search match and weight testing is that the catalog da
 | Term | Field | Expected Results | Expected Result Count |
 | --- | --- | --- | --- |
 | `Because of Winn-Dixie` | Title | all results title_tsim contains "Because of Winn-Dixie" | fewer than 10  |
-| `Because of Winn-Dixie` | Keyword | first 6 results title_tsim all contain "Because of Winn-Dixie"  | fewer than 25 |
+| `Because of Winn-Dixie` | Keyword | first 6 results title_tsim all contain "Because of Winn-Dixie"  | fewer than 15 |
 | `pittsburgh sanborn fire insurance map` | Keyword | first 7 results title_tsim contains words "insurance" "maps" "pittsburgh" and "pennsylvania" in the titles. (this is not what we're searching for but it's the results we expect to get up front) | fewer than 50  |
 | `ann cooper albright` | Keyword | first 10 results either author_tsim or author_addl_tsim contains "Albright, Ann Cooper" | fewer than 50 |
 | `Phenomenological Gateway to Reality` | Keyword | none | 0 results |
