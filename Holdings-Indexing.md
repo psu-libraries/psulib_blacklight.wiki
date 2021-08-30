@@ -1,4 +1,4 @@
-# Index summary holdings
+# Indexing Summary Holdings
 
 First, what are summary holdings? Summary holdings provide information "at a glance" regarding our journals, magazines, newspapers, and other periodicals. For example, if we have over 100 volumes, the summary holdings could provide you with the basic, helpful information: 1893-1922; 1931-1935; 1937-1992 --- which helps you know you won't find anything more recent than 1992 and there are some gaps.
 
