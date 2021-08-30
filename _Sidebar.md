@@ -41,7 +41,7 @@
    *  [LCCN](LCCN)
    *  [Endowment Codes and Names](Endowment-Codes-and-Names)
    *  [Adding Linked to Request Scanning](Links-to-Request-Scanning)
-   *  [Holdings Indexing](Holdings-Indexing)
+   *  [Summary Holdings Indexing](Holdings-Indexing)
 *  [My Account](https://github.com/psu-libraries/psulib_blacklight/wiki/My-Account-Components)
    *  [Test Account Guidelines](Test-User-Types-for-My-Account)
 *  [Tests](#)
