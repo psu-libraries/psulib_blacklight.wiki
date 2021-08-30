@@ -68,6 +68,8 @@ It is _unlikely_ that a unit will be just 852 and 867 or that it will contain re
 
 ## Sample Data
 
+More sample catkeys which contain 867: 1681275, 1979901, 1994409, 2004296, 2065914, 15417033, 15417373, 2701356, 2701384, 3276182
+
 ### One Unit: One 852, One 866
 
 Bound journal: 1846251. One location/holding pair. https://catalog.libraries.psu.edu/catalog/1846251/marc_view
