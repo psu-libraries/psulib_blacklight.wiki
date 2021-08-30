@@ -6,7 +6,7 @@
     *  [Nearby on Shelf](https://github.com/psu-libraries/psulib_blacklight/wiki/Nearby-on-Shelf)
     *  [Browse by Subject, Author, and Title](https://github.com/psu-libraries/psulib_blacklight/wiki/Browse-Search:-Subject,-Author,-Title)
     *  [Availability Display](https://github.com/psu-libraries/psulib_blacklight/wiki/Availability-Display)
-    *  [Summary Holdings Display(Summary-Holdings-Display)
+    *  [Summary Holdings Display](Summary-Holdings-Display)
     *  [Holdings and Availability for Bound-Withs](https://github.com/psu-libraries/psulib_blacklight/wiki/Holdings-and-Availability-for-Bound-Withs)
     *  [Holds and ILL](https://github.com/psu-libraries/psulib_blacklight/wiki/Holds-and-ILL)
     *  [Temporary Hold Button](https://github.com/psu-libraries/psulib_blacklight/wiki/Temporary-Hold-Button)
