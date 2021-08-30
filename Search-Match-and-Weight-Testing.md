@@ -1,4 +1,4 @@
-The challenge in creating search match and weight testing is that the catalog data changes all the time. The tests recommended below all operate based on results which "contain" vs. match and results numbers "fewer than X" where X is higher than the actual expected matches but lower than the matches from the initial Catalog launch.
+The challenge in creating search match and weight testing is that the catalog data changes all the time. The tests recommended below all operate based on results which "contain" (should be case-insensitive) vs. match and results numbers "fewer than X" where X is higher than the actual expected matches but lower than the matches from the initial Catalog launch.
 
 | Term | Field | Expected Results | Expected Result Count |
 | --- | --- | --- | --- |
@@ -12,3 +12,4 @@ The challenge in creating search match and weight testing is that the catalog da
 | `failed empire zubok` | Keyword | - | fewer than 5 |
 | `Karl Case, Ray Fair` | Keyword | first 6 results title_tsim should contain "principles" | fewer than 25 |
 | `Scientific Integrity, Francis Macrina` | Keyword | all results title_tsim should contain "scientific integrity" | fewer than 10 |
+| `Embodied Food Politics` | Keyword | first result title_tsim should contain "embodied food politics" | fewer than 50 |
