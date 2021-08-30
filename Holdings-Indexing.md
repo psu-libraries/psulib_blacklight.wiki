@@ -1,6 +1,6 @@
 # Indexing Summary Holdings
 
-First, what are summary holdings? Summary holdings provide information "at a glance" regarding our journals, magazines, newspapers, and other periodicals. For example, if we have over 100 volumes, the summary holdings could provide you with the basic, helpful information: 1893-1922; 1931-1935; 1937-1992 --- which helps you know you won't find anything more recent than 1992 and there are some gaps.
+First, what are summary holdings? Summary holdings provide information "at a glance" regarding our journals, magazines, newspapers, and other periodicals. For example, if we have over 100 volumes, the summary holdings could provide you with the basic, helpful information: 1893-1922; 1931-1935; 1937-1992; Indexes to 1980-1990. --- which helps you know you won't find anything more recent than 1992 and there are some gaps.
 
 It might also explain what a call number like "Periodical" means -- e.g. that we have "Current issue" or "Current year only."
 
@@ -29,7 +29,7 @@ Summary holdings consist of "units" with some combination of the following 3 fie
 
 Summary holdings fields will group and may repeat in a record. It's best to think of them as "units". Each unit is connected to a unique location. Each location _should_ only have one unit associated with it.
 
-Each "unit" begins with an 852 but the 866 and 867 may recur multiple times in a "unit". Some very basic examples of how this might look:
+Each "unit" begins with an 852 but the 866, 867, and 868 may recur multiple times in a "unit" (mostly just the 866). Some very basic examples of how this might look:
 
 ```
 852 (unit 1)
@@ -40,11 +40,16 @@ Each "unit" begins with an 852 but the 866 and 867 may recur multiple times in a
 852 (unit 3)
 866
 867
+852 (unit 4)
+866
+866
+868
 ```
 
 ```
 852 (unit 1)
 866
+868
 ```
 
 ```
@@ -69,11 +74,13 @@ These are things we should be able to expect when parsing holdings:
 3. Each holding "unit" may contain one or more 867s (0,~)
 4. Each holding "unit" may contain one or more 868s (0,~)
 
-It is _unlikely_ that a unit will be just 852 and 867 or that it will contain repeating 867s or 868s, but we should not rule out these possibilities. Repetition is primarily based around any differentiation in the data.
+It is _unlikely_ that a unit will be just 852 and 867 or that it will contain repeating 867s or 868s, but we should not rule out these possibilities. Repetition is primarily based around any differentiation in the data, not length.
 
 ## Sample Data
 
-More sample catkeys which contain 867: 1681275, 1979901, 1994409, 2004296, 2065914, 15417033, 15417373, 2701356, 2701384, 3276182
+Additional sample catkeys which contain 867: 1681275, 1979901, 1994409, 2004296, 2065914, 15417033, 15417373, 2701356, 2701384, 3276182
+
+Additional sample catkeys which contain 868: 1199576, 127466, 821732, 1199576
 
 ### One Unit: One 852, One 866
 
@@ -112,6 +119,18 @@ Bound journal: 811044. Three sets of holdings in three locations in _two_ librar
 `852 00 a| PSt b| UP-MICRO c| MFILM-NML h| Microfilm E158`<br/>
 `866 \0 8| 0 a| v.32 no.1 1968-v.34 no.48 1970 (reel 62:1)`<br/>
 `866 \0 8| 0 a| Duplicate filmings: v.33 no.6 1969-v.33 no.9 1969 (reel 38:5), v.33 no.22 1969 (reel 38:5)`
+
+### Three Units: Includes 868s
+
+Journal/Periodical with indexes: 1199576. We keep large number of volumes out at the annex but keep the cumulative indexes in Pattee so people can browse the index from the shelf and know which volume to request. Harrisburg happens to have some too: https://catalog.libraries.psu.edu/catalog/1199576/marc_view
+
+`852 01 a| PSt b| UP-PAT c| PATTEE-B h| AG305 i| .N7`<br/>
+`868 \0 8| 2 a| cumulative indexes: v.1-v.192`<br/>
+`852 01 a| PSt b| UP-ANNEX c| ANNEX h| AG305 i| .N7`<br/>
+`866 \0 8| 0 a| v.1(1848)-v.179(1940), v.186:no.2-no.14(1944), v.187(1944)-v.255(2010)`<br/>
+`852 8\ a| PSt b| HARRISBURG c| PERIOD-HB h| Periodical`<br/>
+`866 \0 8| 0 a| n.s. v.21(1974)-n.s. v.41(1994)`
+
 
 ### One Unit: One 852, Two 866, One 867
 
