@@ -2,7 +2,7 @@
 
 ## Long-Term Goal: No Recalls
 
-The item is `holdable == true` BUT all copies are `chargeable == false` OR in a non-holdable location/type (which do we text?) THEN check login/prompt login THEN:
+The item is `holdable == true` BUT all copies are `chargeable == false` OR in a non-holdable location/type (which do we check?) THEN check login/prompt login THEN:
 
 * If not a PA borrower (or other excluded type, but that seems like the current excluded type), send to Illiad along with basic fields for the record.
 * If a PA borrower (or other excluded type) put continue to My Account, where the hold they place will be non-recalling (but the person won't be able to renew it)
