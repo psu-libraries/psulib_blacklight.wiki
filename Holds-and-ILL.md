@@ -9,6 +9,8 @@ The item is `holdable == true` BUT all copies are `chargeable == false` OR in a 
 
 Look into: If the person is eligible for Illiad but doesn't yet have account, use PSU's auth system to populate a form to create the account -- do we still need to do this or what's the process like otherwise?
 
+We'd then remove the item display text/link prompting people to get it via ILL and just replace with something like "Checked out"
+
 ## I Want It Button Logic
 
 Display for I Want It button should follow the following logic:
