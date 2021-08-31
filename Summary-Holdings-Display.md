@@ -2,6 +2,18 @@
 
 For more information about what Summary Holdings are and how they might appear on the record see [the indexing summary holdings wiki page](https://github.com/psu-libraries/psulib_blacklight/wiki/Holdings-Indexing).
 
+## Ideas for Display
+
+Right now [how it looks in the CAT](https://github.com/psu-libraries/psulib_blacklight/wiki/Summary-Holdings-Display#how-it-looks-in-the-cat) is serious overkill compared to what's actually needed. Because each summary holding is tied to a library, we might be able to do something like the following: In Availability, match library codes and display the summary holdings at the top of each library's section in availability.
+
+We could skip over re-displaying the library name and call number but _would_ want to match the location code to our translation table so that we could differentiate in repeating cases. For simplicity's sake, we wouldn't want to display the location unless there was more than one.
+
+I'll make some basic mockups but need to figure out the best place to upload for display here.
+
+Notes:
+
+1. Summary holding MAY repeat for a "Library" when there are two shelf locations. One example is [UP-ANNEX](https://github.com/psu-libraries/psulib_blacklight/wiki/Summary-Holdings-Display#three-units-varied-numbers-of-fields-852-and-866-only). Another common one would be if a library has the "Periodical" with current 6 months on one shelf in a public area and the bound volumes of the journal in another area.
+
 ## How It Looks in the CAT
 
 ### One Unit: One 852, One 866
