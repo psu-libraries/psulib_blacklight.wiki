@@ -1,90 +1,99 @@
-Note: we have only developed on Macs thus far.                                                                                                                
-                                                                                                                                                              
-* Get `homebrew` installed and configured using [these instructions from scholarsphere until step 12](https://github.com/psu-libraries/scholarsphere-3/wiki/Ho
-w-to-Install-on-a-fresh-Mac)                                                                                                                                  
-* `ruby` via `rbenv` ([Upgrading Ruby Version Using rbenv](https://github.com/psu-libraries/psulib_blacklight/wiki/Upgrading-Ruby-Version-Using-rbenv))       
-* Get docker desktop installed. See https://www.docker.com/products/docker-desktop                                                                            
-                                                                                                                                                              
-## Development Setup                                                                                                                                          
-1.  [Make sure you have ssh keys established on your machine](https://help.github.com/articles/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent/#genera
-ting-a-new-ssh-key)                                                                                                                                           
-1.  Make sure you have docker desktop running                                                                                                                 
-1.  Clone the application and install:                                                                                                                        
-    ```                                                                                                                                                       
+## Dependencies
+
+### Homebrew
+
+You'll need this to install things like Redis, specialized executables, and development libraries for related gems need by the application, unless you're using docker for this (see below).
+
+To install, go to: https://brew.sh/
+
+### Ruby
+
+Install the version specified in [.ruby-version](https://github.com/psu-libraries/psulib_blacklight/blob/main/.ruby-version)
+
+There are a number of different version managers you can use:
+
+* [rbenv](https://github.com/psu-libraries/psulib_blacklight/wiki/Upgrading-Ruby-Version-Using-rbenv)
+* [asdf](https://asdf-vm.com/)
+* [rvm](https://rvm.io/rvm/install)
+* [chruby](https://github.com/postmodern/chruby)
+* docker (see below)
+
+### Docker
+
+We use docker, by way of docker-compose, to manage dependencies such as Redis and Solr. You can even run the entire Rails app in its own container and eliminate the need for any local Ruby management and homebrew libraries; however, the performance it noticeably faster if you use your local machine for Ruby, Rails, and gems, while using docker for ancillary dependencies such as Solr and Redis.
+
+Docker can be installed different ways. The easiest is probably to just use Docker Desktop.
+See https://www.docker.com/products/docker-desktop
+
+### Redis
+
+Install via homebrew
+
+    brew install redis                                                                                                                                        
+    brew services start redis
+
+Or, use the docker image (see below for specific instructions)
+
+
+### Solr
+
+While you can technically run this locally, it's much easier to just let docker deal with this (see below for specific instructions).
+
+## Install the Application
+
+### Clone the repo
+
     git clone git@github.com:psu-libraries/psulib_blacklight.git                                                                                              
     cd psulib_blacklight                                                                                                                                      
-    bundle install --without production test                                                                                                                  
-    ```                                                                                                                                                       
-                                                                                                                                                              
-1.  Create the database and run the migrations                                                                                                                
-    ```                                                                                                                                                       
-    bundle exec rake db:create db:migrate                                                                                                                     
-    ```                                                                                                                                                       
-                                                                                                                                                              
-1.  Start the application (showing `foreman` method, but just look at `Procfile.dev` to see what that is running if you'd rather some other method like `tmux`
-)                                                                                                                                                             
-    ```                                                                                                                                                       
-    bundle exec foreman start -f Procfile.dev                                                                                                                 
-    ```                                                                                                                                                       
-                                                                                                                                                              
-1. Redis is used to manage search sessions. By default, it's set to local host on the default port. If you need to                                            
-   change this, you can update `settings.yml`. Otherwise, ensure that redis is running locally. You can install redis                                         
-   via homebrew:                                                                                                                                              
-    ```                                                                                                                                                       
-    brew install redis                                                                                                                                        
-    brew services start redis                                                                                                                                 
-    ```                                                                                                                                                       
-                                                                                                                                                              
-    Note: on a Mac you may be asked by the OS if you want to allow incoming connections to Ruby. Because this is a local dev instance, you can choose to deny 
-incoming connections. This configuration can be found in the Security & Privacy section of the Systems Preferences.  
+    bundle install
+    bundle exec rake db:create db:migrate
 
-## Docker-compose                                                                                                                                    [10/1911]
+If any gems fail to install, it's usually an indication that you need to install specific development libraries via homebrew. For example, the sqlite gem needs `brew install sqlite` to install properly.
+
+The bundler gem is usually installed when you install Ruby, but a `gem install bundler` can fix that. Bundler may complain if the version of bundler you're running is different than the one listed in the Gemfile.lock. You can ignore it, or install the specific one with:
+
+    gem install bundler -v [version listed in Gemfile.lock]
+
+### Start Dependencies
+
+If you want to use docker for Redis and Solr:
+
+    docker-compose up --build redis solr
+
+If you've already built them, the omit the `--build` flag
+
+If you want to use Redis locally via homebrew, then just start solr
+
+    docker-compose up solr
+
+Changes in the ports or hosts of these services is specified in `settings.yml` but all of them are set to their defaults and should not need changing.
+
+## Setup and Testing                                                                                                                                                                                                                                                                                       
                                                                                                                                                               
-Start up the application with all it's dependencies                                                                                                           
-```                                                                                                                                                           
-docker-compose up --build -d                                                                                                                                  
-```                                                                                                                                                           
-                                                                                                                                                              
-Initialize database, solr                                                                                                                                     
-```                                                                                                                                                           
-docker-compose exec web bundle exec rails db:migrate                                                                                                          
-docker-compose exec web bundle exec rake solr:initialize_collection                                                                                           
-docker-compose exec web bundle exec rake solr:update_config
-docker-compose exec web bundle exec rake solr:create_alias
-```
+Initialize the database and load the test data into Solr:
+                                                                                                                                                                                                                                                                                         
+    bundle exec rake db:create db:migrate
+    bundle exec rake solr:create_collection
+    bundle exec rake solr:update_config
+    bundle exec rake solr:create_alias
+    bundle exec rake solr:load_fixtures                                                                                                  
 
-Run Tests
-```
-docker-compose exec -e RAILS_ENV=test web  bundle exec rake ci
-```
+Run the test suite:
 
-Go Home for the day
-```
-docker-compose down
-```
+    bundle exec rspec
 
-Clean up all the volumes (start over from scratch)
-```
-docker-compose down -v 
-```
+## Start the Application
 
-Logs (follow)
-```
-docker-compose logs -f web
-```
+    bundle exec rails s
+
+And go to http://localhost:3000
+
+Alternatively, you can use [puma-dev](https://github.com/puma/puma-dev)
 
 ## Indexing
 
 Use [Traject](https://github.com/psu-libraries/psulib_traject#build-an-index)
 
-
 To clean out data that is being preserved explicitly run:
-```
-bundle exec rails solr:clean
-```
-
-## Building and Using Javascript
-
-Follow the instructions for [How To Use Webpacker](https://github.com/psu-libraries/psulib_blacklight/wiki/How-To-Use-Webpacker) to compile javascript assets.
-
-
+    
+    bundle exec rails solr:clean
