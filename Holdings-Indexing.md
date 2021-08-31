@@ -23,7 +23,7 @@ Summary holdings consist of "units" with some combination of the following 3 fie
 | **867** | a | Supplemental | display information for supplement holdings | a long text string |
 | **868** | a | Index | display information for holdings of indexes | a long text string |
 
-(text strings may be _quite_ long as repetition is based on a difference in the material, not the fact that a list is going on _forever_)
+(text strings may be _quite_ long as repetition is based on a difference in the material, not the fact that a list is going on _forever_ -- so you'll see repetitions here which are "supplemental filmings," for example, which are probably duplicates.)
 
 ## Why Summary Holdings Are Weird
 
@@ -73,8 +73,9 @@ These are things we should be able to expect when parsing holdings:
 2. Each holding "unit" may contain one or more 866s (0,~)
 3. Each holding "unit" may contain one or more 867s (0,~)
 4. Each holding "unit" may contain one or more 868s (0,~)
+5. Within each holding "unit" the MARC fields will be in order (so we could test for each one's existence if there's more than one 852)
 
-It is _unlikely_ that a unit will be just 852 and 867 or that it will contain repeating 867s or 868s, but we should not rule out these possibilities. Repetition is primarily based around any differentiation in the data, not length.
+It is _unlikely_ that a unit will be just 852 and 867 or that it will contain repeating 867s or 868s, but we should not rule out these possibilities. Repetition is primarily based around any differentiation in the data, not length. Note: I don't have proof that 867 or 868 ever repeat within a unit, I just also don't have proof that they don't--we could analyze the data if that would be helpful, but since 866 can also repeat it makes about as much sense just to plan for three possibly-repeating fields.
 
 ## Sample Data
 
