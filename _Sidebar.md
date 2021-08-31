@@ -50,7 +50,7 @@
    *  [Sample Queries](Sample-Queries)
    *  [Search Result Expectations](Search-Match-and-Weight-Testing)
 *  Development Setup and Notes
-   *  [Development Setup](https://github.com/psu-libraries/psulib_blacklight/blob/master/README.md)
+   *  [Development Setup](https://github.com/psu-libraries/psulib_blacklight/wiki/Development-Setup)
    *  [Development Strategy](Development-Strategy)
    *  [How To Use Webpacker](How-To-Use-Webpacker)
    *  [Continuous Integration](Continuous-Integration)
