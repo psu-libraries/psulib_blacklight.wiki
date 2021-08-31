@@ -2,17 +2,14 @@
 
 For more information about what Summary Holdings are and how they might appear on the record see [the indexing summary holdings wiki page](https://github.com/psu-libraries/psulib_blacklight/wiki/Holdings-Indexing).
 
-
 ## How It Looks in the CAT
 
 ### One Unit: One 852, One 866
 
 Bound journal: 1846251. One location/holding pair. https://catalog.libraries.psu.edu/catalog/1846251/marc_view
 
-UP-SPECCOL
-
-Location: HC-SERIALS --- Call no.: HD6515.P4 I5 F
-
+**UP-SPECCOL**<br/>
+Location: HC-SERIALS --- Call no.: HD6515.P4 I5 F<br/>
 Summary holdings: v.13(1957/58); v.17(1961/62)-v.33(1977/78)
 
 ### One Unit: One 852, Two 866s
@@ -21,97 +18,72 @@ Microform: 2702238. Two holdings subsections at one location. https://catalog.li
 
 So essentially this demos how we'll repeat 866s until you hit another 852.
 
-UP-MICRO
-
-Location: MFILM-NML --- Call no.: Microfilm E158
-
-Summary holdings: v.1 no.1 1970-v.1 no.15 1970 (reel 64:2), v.1 no.16 1971-v.2 no.4 1971 (reel 84:4), v.2 no.5 1972-v.3 no.4 1972 (reel 110:4), v.3 no.5 1973-v.4 no.2 1973 (reel 139:5), v.4 no.3 1974-v.4 no.12 (reel 166:2), v.5 no.1 1975-v.5 no.10 1975 (reel 188:4), v.5 no.11 1976-v.6 no.9 1976 (reel 215:7), v.6 no.10 1977-v.8 no.4 1978 (reel 244:2), v.8 no.1 1978 (2nd filming)-v.8 no.11 1978 (reel 273:5), v.9 no.1 1979-v.10 no.4 1980 (reel 305:7), v.10 no.5 1980-v.10 no.11 1980 (reel 335:5), v.11 no.1 1981-v.11 no.11 (reel 365:1), v.12 no.1 1982-v.12 no.11 1982 (reel 393:5), v.13 no.1 1983-v.13 no.11 1983 (reel 418:4), v.14 no.1 1984-v.14 no.11 1984 (reel 440:6), v.14 no.12 1985 (reel 469:2), v.15 no.2 1985-v.15 no.11 1985 (reel 469:2)
-
+**UP-MICRO**<br/>
+Location: MFILM-NML --- Call no.: Microfilm E158<br/>
+Summary holdings: v.1 no.1 1970-v.1 no.15 1970 (reel 64:2), v.1 no.16 1971-v.2 no.4 1971 (reel 84:4), v.2 no.5 1972-v.3 no.4 1972 (reel 110:4), v.3 no.5 1973-v.4 no.2 1973 (reel 139:5), v.4 no.3 1974-v.4 no.12 (reel 166:2), v.5 no.1 1975-v.5 no.10 1975 (reel 188:4), v.5 no.11 1976-v.6 no.9 1976 (reel 215:7), v.6 no.10 1977-v.8 no.4 1978 (reel 244:2), v.8 no.1 1978 (2nd filming)-v.8 no.11 1978 (reel 273:5), v.9 no.1 1979-v.10 no.4 1980 (reel 305:7), v.10 no.5 1980-v.10 no.11 1980 (reel 335:5), v.11 no.1 1981-v.11 no.11 (reel 365:1), v.12 no.1 1982-v.12 no.11 1982 (reel 393:5), v.13 no.1 1983-v.13 no.11 1983 (reel 418:4), v.14 no.1 1984-v.14 no.11 1984 (reel 440:6), v.14 no.12 1985 (reel 469:2), v.15 no.2 1985-v.15 no.11 1985 (reel 469:2)<br/>
 Summary holdings: Second filmings: v.11 no.2 1981-v.11 no.4 1981 (reel 335:5)
 
 ### Two Units: One 852, One 866
 
 Bound journal: 762960. Two sets of holdings in two locations: https://catalog.libraries.psu.edu/catalog/762960/marc_view 
 
-UP-ANNEX
+**UP-ANNEX**<br/>
+Location: ANNEX --- Call no.: QA1 .C73<br/>
+Summary holdings: v.1(1934)-v.21(1969)<br/>
 
-Location: ANNEX --- Call no.: QA1 .C73
-
-Summary holdings: v.1(1934)-v.21(1969)
-
-UP-PAMS
-
-Location: BDJNL-PM --- Call no.: QA1 .C73
-
-Summary holdings: v.22(1970)-v.148(2012)
+**UP-PAMS**<br/>
+Location: BDJNL-PM --- Call no.: QA1 .C73<br/>
+Summary holdings: v.22(1970)-v.148(2012)<br/>
 
 ### Three Units: Varied numbers of fields (852 and 866 only)
 
 Bound journal: 811044. Three sets of holdings in three locations in _two_ libraries (two in UP-ANNEX) with varying numbers of fields https://catalog.libraries.psu.edu/catalog/811044/marc_view
 
-UP-ANNEX
-
-Location: CATO-2 --- Call no.: HX1 .M3 --- Note: Microfilm
-
+**UP-ANNEX**<br/>
+Location: CATO-2 --- Call no.: HX1 .M3 --- Note: Microfilm<br/>
 Summary holdings: v.45(1981)-v.66(2002)
 
-UP-ANNEX
-
-Location: CATO-PARK --- Call no.: HX1 .M53
+**UP-ANNEX**<br/>
+Location: CATO-PARK --- Call no.: HX1 .M53<br/>
 Summary holdings: v.36 (Aug.11) 1972-v.44 1980
 
-UP-MICRO
-
-Location: MFILM-NML --- Call no.: Microfilm E158
-Summary holdings: v.32 no.1 1968-v.34 no.48 1970 (reel 62:1)
+**UP-MICRO**<br/>
+Location: MFILM-NML --- Call no.: Microfilm E158<br/>
+Summary holdings: v.32 no.1 1968-v.34 no.48 1970 (reel 62:1)<br/>
 Summary holdings: Duplicate filmings: v.33 no.6 1969-v.33 no.9 1969 (reel 38:5), v.33 no.22 1969 (reel 38:5)
 
 ### Three Units: Includes 868s
 
 Journal/Periodical with indexes: 1199576. We keep large number of volumes out at the annex but keep the cumulative indexes in Pattee so people can browse the index from the shelf and know which volume to request. Harrisburg happens to have some too: https://catalog.libraries.psu.edu/catalog/1199576/marc_view
 
-UP-PAT
-
+**UP-PAT**<br/>
 Location: PATTEE-B --- Call no.: AG305 .N7
-
 Index text holdings: cumulative indexes: v.1-v.192
 
-HARRISBURG
-
-Location: PERIOD-HB --- Call no.: Periodical
-
+**HARRISBURG**<br/>
+Location: PERIOD-HB --- Call no.: Periodical<br/>
 Summary holdings: n.s. v.21(1974)-n.s. v.41(1994)
 
-UP-ANNEX
-
-Location: ANNEX --- Call no.: AG305 .N7
-
+**UP-ANNEX**<br/>
+Location: ANNEX --- Call no.: AG305 .N7<br/>
 Summary holdings: v.1(1848)-v.179(1940), v.186:no.2-no.14(1944), v.187(1944)-v.255(2010)
 
 ### One Unit: One 852, Two 866, One 867
 
 Newspaper: 2701588. Includes 867 field "Supplemental Text Holdings": https://catalog.libraries.psu.edu/catalog/2701588/marc_view/
 
-UP-MICRO
-
-Location: MFILM-NML --- Call no.: Microfilm E158
-
-Summary holdings: v.1 no.1 1975-v.1 no.1 1975 (reel 192:13), v.1 no.12 1975-v.1 no.21 1975 (reel 193:1), v.1 no.22 1975 (reel 221:6), v.1 no.23 1975 (reel 193:1), v.2 no.1 1976 (reel 221:6)-v.2 no.4 1976 (reel 221:6), v.2 no.8 1976-v.2 no.23 1976 (reel 221:6), v.3 no.1 1977-v.3 no.44 1977 (reel 252:3), v.4 no.1 1978-v.4 no.51 1978 (reel 279:10), v.4 no.52 1978-v.5 no.14 1979 (reel 312:9), v.5 no.16 1979-v.5 no.26 1979 (reel 312:9), v.5 no.28 1979-v.5 no.31 1979 (reel 313:1), v.5 no.33 1979-v.5 no.43 1979 (reel 313:1), v.6 no.1 1980-v.6 no.22 1980 (reel 341:6), v.6 no.23 1980-v.6 no.52 1980 (reel 342:1), v.7 no.1 1981-v.7 no.27 1981 (reel 372:6), v.7 no.28 1981-v.7 no.53 1981 (reel 373:1), v.8 no.1 1982-v.8 no.29 1982 (reel 399:4)
-
-Summary holdings: Second filmings: v.1 no.14 1975 (reel 221:6), v.1 no.19 1975 (reel 221:6),
-
+**UP-MICRO**<br/>
+Location: MFILM-NML --- Call no.: Microfilm E158<br/>
+Summary holdings: v.1 no.1 1975-v.1 no.1 1975 (reel 192:13), v.1 no.12 1975-v.1 no.21 1975 (reel 193:1), v.1 no.22 1975 (reel 221:6), v.1 no.23 1975 (reel 193:1), v.2 no.1 1976 (reel 221:6)-v.2 no.4 1976 (reel 221:6), v.2 no.8 1976-v.2 no.23 1976 (reel 221:6), v.3 no.1 1977-v.3 no.44 1977 (reel 252:3), v.4 no.1 1978-v.4 no.51 1978 (reel 279:10), v.4 no.52 1978-v.5 no.14 1979 (reel 312:9), v.5 no.16 1979-v.5 no.26 1979 (reel 312:9), v.5 no.28 1979-v.5 no.31 1979 (reel 313:1), v.5 no.33 1979-v.5 no.43 1979 (reel 313:1), v.6 no.1 1980-v.6 no.22 1980 (reel 341:6), v.6 no.23 1980-v.6 no.52 1980 (reel 342:1), v.7 no.1 1981-v.7 no.27 1981 (reel 372:6), v.7 no.28 1981-v.7 no.53 1981 (reel 373:1), v.8 no.1 1982-v.8 no.29 1982 (reel 399:4)<br/>
+Summary holdings: Second filmings: v.1 no.14 1975 (reel 221:6), v.1 no.19 1975 (reel 221:6),<br/>
 Suppl text holdings: Pull-out poster 1977 (reel 252:3), University of Oregon Education Program 1978 (reel 279:10), Pull-out Arbor Day poster 1979 (reel 312:9)
 
 Newspaper?: 2701834. Similar: https://catalog.libraries.psu.edu/catalog/2701834/marc_view
 
-UP-MICRO
-
-Location: MFILM-NML --- Call no.: Microfilm E158
-
-Summary holdings: no.1 1968-no.11 1968- no.18 1968 (reel 8:8), no.19 1969-no.25 1969 (reel 19:6), no.28 1969-no.33 1969 (reel 19:6), no.36 1969 (reel 19:6), no.37 1970-no.50 1970 (reel 58:3)
-
-Summary holdings: Second filmings: no.17 1968-no.25 1969 (reel 268:3), no.32 1969 (reel 58:3), no.42 1970-no.43 1970 (reel 268:3)
-
+**UP-MICRO**<br/>
+Location: MFILM-NML --- Call no.: Microfilm E158<br/>
+Summary holdings: no.1 1968-no.11 1968- no.18 1968 (reel 8:8), no.19 1969-no.25 1969 (reel 19:6), no.28 1969-no.33 1969 (reel 19:6), no.36 1969 (reel 19:6), no.37 1970-no.50 1970 (reel 58:3)<br/>
+Summary holdings: Second filmings: no.17 1968-no.25 1969 (reel 268:3), no.32 1969 (reel 58:3), no.42 1970-no.43 1970 (reel 268:3)<br/>
 Suppl text holdings: Untitled comic book 1972 (reel 268:3)
 
 ### Monster Records
