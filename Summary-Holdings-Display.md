@@ -13,6 +13,7 @@ I'll make some basic mockups but need to figure out the best place to upload for
 Notes:
 
 1. Summary holding MAY repeat for a "Library" when there are two shelf locations. One example is [UP-ANNEX](https://github.com/psu-libraries/psulib_blacklight/wiki/Summary-Holdings-Display#three-units-varied-numbers-of-fields-852-and-866-only). Another common one would be if a library has the "Periodical" with current 6 months on one shelf in a public area and the bound volumes of the journal in another area.
+2. For extremely long summary holdings, we might want to have an expand option if it hits more than... 200 char?
 
 ## How It Looks in the CAT
 
