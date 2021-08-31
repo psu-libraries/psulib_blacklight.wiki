@@ -94,7 +94,7 @@ Bound journal: 1846251. One location/holding pair. https://catalog.libraries.psu
 
 Microform: 2702238. Two holdings subsections at one location. https://catalog.libraries.psu.edu/catalog/2702238/marc_view
 
-So essenentially this demos how we'll repeat 866s until you hit another 852.
+So essentially this demos how we'll repeat 866s until you hit another 852.
 
 `852 00 a| PSt b| UP-MICRO c| MFILM-NML h| Microfilm E158`<br/>
 `866 \0 8| 0 a| v.1 no.1 1970-v.1 no.15 1970 (reel 64:2), v.1 no.16 1971-v.2 no.4 1971 (reel 84:4), v.2 no.5 1972-v.3 no.4 1972 (reel 110:4), v.3 no.5 1973-v.4 no.2 1973 (reel 139:5), v.4 no.3 1974-v.4 no.12 (reel 166:2), v.5 no.1 1975-v.5 no.10 1975 (reel 188:4), v.5 no.11 1976-v.6 no.9 1976 (reel 215:7), v.6 no.10 1977-v.8 no.4 1978 (reel 244:2), v.8 no.1 1978 (2nd filming)-v.8 no.11 1978 (reel 273:5), v.9 no.1 1979-v.10 no.4 1980 (reel 305:7), v.10 no.5 1980-v.10 no.11 1980 (reel 335:5), v.11 no.1 1981-v.11 no.11 (reel 365:1), v.12 no.1 1982-v.12 no.11 1982 (reel 393:5), v.13 no.1 1983-v.13 no.11 1983 (reel 418:4), v.14 no.1 1984-v.14 no.11 1984 (reel 440:6), v.14 no.12 1985 (reel 469:2), v.15 no.2 1985-v.15 no.11 1985 (reel 469:2)`<br/>
