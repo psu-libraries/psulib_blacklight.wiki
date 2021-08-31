@@ -1,13 +1,19 @@
-# Replicating Hold Function
+# Holds Placement and ILL
 
-This currently documents how the Hold function should work in order to replicate current behaviors. We will extend this after initial release.
+## Long-Term Goal: No Recalls
+
+The item is `holdable == true` BUT all copies are `chargeable == false` (Ruth note to self: find a partly-reference/partly available to check how that works) THEN check login/prompt login THEN:
+
+* If not a PA borrower (or other excluded type, but that seems like the current excluded type), send to Illiad along with basic fields for the record.
+* If a PA borrower (or other excluded type) put continue to My Account, where the hold they place will be non-recalling (but the person won't be able to renew it)
+
+Look into: If the person is eligible for Illiad but doesn't yet have account, use PSU's auth system to populate a form to create the account -- do we still need to do this or what's the process like otherwise?
 
 ## I Want It Button Logic
 
 Display for I Want It button should follow the following logic:
 
-* IF the WebServices response contains `holdable` == true
-* AND (whichever logical choice we decide [in this issue](https://github.com/psu-libraries/psulib_blacklight/issues/522))
+[update: logic is now in https://github.com/psu-libraries/psulib_blacklight/blob/main/app/javascript/availability/index.js]
 
 then display the "I Want It" button on both homepage and record page Holdings and Availability view.
 
@@ -41,21 +47,7 @@ On items with multiple volumes and call numbers, we will need to check that at l
 
 See sample data for missing, etc. items.
 
-
-
 Earlier drafts referenced currentLocationID, however the homeLocationID seems to be of primary import when placing holds. It is possible that while currentLocationID is not important for "I Want It" display, it remains important here. This should be reviewed.
-
-# Long-Term Goal: No Recalls
-
-We should evaluate how difficult this would be to achieve and determine whether it should be done in the initial release or later on.
-
-If the item is holdable, display an "I Want It" button which uses logic defined during the "I Want It" conversations with Access Services to either:
-
-* Put a hold on available items
-* If not a PA borrower (or other excluded type), send to Illiad along with basic fields for the record.
-* If a PA borrower (or other excluded type) put a non-recalling hold on items which are checked out
-
-If user is not logged in, prompt login. If eligible for Illiad but doesn't yet have account, use PSU's auth system to populate a form to create the account.
 
 ## Putting a hold on available items
 
