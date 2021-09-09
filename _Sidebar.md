@@ -54,7 +54,7 @@
    *  [Development Strategy](Development-Strategy)
    *  [How To Use Webpacker](How-To-Use-Webpacker)
    *  [Continuous Integration](Continuous-Integration)
-   *  [Kubernetes: Iterate and Import Collection](Kubernetes: Iterate and Import Collection)
+   *  [Kubernetes: Iterate and Import Collection](https://github.com/psu-libraries/psulib_blacklight/wiki/Kubernetes:-Iterate-and-Import-Collection)
    *  [Sample Index Data](Sample-Index-Data)
    *  [Upgrading Ruby version using rbenv](Upgrading-Ruby-Version-Using-rbenv)
    *  [Upgrading To Blacklight v7.0.0.rc1](Upgrading-To-Blacklight-v7.0.0.rc1)
