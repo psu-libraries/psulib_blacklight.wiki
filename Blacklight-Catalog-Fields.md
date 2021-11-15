@@ -64,7 +64,7 @@ all records will have one of these
 | Author | highest | primary |  |
 | Corporate Author | highest | primary |  |
 | Conference Author | highest | primary |  |
-| Thesis Department | highest | primary | will only exist on a small subset of items but very important for those items |
+| Thesis Department | highest | primary | will only exist on a small subset of items but very important for those items. should link to controlled form of the Thesis department's name. |
 | Uniform Title | highest | primary |  |
 | Additional Title | highest | primary |  |
 | Published | highest | primary |  |
