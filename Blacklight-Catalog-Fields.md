@@ -81,6 +81,8 @@ all records will have one of these
 | Restrictions on Access | high | secondary |  |
 | Contents | high | secondary |  |
 | Summary | high | secondary |  |
+| Standard Technical Report Number  | high | secondary | **new Fall 2021** |
+| Report Number  | high | secondary | **new Fall 2021** |
 | Continues | high | secondary |  |
 | Continued By | high | secondary |  |
 | Continues in Part | high | secondary |  |
