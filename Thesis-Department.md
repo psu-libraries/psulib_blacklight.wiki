@@ -12,6 +12,10 @@ if record contains a 949t == THESIS-B or THESIS-M or THESIS-D:
   index 699a
 ```
 
+## Searching
+
+Advanced search - controlled value dropdown field if possible (just based on indexing what's there... no translation table needed).
+
 ## Display
 
 Display thesis department linked to controlled search for the field's value. Label: Thesis Department.
