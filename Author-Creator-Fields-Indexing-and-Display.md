@@ -5,8 +5,6 @@ Some of the goals of author/creator indexing:
 1. Display all the authors and responsible on item page
 2. Allow users to search for more works by a particular author, either linked from a record or in advanced search/specific field search or in keyword search.
 
-2021-06-16: Adding thesis department as a separate but related field.
-
 ## Author/Creator Fields
 
 | MARC field | description |
@@ -18,14 +16,6 @@ Some of the goals of author/creator indexing:
 
 Of note, there will be vernacular elements. These should be paired with the author's name in display.
 
-## Thesis Department Fields
-
-| MARC field | description |
-| --- | --- |
-| 699a | Thesis department |
-
-Field may repeat.
-
 ## Author/Creator Search
 
 We will want:
@@ -34,13 +24,7 @@ We will want:
 * A search field to search all author fields (1xx and 700/710/711). We won't subdivide into 1xx vs. 7xx.
 * Author fields all included in keyword search.
 
-## Thesis Department Search
-
-* index for exact (_facet) search which can be linked from page.
-
-We may add to Advanced Search later, but not for now.
-
-## Author/Creator/Thesis Display
+## Author/Creator
 
 Because title statements include a "statement of responsibility" with main author/authors, search results page will not display the author/creators (at least for now). Search results _will_ display thesis department.
 
@@ -50,7 +34,6 @@ On item pages:
 * **Corporate Author** display `110abcdfgklnj` including vernacular. On _item_ pages, this should link to a faceted search for that author's exact name.
 * **Conference Author** display `111abcdfgklnpqj` including vernacular. On _item_ pages, this should link to a faceted search for that author's exact name.
 * **Additional Creators** display `700aqbcdjk:710abcdfgjkln:711abcdfgjklnpq` including vernacular. On _item_ pages, this should link to a faceted search for that author's exact name.
-* **Thesis Department** display `699a`. No vernacular. On both item and search results this should link to faceted search for the exact department phrase.
 
 ## Note: relators
 
