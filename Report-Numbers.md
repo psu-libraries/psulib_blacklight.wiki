@@ -14,6 +14,7 @@ Expected values are some kind of uncontrolled string, since different agencies a
 ## Indexing for Display and Displaying
 
 | MARC fields | label |
+| --- | --- |
 | 027aq | Standard Technical Report Number |
 | 088aq | Report Number |
 
