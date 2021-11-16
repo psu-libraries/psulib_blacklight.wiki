@@ -154,6 +154,7 @@ Also the fields in https://github.com/psu-libraries/psulib_traject/issues/23 |
 | Copyright Note | low | tertiary | |
 | Associated Materials | low | tertiary | |
 | Administrative History | low | tertiary | |
+| Dedication | low | tertiary | **New Fall 2021** |
 | Biographical Note | low | tertiary | |
 | Title Varies | low | tertiary | |
 | Issuing Body | low | tertiary | |
@@ -171,6 +172,7 @@ Also the fields in https://github.com/psu-libraries/psulib_traject/issues/23 |
 | Selectively Indexed By | low | tertiary | |
 | Reviewed/Cited In | low | tertiary | |
 | Sub-Location | low | tertiary | | 
+| [Digital Bookplate info] | low | tertiary | **New Fall 2021** - this location is due to its difference from other fields re: display and if we act on it we will probably do so differently. |
 
 ## Facets 
 (by display order)
