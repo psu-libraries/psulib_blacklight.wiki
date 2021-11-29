@@ -651,7 +651,7 @@ Journal/Periodical with indexes: 1199576. We keep large number of volumes out at
 
 #### One Unit: One 852, Two 866, One 867
 
-Newspaper: 2701588. Includes 867 field "Supplemental Text Holdings": https://catalog.libraries.psu.edu/catalog/2701588/marc_view/marc_view
+Newspaper: 2701588. Includes 867 field "Supplemental Text Holdings": https://catalog.libraries.psu.edu/catalog/2701588/marc_view
 
 `852 00 a| PSt b| UP-MICRO c| MFILM-NML h| Microfilm E158`<br/>
 `866 \0 8| 0 a| v.1 no.1 1975-v.1 no.1 1975 (reel 192:13), v.1 no.12 1975-v.1 no.21 1975 (reel 193:1), v.1 no.22 1975 (reel 221:6), v.1 no.23 1975 (reel 193:1), v.2 no.1 1976 (reel 221:6)-v.2 no.4 1976 (reel 221:6), v.2 no.8 1976-v.2 no.23 1976 (reel 221:6), v.3 no.1 1977-v.3 no.44 1977 (reel 252:3), v.4 no.1 1978-v.4 no.51 1978 (reel 279:10), v.4 no.52 1978-v.5 no.14 1979 (reel 312:9), v.5 no.16 1979-v.5 no.26 1979 (reel 312:9), v.5 no.28 1979-v.5 no.31 1979 (reel 313:1), v.5 no.33 1979-v.5 no.43 1979 (reel 313:1), v.6 no.1 1980-v.6 no.22 1980 (reel 341:6), v.6 no.23 1980-v.6 no.52 1980 (reel 342:1), v.7 no.1 1981-v.7 no.27 1981 (reel 372:6), v.7 no.28 1981-v.7 no.53 1981 (reel 373:1), v.8 no.1 1982-v.8 no.29 1982 (reel 399:4)`<br/>
