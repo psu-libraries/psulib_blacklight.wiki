@@ -19,9 +19,9 @@ Summary holdings consist of "units" with some combination of the following 3 fie
 |  | b | Library | _our_ library code | e.g. `YORK` or `NEWKEN` or `UP-ANNEX` |
 |  | c | Location | _our_ location code | e.g. `CATO-2` or `STACKS-YK` or `MFILM-NML` |
 |  | hi | Call Number | call number (essentially text string) | call number associated with the holdings, such as `Microfilm E158` or `Periodical` - the 852 may or may not contain an "i" but the "i" should just be indexed for display in conjunction with the "h" -- be sure that spacing looks right. |
-| **866** | a | Holdings Summary | display information for holdings | a long text string | 
-| **867** | a | Supplemental | display information for supplement holdings | a long text string |
-| **868** | a | Index | display information for holdings of indexes | a long text string |
+| **866** | ATOZ | Holdings Summary | display information for holdings | a long text string | 
+| **867** | ATOZ | Supplemental | display information for supplement holdings | a long text string |
+| **868** | ATOZ | Index | display information for holdings of indexes | a long text string |
 
 (text strings may be _quite_ long as repetition is based on a difference in the material, not the fact that a list is going on _forever_ -- so you'll see repetitions here which are "supplemental filmings," for example, which are probably duplicates.)
 
