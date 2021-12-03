@@ -1,3 +1,4 @@
+##  Iterate and Import Collection
 >  Note: Using qa as an example `kubens catalog-qa`  
 
 1. Get a shell in the catalog deployment pod  
@@ -74,9 +75,33 @@ Once the indexing is done, and after any verification takes place -- we can upda
   ```
 
 
+## Delete Collection
+>  Note: Using qa as an example `kubens catalog-qa`  
 
+1. Get a shell in the catalog deployment pod  
+    1. Using `kubectl`
 
+       ```
+       kubectl exec -it deployment/catalog-qa -- /bin/bash
+       source /vault/secrets/config
+       ```
 
-***
+    1. Using Rancher  
+       1. Click on the cluster, project, and then find the pod.  
+          The Rails pod will be called something like `catalog-qa-{{some_hash}}`
+1. Run the cmd to delete a collection
+   1. Get solr credentials 
+        1. Using `kubectl`
+        
+           ```
+           kubectl exec deployment/catalog-qa -- env | grep SETTINGS__solr
+           ```
+        1. Using Rancher  
+           ```
+           env | grep SETTINGS__solr 
+           ```     
+   2. Replace solr credentials, solr host and collection_name and run
+      ```
+      curl --user $SETTINGS__solr__username:$SETTINGS__solr__password "$SETTINGS__solr__host/solr/admin/collections?action=DELETE&name=collection_name"
+      ```
 
-***
