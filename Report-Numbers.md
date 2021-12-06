@@ -2,7 +2,7 @@ Some technical and other reports are easier to find when using the report number
 
 ## Indexing for Search
 
-We should add these to our identifier index since they function as identifiers. The two fields are: `027a:086a:088a` and may repeat.
+We should add these to our identifier index since they function as identifiers. The three fields are: `027a:086a:088a` and may repeat.
 
 Expected values are some kind of uncontrolled string, since different agencies and fields use different kinds of numbering, including:
 
