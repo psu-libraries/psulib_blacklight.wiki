@@ -47,6 +47,7 @@ Display format as a text field with label `Format`. Do not link.
 | Article | https://fontawesome.com/icons/book-open |
 | Audio | https://fontawesome.com/icons/volume-up |
 | Book | https://fontawesome.com/icons/book |
+| Equipment | fontawesome possibilities: luggage cart? tablet? drafting compass? |
 | Games/Toys | https://fontawesome.com/icons?d=gallery&c=chess |
 | Government Document | https://fontawesome.com/icons/file-alt |
 | Image | https://fontawesome.com/icons/image  |
