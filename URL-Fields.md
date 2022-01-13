@@ -6,7 +6,7 @@ We are separating two or three kinds of URLs (`856u`) for display/use in records
 | --- | --- | --- | --- |
 | `*1` OR (`*0` AND NOT_FULLTEXT ) | Version/Partial - version of the resource.) | Online Version | not displayed |
 | `*2` | Supplemental | Related Resources | not displayed |
-| (`*0` OR `**` ) AND !NOT_FULLTEXT | Fulltext | Access Online | Access Online |
+| `(*0 OR *<blank> OR ** )` AND !NOT_FULLTEXT | Fulltext | Access Online | Access Online |
 
 
 ## Indexing
