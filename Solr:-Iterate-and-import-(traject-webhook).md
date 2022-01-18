@@ -23,7 +23,7 @@
          bundle exec rake traject:iterate_and_import['full_extracts_my_cool_test']
         ```
 
-1. Check on traject 
+1. Check on traject and check logs
     1. Argo Workflows
        * non-prod: https://argo.dev.k8s.libraries.psu.edu/workflows
        * prod: https://argo.k8s.libraries.psu.edu/workflows
@@ -31,6 +31,7 @@
     1. Using Rancher  
        1. Click on the cluster, project and find the pod.  
           The traject pod will be called something like `traject-{{hash}}`
+       1. Click on the hamburger menu, and choose View Logs and change Container to main on the bottom left to get the traject logs.
 
 2. Catch up on hourlies 
    1. clear hourlies semaphore 
