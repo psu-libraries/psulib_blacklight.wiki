@@ -103,6 +103,7 @@ National Library of Medicine Subject<br/>
 Library of Congress Children's Subject<br/>
 General Subject<br/>
 Also the fields in https://github.com/psu-libraries/psulib_traject/issues/23 |
+| Other Subject | medium | secondary | this is a text field, link to a basic (not controlled) subject search with the term in quotes, e.g. https://catalog.libraries.psu.edu/?search_field=subject&q=%22Children%27s+toys%22 (added 2022-03-03) |
 | Genres | medium | secondary | |
 | ISBN | medium | secondary | |
 | ISSN | medium | secondary | |
