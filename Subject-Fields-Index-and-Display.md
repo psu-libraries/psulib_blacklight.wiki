@@ -71,6 +71,10 @@ Subjects are grouped under the overall label `Subject` and then ordered in displ
 
 Subjects are indexed as text with a `—` separator replacing v, x, y, and z and creates a hierarchical split for links to search where clicking on `History` in `Aesthetics—History` takes you to a search for the full term but `Aesthetics` is just linked to Aesthetics.
 
+### Uncontrolled Subject Display (updated 2022-03-03)
+
+The 653 is an uncontrolled subject field, which means it doesn't behave in hierarchic ways and wouldn't be included in browse. Display `653a`, labeled as "Other subjects" in a section below the rest of the subject fields. Link to a general subject search for that text in quotation marks. Example, if the text value was "Children's toys" the link would be to: https://catalog.libraries.psu.edu/?search_field=subject&q=%22Children%27s+toys%22
+
 ## Subject Browse (updated 2021-08-26)
 
 Because the regular subject_facet allows for all kinds of subject-type fields and they don't belong well together in an ordered list, we're going to limit our subjects to "topic" (long story how topic is a subset of subject). The facet is mostly simple but we'll want to add one set of PSU-specific subjects to it, which will require a test (650|*7| can be a lot of different kinds of subjects and they're specified in subfield 2). It's supposed to be PSt, but since typoes happne, we'll be safer downcasing it to catch any edge cases.
