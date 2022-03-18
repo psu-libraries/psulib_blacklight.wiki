@@ -33,7 +33,7 @@
           The traject pod will be called something like `traject-{{hash}}`
        1. Click on the hamburger menu, and choose View Logs and change Container to main on the bottom left to get the traject logs.
 
-2. Catch up on hourlies 
+2. Catch up on hourlies, run these rake tasks from the catalog pod
    1. clear hourlies semaphore 
       ```
       bundle exec rake traject:clear_hourlies
