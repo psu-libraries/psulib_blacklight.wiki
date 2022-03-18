@@ -68,15 +68,6 @@
            ```     
     1. Visit https://catalog.qa.k8s.libraries.psu.edu/solr and smash in the credentials from above.
 
-1. Flip the collection   
-Once the indexing is done, and after any verification takes place -- we can update the alias for the catalog
-
-  ```
-  kubectl exec -it deployment/catalog-qa -- /bin/bash
-  source /vault/secrets/config
-  bundle exec rake solr:create_alias
-  ```
-
 
 ## Delete Collection
 >  Note: Using qa as an example `kubens catalog-qa`  
