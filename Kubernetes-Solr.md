@@ -63,7 +63,7 @@ https://catalog.qa.k8s.libraries.psu.edu/sidekiq
            ```
            env | grep SETTINGS__solr 
            ```     
-    1. Visit https://catalog.qa.k8s.libraries.psu.edu/solr and smash in the credentials from above.
+    1. Visit https://solr-catalog.qa.k8s.libraries.psu.edu/and smash in the credentials from above.
 
 1. Flip the collection   
 Once the indexing is done, and after any verification takes place -- we can update the alias for the catalog
