@@ -110,7 +110,7 @@ Also the fields in https://github.com/psu-libraries/psulib_traject/issues/23 |
 | Related Titles | medium | tertiary | |
 | Duration | medium | tertiary | |
 | Publication Frequency | medium | tertiary | |
-| Collection | medium | tertiary | Link to quote keyword search for the collection [temporary note: added 2020-09-22] |
+| Collection | medium | tertiary | Link to quote keyword search for the collection |
 | Finding Aid Note | medium | tertiary | |
 | Provenance | medium | tertiary | |
 | Dissertation Note | medium | tertiary | |
@@ -125,12 +125,12 @@ Also the fields in https://github.com/psu-libraries/psulib_traject/issues/23 |
 | Medium of Performance | low | tertiary | |
 | Video File Characteristics | low | tertiary | |
 | Scale Note for Graphic Material | low | tertiary | |
-| Cartographic Mathematical Data | low | tertiary | [temporary note: added 2020-09-22] |
+| Cartographic Mathematical Data | low | tertiary | |
 | Digital File Characteristics | low | tertiary | |
 | Form of Work | low | tertiary | |
 | Audience Note | low | tertiary | |
 | Note | low | tertiary | |
-| Other Edition | low | tertiary | [temporary note: added 2020-09-22] |
+| Other Edition | low | tertiary | |
 | Bibliography Note | low | tertiary | |
 | With [501] | low | tertiary | |
 | Creation/Production Credits Note | low | tertiary | |
