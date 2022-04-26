@@ -57,6 +57,7 @@ In this table, the description comes from the label for that particular form.
 | 556az | Documentation Information |
 | 561\| \*\|au3:561\|1\*\|au3 | Provenance |
 | 562abcde3 | Version/Copy ID |
+| 563au3 | Binding Information |
 | 567ab | Methodology Note |
 | 580a | Complexity Note |
 | 583\| \*\|abcdefhijklnouz3:583\|1\*\|abcdefhijklnouz3 | Action Note |
