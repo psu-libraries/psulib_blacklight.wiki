@@ -1,9 +1,12 @@
 
-Check
 
-* If not a PA borrower (or other excluded type, but that seems like the current excluded type), send to Illiad along with basic fields for the record.
-* If a PA borrower (or other excluded type) put continue to My Account, where the hold they place will be non-recalling (but the person won't be able to renew it)
 
-Look into: If the person is eligible for Illiad but doesn't yet have account, use PSU's auth system to populate a form to create the account -- do we still need to do this or what's the process like otherwise?
+## Next Step: Test Borrower Type
 
-We'd then remove the item display text/link prompting people to get it via ILL and just replace with something like "Checked out"
+After it's been determined that the item meets no-recalls criteria, there are going to be three kinds of borrowers:
+
+- ILLiad ineligible: we send these people to normal My Account. They will place a non-recalling hold.
+- ILLiad eligible, has ILLiad account: we will send these people to a form where they place a hold through ILLiad but maybe in a better interface and with an optional exit to place a hold on Penn State's copy, but you may have to wait.
+- ILLiad eligible, no ILLiad account: we will send these people to ILLiad with the data in OpenURL and it will walk them through account creation process. 
+
+ILLiad eligibility is determined by account type -- only PA Borrowers are excluded.
