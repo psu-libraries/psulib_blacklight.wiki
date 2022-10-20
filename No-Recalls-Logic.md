@@ -5,11 +5,11 @@ If the item has `holdable:true`, then we need to test:
   - **no:** go to 2
 2. Are items that are NOT checked out in **non-holdable** locations:
   - **yes:** trigger No Recalls
-  - **no:** allow normal hold placement.
+  - **no:** allow normal hold placement through Symphony.
 
 We will need to figure out volumetrics.
 
-## Next Step: Test Borrower Type
+## If No Recalls Triggered: Test Borrower Type
 
 After it's been determined that the item meets no-recalls criteria, there are going to be three kinds of borrowers:
 
