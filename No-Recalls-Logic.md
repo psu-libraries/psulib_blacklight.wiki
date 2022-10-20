@@ -1,11 +1,11 @@
 If the item has `holdable:true`, then we need to test:
 
 1. Are all items checked out?
-  - **yes:** trigger No Recalls
-  - **no:** go to 2
+    - **yes:** trigger No Recalls
+    - **no:** go to 2
 2. Are items that are NOT checked out in **non-holdable** locations:
-  - **yes:** trigger No Recalls
-  - **no:** allow normal hold placement through Symphony.
+    - **yes:** trigger No Recalls
+    - **no:** allow normal hold placement through Symphony.
 
 We will need to figure out volumetrics.
 
