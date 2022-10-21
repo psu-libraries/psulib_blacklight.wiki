@@ -133,7 +133,8 @@ Also the fields in https://github.com/psu-libraries/psulib_traject/issues/23 |
 | Other Edition | low | tertiary | |
 | Bibliography Note | low | tertiary | |
 | With [501] | low | tertiary | |
-| Binding Information | low | tertiary | (added issue 2022-04-26) |
+| Binding Information | low | tertiary | |
+| Part Of | low | tertiary | (added issue 2022-10-21) |
 | Creation/Production Credits Note | low | tertiary | |
 | Citation/References Note | low | tertiary | |
 | Participant/Performer Note | low | tertiary | |
