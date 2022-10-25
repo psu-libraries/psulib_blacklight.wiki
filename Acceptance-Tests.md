@@ -289,5 +289,6 @@ results include: 12348543
 
 ### Feature: Link to MARC view
 
-    When I am looking at a record page for an item with a MARC record  
-    Then I should be able to click a link and see the MARC  
+When I am looking at a record page for an item with a MARC record, e.g. https://catalog.libraries.psu.edu/catalog/23794738  
+
+https://catalog.libraries.psu.edu/catalog/23794738/marc_view should be linked on the page.
