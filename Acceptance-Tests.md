@@ -180,28 +180,33 @@ Then my results should include works for which that's a full or partial subject 
 
 **Feature: Series: Series title**
 
-    When I use Series search for a series title (e.g. "Black studies & critical thinking")  
-    I should get results including books in that series (22861023 & 22861022)  
+When I use Series search for a series title: `Black studies & critical thinking`
+
+I should get results including books in that series, catkeys: 22861023 & 22861022
 
 **Feature: Series: Series keyword**
 
-    When I use Series search for keywords in a series title (e.g. "critical thinking")  
-    I should get results including books in that series (22861023 & 22861022) -- note, there may be other series which show up for this and make it higher up the list.  
+When I use Series search for keywords in a series title: `critical thinking`
+
+I should get results including books in that series, catkeys: 22861023 & 22861022 (note, there may be other series which show up for this and make it higher up the list.)
 
 **Feature: ISBN search**
 
-    When I ISBN/ISSN search for an ISBN (as 9780820330365 or 978-0820330365 or 978-0-8203-3036-5)  
-    Then I should find the book I'm looking for (4436334)  
+When I use Identifier search for an ISBN: `9780820330365`
+     
+Then my results should include the record I'm looking for, catkey: 4436334 
 
 **Feature: ISSN Search**
 
-    When I ISBN/ISSN search for an ISSN (as 1460-3586 or 14603586)  
-    Then I should find what I'm looking for (23912499)  
+When I use Identifier search for an ISSN: `0003-4843` or `00034843`
+
+Then my results should include the record I'm looking for, catkey: 717714
 
 **Feature: Publisher Search**
 
-    When I use Publisher search (Peter Lang)  
-    Then I should get results which are only things published by that entity (23794738)  
+When I use Publisher search for all or part of a publisher's name: `Peter Lang`
+
+Then I should get results published by that entity, e.g. catkeys: 4660904, 1742952, 23794738 
 
 **Feature: Publication Date Search (single)**
 
