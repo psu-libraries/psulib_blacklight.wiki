@@ -99,6 +99,28 @@ When I title search for a series title: `Black studies & critical thinking`
 
 I should get results including books in that series, including catkeys: 22861017, 22861022, & 9486620
 
+**Feature: Title Search: Alternate title**
+
+When I use Title search for an alternate title: `Running on Empty`
+
+Then I should get including things with matching titles and additional title titles, catkey: 15194655 (note, this is farther back in results, which is fine.) 
+
+**Feature: Title Search: Former title**
+
+When I use Title search for a former title: `Office equipment salesman` 
+
+Then I should get results including things with matching titles and additional titles, catkey: `117623`
+
+**Feature: Title Search: Related Title**
+
+When I use Title search for a related title (730): `Convention on the Rights of the Child (1989 November 20). 1995`
+
+Then I should get a results including records with that related title, catkey: 1993082    
+
+When I use Title search for a related title (740): `Geology of the Pietersburg area`
+
+Then I should get a result including records with that related title, catkey: 1438897
+
 ## Author Search
 
 _Search box at the top of page with Author/Creator selected_ `?search_field=author&q=`
@@ -153,80 +175,8 @@ Then my results should include works for which that's a full subject heading, ca
 When I subject search for a base subject like: `Black nationalism`
 
 Then my results should include works for which that's a full or partial subject heading, catkeys: 18676837 & 4436334 & 21840821
+
 # Advanced Search
-
-**Feature: Title Search: Main title**
-
-    When I use Title search for words in a main title (e.g. "Amish Quilts")  
-    Then the results I get should prioritize things with matching titles (11530547 & 11332882 )  
-
-**Feature: Title Search: Series title**
-
-    When I use Title search for a series title (e.g. "Black studies & critical thinking")  
-    I should get results including books in that series (22861023 & 22861022)  
-
-**Feature: Title Search: Alternate title**
-
-    When I use Title search for an alternate title (e.g. "Running on Empty")  
-    Then I should get results prioritizing things with matching titles and additional title titles (15194655)  
-
-**Feature: Title Search: Former title**
-
-    When I use Title search for a former title title (e.g. "Office equipment salesman")  
-    Then I should get results prioritizing things with matching titles and additional titles titles (117623)  
-
-**Feature: Title Search: Related Title**
-
-    When I use Title search for a related title (730), (e.g. "Convention on the Rights of the Child (1989 November 20). 1995")  
-    Then I should get a results prioritizing things which include that related title (1993082)   
-    
-    When I use Title search for a related title (740), (e.g. "Geology of the Pietersburg area")  
-    Then I should get a result prioritizing things which include that related title (1438897)  
-
-**Feature: Author Search: by person author (natural order)**
-
-    When I use Author search using the author's name in natural order (e.g. Janneken Smucker)  
-    Then my results should be primarily their books (e.g. 11530547 & 9612653 & 6601584)  
-
-**Feature: Author Search: by person author (inverted order)**
-
-    When I use Author search using the author's name in inverted order (e.g. Smucker, Janneken)  
-    Then my results should be primarily their books (e.g. 11530547 & 9612653 & 6601584)  
-
-**Feature: Author Search: by corporate author**
-
-    When I use Author search to find a corporate author (e.g. Beachy Amish Mennonite Fellowship)  
-    Then I want to find books by that group (e.g. 8275414)  
-
-**Feature: Author Search: by conference author**
-
-    When I use Author search to find a a conference author (e.g. Conference on Mennonite Cultural Problems)  
-    Then I want to find books from that conference (1971319 & also ones with very similar name 1971332)  
-
-**Feature: Author Search: by author (vernacular)**
-
-    When I use Author search to find an author by their actual name, not Latinized translation (e.g. 周启鸣 )   
-    Then my results should be primarily their books (13849669)  
-
-**Feature: Subject Search: (fuller)**
-
-    When I search Subject for a longer subject heading like "Black nationalism--United States"   
-    Then I want to find the books for which that's a full or partial subject heading (e.g. 18676837 & 4436334 where it's a full subject heading AND 21840821 where it's only part of one of the subject headings)  
-
-**Feature: Subject Search: (partial)**
-
-    When I search subject like "Black nationalism"   
-    Then I want  to find the books for which that's a full or partial subject heading (e.g. 18676837 & 4436334 & 21840821)  
-
-**Feature: Subject Search: (non-LC)**
-
-    When I search a MeSH subject like "Respiratory Physiological Phenomena"  
-    Then I want to find books for which that's a full or partial subject heading (e.g. 6428819)  
-
-**Feature: Subject Search: (children's)**
-
-    When I search a children's subject like "Growth -- Fiction"  
-    Then I want to be able to find books where that's a children's subject heading (2047570)  
 
 **Feature: Series: Series title**
 
