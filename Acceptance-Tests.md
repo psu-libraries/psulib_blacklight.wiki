@@ -250,23 +250,40 @@ within: note, these may fall pretty far back in the search results, which is fin
 
 **Feature: Publication Date Search (single)**
 
-    When I put a year in publication date search  
-    Then I should see results of publications with a date (from the leader) matching that year or including that year  
+field: range[pub_date_itsi][begin]=
+
+term: 2022
+
+results include: 38337883
+
+within: somewhere (note, if this is too much of a problem, including it in combination terms might do better)
 
 **Feature: Publication Date Search (range)**
 
-    When I put a year in publication date search  
-    Then I should see results of publications with a date (from the leader) which falls within those years  
+field/term: range%5Bpub_date_itsi%5D%5Bbegin%5D=2022&range%5Bpub_date_itsi%5D%5Bend%5D=2023
+
+results include: 38337883
+
+within: somewhere (note, if this is too much of a problem, including it in combination terms might do better)
 
 
 # Vernacular language/cjk
 
-**Feature: Search in Chinese (title)**
+**Feature: Search in Simplified Chinese (title)**
 
-    If I search in Chinese for an item with a Chinese title  
-    Then I should get the item and the Chinese should display correctly  
+field: title
 
-(we need more of these and more specific)  
+term: 广西壮族自治区地图
+
+results include: 12348543
+
+**Feature: Search in Traditional Chinese (title)**
+
+field: title
+
+term: : 廣西壯族自治區地圖
+
+results include: 12348543
 
 # Other stuff
 
