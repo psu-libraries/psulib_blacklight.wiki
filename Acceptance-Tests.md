@@ -12,7 +12,9 @@ _Search box at the top of page with Keyword selected_
 
 term: `Amish Quilts`
 
-results include: 11530547 & 11332882 (top 20)
+results include: 11530547 & 11332882
+
+within: top 20 results
   
 **Feature: Known item keyword search by series title**
 
@@ -24,7 +26,9 @@ results include: 22861017, 22861022, & 9486620
 
 When I keyword search for a catkey: `4436334`
 
-results include: 4436334 (top 5)
+results include: 4436334
+
+within: top 5 results
 
 **Feature: Known item keyword search by ISBN**
 
@@ -42,13 +46,17 @@ results include: 717714
 
 term: `Janneken Smucker`
 
-results include: 11530547, 9612653, & 6601584 (top 20)
+results include: 11530547, 9612653, & 6601584
+
+within: top 20 results
 
 **Feature: Keyword search by person author (inverted order)**
 
 term: `Smucker, Janneken`
 
-results include: 11530547, 9612653, & 6601584 (top 20)
+results include: 11530547, 9612653, & 6601584
+
+within: top 20 results
 
 **Feature: Keyword search by corporate author**
 
@@ -107,7 +115,9 @@ results include: 22861017, 22861022, & 9486620
 
 term: `Running on Empty`
 
-results include: 15194655 (note, this is farther back in results, which is fine.) 
+results include: 15194655 
+
+within: note, this will fall pretty far back in the search results, which is fine 
 
 **Feature: Title Search: Former title**
 
@@ -137,17 +147,23 @@ term: `Janneken Smucker`
 
 results include: catkeys: 11530547, 9612653, & 6601584
 
+within: top 20 results
+
 **Feature: Author search by person author (inverted order)**
 
 term: `Smucker, Janneken`
 
-Then the first page of my results should include their books, catkeys: 11530547, 9612653, & 6601584 
+results include: 1530547, 9612653, & 6601584 
+
+within: top 20 results
 
 **Feature: Author search by corporate author**
 
 term: `Beachy Amish Mennonite Fellowship`
 
-results include: 8275414  (note that they are also in titles and subjects, so it's fine that this result isn't the first one)
+results include: 8275414
+
+within: note, this may fall farther back in the search results, which is fine 
 
 **Feature: Author search by conference author**
 
@@ -160,6 +176,8 @@ results include: 1971319
 term: `周启鸣`
 
 results include: 13849669
+
+within: top 20 results
 
 ## Subject Search
 _Search box at the top of page with Subject selected_
@@ -200,7 +218,9 @@ field: series
 
 term: `critical thinking`
 
-results include: 22861023 & 22861022 (note, there may be other series which show up for this and make it higher up the list.)
+results include: 22861023 & 22861022
+
+within: note, these may fall pretty far back in the search results, which is fine 
 
 **Feature: ISBN search**
 
@@ -225,6 +245,8 @@ field: publisher
 term: `Peter Lang`
 
 results include: 4660904, 1742952, 23794738 
+
+within: note, these may fall pretty far back in the search results, which is fine 
 
 **Feature: Publication Date Search (single)**
 
