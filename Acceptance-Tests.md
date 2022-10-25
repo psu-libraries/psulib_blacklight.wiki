@@ -36,28 +36,33 @@ Then I should find what I'm looking for, catkey: 717714
 
 **Feature: Keyword search by person author (natural order)**
 
-    When I search for an author by name in natural order (e.g. Janneken Smucker)  
-    Then my results should be primarily their books (e.g. 11530547 & 9612653 & 6601584)  
+When I keyword search for an author by name in natural order: `Janneken Smucker`
+
+Then the first page of my results should include their books, catkeys: 11530547, 9612653, & 6601584
 
 **Feature: Keyword search by person author (inverted order)**
 
-    When I search for an author by name in inverted order (e.g. Smucker, Janneken)  
-    Then my results should be primarily their books (e.g. 11530547 & 9612653 & 6601584)  
+When I keyword search for an author by name in inverted order: `Smucker, Janneken`
+
+Then the first page of my results should include their books, catkeys: 11530547, 9612653, & 6601584 
 
 **Feature: Keyword search by corporate author**
 
-    When I search for a corporate author (e.g. Beachy Amish Mennonite Fellowship)  
-    Then I want to find books by that group (e.g. 8275414)  
+When I search for a corporate author: `Beachy Amish Mennonite Fellowship`
+
+Then my results should include their works, catkey: 8275414  (note that they are also in titles and subjects, so it's fine that this result isn't the first one)
 
 **Feature: Keyword search by conference author**
 
-    When I search for a conference author (e.g. Conference on Mennonite Cultural Problems)  
-    Then I want to find books from that conference (1971319 & also ones with very similar name 1971332)  
+When I search for a conference author: `Conference on Mennonite Cultural Problems`
+
+Then I want to find books from that conference, catkey: 1971319
 
 **Feature: Keyword search by author (vernacular)**
 
-    When I search for an author using their actual name, not Latinized translation (e.g. 周启鸣 )  
-    Then my results should be primarily their books (13849669)  
+When I search for an author using their actual name, not Latinized translation: `周启鸣`
+
+Then my results should include their works, catkey: 13849669
 
 **Feature: Subject keyword search (fuller)**
 
