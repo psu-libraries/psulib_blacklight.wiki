@@ -6,28 +6,33 @@ Search box at the top of page with Keyword selected
 
 **Feature: Known item keyword search by title (basic)**
 
-    When I enter an item's title into the basic search box (e.g. "Amish Quilts")  
-    Then the results I get should prioritize things with matching titles (11530547 & 11332882 )  
+When I keyword search for a record's title: `Amish Quilts`
+
+Then the results I get should prioritize things with matching titles, catkeys: 11530547 & 11332882
   
 **Feature: Known item keyword search by series title**
 
-    When I search for a series title (e.g. "Black studies & critical thinking")  
-    I should get results including books in that series (22861023 & 22861022)  
+When I keyword search for a series title: `Black studies & critical thinking`
+
+I should get results including books in that series, including catkeys: 22861017, 22861022, & 9486620
 
 **Feature: Known item keyword search by catkey**
 
-    When I search for a catkey  
-    Then the first result I get is that catkey. (e.g. 4436334)  
+When I keyword search for a catkey: `4436334`
+
+Then the one of the top results I get should be that catkey: 4436334
 
 **Feature: Known item keyword search by ISBN**
 
-    When I Keyword search for an ISBN (as 9780820330365 or 978-0820330365 or 978-0-8203-3036-5)  
-    Then I should find the book I'm looking for (4436334)   
+When I keyword search for an ISBN: `9780820330365`
+
+Then I should find the book I'm looking for: 4436334
 
 **Feature: Known item keyword search by ISSN**
 
-When Keyword search for an ISSN (as 1460-3586 or 14603586)  
-    Then I should find what I'm looking for (23912499)  
+When I keyword search for an ISSN: `0003-4843` or `00034843`
+
+Then I should find what I'm looking for, catkey: 717714
 
 **Feature: Keyword search by person author (natural order)**
 
