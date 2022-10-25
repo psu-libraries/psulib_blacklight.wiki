@@ -64,15 +64,23 @@ When I search for an author using their actual name, not Latinized translation: 
 
 Then my results should include their works, catkey: 13849669
 
-**Feature: Subject keyword search (fuller)**
+**Feature: Subject keyword search (fuller, no quotes)**
 
-    When I search for a longer subject heading like "Black nationalism--United States"   
-    Then I want to find the books for which that's a full or partial subject heading (e.g. 18676837 & 4436334 where it's a full subject heading AND 21840821 where it's only part of one of the subject headings)  
-  
+When I search for a longer subject heading like: `Black nationalism--United States`
+
+Then I my results should include works for which that's a full or partial subject heading, catkeys: 18676837 & 4436334 & 21840821
+
+**Feature: Subject keyword search (fuller, quotes)**
+
+When I search for a longer subject heading like: `Black nationalism--United States`
+
+Then I my results should include works for which that's a full subject heading, catkeys: 22351863, 1769212
+
 **Feature: Subject keyword search (partial)**
 
-    When I search subject like "Black nationalism"  
-    Then I want to find the books for which that's a full or partial subject heading (e.g. 18676837 & 4436334 & 21840821)  
+When I search subject like "Black nationalism" 
+
+Then I want to find the books for which that's a full or partial subject heading, catkeys: 18676837 & 4436334 & 21840821
 
 ## Title Search
 Search box at the top of page with Title selected.
