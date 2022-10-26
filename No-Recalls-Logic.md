@@ -3,7 +3,7 @@ If the item has `holdable:true`, then we need to test:
 1. Are all items in ILL locations?
     - **yes:** trigger No Recalls
     - **no:** go to 2
-2. Are items that are NOT checked out in **non-holdable** locations:
+2. Are items that are NOT in ILL Locations in **non-holdable** locations:
     - **yes:** trigger No Recalls
     - **no:** allow normal hold placement through Symphony.
 
