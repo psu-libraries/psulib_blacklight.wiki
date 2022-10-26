@@ -10,6 +10,6 @@ The challenge in creating search match and weight testing is that the catalog da
 | `"john earl haynes"` | Keyword | first 9 results either author_tsim or author_addl_tsim should contain "Haynes, John Earl" | fewer than 50 |
 | `american journal of psychoanalysis` | Keyword | first 2 results title_tsim should contain "american journal of psychoanalysis" | fewer than 20 |
 | `failed empire zubok` | Keyword | - | fewer than 5 |
-| `Karl Case, Ray Fair` | Keyword | first 6 results title_tsim should contain "principles" | fewer than 25 |
-| `Scientific Integrity, Francis Macrina` | Keyword | all results title_tsim should contain "scientific integrity" | fewer than 10 |
+| `Karl Case, Ray Fair` | Keyword | first 5 results title_tsim should contain "principles" | fewer than 25 |
+| `Scientific Integrity, Francis Macrina` | Keyword | first 5 results title_tsim should contain "scientific integrity" | fewer than 10 |
 | `Embodied Food Politics` | Keyword | first result title_tsim should contain "embodied food politics" | fewer than 50 |
