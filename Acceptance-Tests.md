@@ -204,6 +204,10 @@ results include: 18676837 & 4436334 & 21840821
 
 # Advanced Search
 
+Advanced search includes both one-term specialized searches and then some combos of multiple terms.
+
+## Single Term Searches
+
 ### Feature: Series: Series title
 
 field: series
@@ -266,8 +270,23 @@ results include: 38337883
 
 within: somewhere (note, if this is too much of a problem, including it in combination terms might do better)
 
+## Combination Searches
 
-# Vernacular language/cjk
+### Advanced Search for Tractatus in German
+
+fields:
+
+`title=logic*`
+`author=Wittgenstein`
+`f_inclusive%5Baccess_facet%5D%5B%5D=In+the+Library`
+`f_inclusive%5Bformat%5D%5B%5D=Book`
+`f_inclusive%5Blanguage_facet%5D%5B%5D=German`
+`f_inclusive%5Blc_1letter_facet%5D%5B%5D=B+-+Philosophy%2C+Psychology%2C+Religion`
+
+returns: 1215314
+
+
+## Vernacular language/cjk
 
 ### Feature: Search in Simplified Chinese (title)
 
