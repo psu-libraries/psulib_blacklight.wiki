@@ -285,6 +285,13 @@ fields:
 
 returns: 1215314
 
+### Looking for Scholastic Books About Friendship, Published after 2000, in our Juvenile Collections!
+
+`subject=friendship`
+`publisher=Scholastic`
+`f_inclusive%5Bformat%5D%5B%5D=Juvenile+Book`
+`f_inclusive%5Blocation_facet%5D%5B%5D=Altoona+-+Juvenile+Literature+Collection&f_inclusive%5Blocation_facet%5D%5B%5D=Behrend+-+Juvenile+Literature+Collection&f_inclusive%5Blocation_facet%5D%5B%5D=Brandywine+-+Juvenile+Collection&f_inclusive%5Blocation_facet%5D%5B%5D=Education+%26+Behavioral+Sciences+Library%2C+501+Paterno+-+Juvenile&f_inclusive%5Blocation_facet%5D%5B%5D=Fayette+-+Juvenile+Literature+Collection&f_inclusive%5Blocation_facet%5D%5B%5D=Harrisburg+-+Juvenile+Literature+Collection+-+3rd+Floor&f_inclusive%5Blocation_facet%5D%5B%5D=Lehigh+Valley+-+Juvenile+Literature+Collection`
+`range%5Bpub_date_itsi%5D%5Bbegin%5D=2000`
 
 ## Vernacular language/cjk
 
