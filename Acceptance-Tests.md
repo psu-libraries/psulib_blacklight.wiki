@@ -78,21 +78,21 @@ results include:13849669
 
 ### Feature: Subject keyword search (fuller, no quotes)
 
-term: `Black nationalism--United States`
+term: `African American women`
 
-results include: 18676837 & 4436334 & 21840821
+results include: 24053587 & 22080733
 
 ### Feature: Subject keyword search (fuller, quotes)
 
-term: `"Black nationalism--United States"`
+term: `"African American women"`
 
-results include: 22351863, 1769212
+results include: 24053587
 
 ### Feature: Subject keyword search (partial)
 
-term: `Black nationalism`
+term: `geology`
 
-results include:18676837 & 4436334 & 21840821
+results include:2680348 & 2724728
 
 ## Title Search
 _Search box at the top of page with Title selected_
