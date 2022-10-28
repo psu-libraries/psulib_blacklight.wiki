@@ -212,86 +212,90 @@ Advanced search includes both one-term specialized searches and then some combos
 
 field: series
 
-term: `Black studies & critical thinking`
+term: `Yale studies in political science`
 
-results include: 22861023 & 22861022
+results include: 1373276
 
 ### Feature: Series: Series keyword
 
 field: series
 
-term: `critical thinking`
+term: `political science`
 
-results include: 22861023 & 22861022
+results include: 1373276
 
-within: note, these may fall pretty far back in the search results, which is fine 
 
 ### Feature: ISBN search
 
 field: identifiers
 
-term: `9780820330365`
+term: `9780442290917`
      
-results include: 4436334 
+results include: 1069788 
 
 ### Feature: ISSN Search
 
 field: identifiers
 
-term: `0003-4843` or `00034843`
+term: `1075-6787` or `10756787`
 
-results include: 717714
+results include: 1443986
+
+### Feature: LCCN Search
+
+field: identifiers
+
+term: `2001270122`
+
+results include: 2250425
 
 ### Feature: Publisher Search
 
 field: publisher
 
-term: `Peter Lang`
+term: `Norton`
 
-results include: 4660904, 1742952, 23794738 
-
-within: note, these may fall pretty far back in the search results, which is fine 
+results include: 2069311
 
 ### Feature: Publication Date Search (single)
 
 field: range[pub_date_itsi][begin]=
 
-term: 2022
+term: 2017
 
-results include: 38337883
+results include: 31805602
 
 within: somewhere (note, if this is too much of a problem, including it in combination terms might do better)
 
 ### Feature: Publication Date Search (range)
 
-field/term: range%5Bpub_date_itsi%5D%5Bbegin%5D=2022&range%5Bpub_date_itsi%5D%5Bend%5D=2023
+field/term: range%5Bpub_date_itsi%5D%5Bbegin%5D=2017&range%5Bpub_date_itsi%5D%5Bend%5D=2018
 
-results include: 38337883
-
-within: somewhere (note, if this is too much of a problem, including it in combination terms might do better)
+results include: 31805602, 31805615
 
 ## Combination Searches
 
-### Advanced Search for Tractatus in German
+### Looking for specific book about quilts in Cumberland County
 
 fields:
 
-`title=logic*`
-`author=Wittgenstein`
+`title=quilts cumberland`
+`author=quilters`
 `f_inclusive%5Baccess_facet%5D%5B%5D=In+the+Library`
 `f_inclusive%5Bformat%5D%5B%5D=Book`
-`f_inclusive%5Blanguage_facet%5D%5B%5D=German`
-`f_inclusive%5Blc_1letter_facet%5D%5B%5D=B+-+Philosophy%2C+Psychology%2C+Religion`
+`f_inclusive%5Blanguage_facet%5D%5B%5D=English`
+`&f_inclusive%5Blc_1letter_facet%5D%5B%5D=N+-+Fine+Arts`
 
-returns: 1215314
+returns: 18648055
 
-### Looking for Scholastic Books About Friendship, Published after 2000, in our Juvenile Collections!
+### Looking for a specific book on geological perspectives of climate change
 
-`subject=friendship`
-`publisher=Scholastic`
-`f_inclusive%5Bformat%5D%5B%5D=Juvenile+Book`
-`f_inclusive%5Blocation_facet%5D%5B%5D=Altoona+-+Juvenile+Literature+Collection&f_inclusive%5Blocation_facet%5D%5B%5D=Behrend+-+Juvenile+Literature+Collection&f_inclusive%5Blocation_facet%5D%5B%5D=Brandywine+-+Juvenile+Collection&f_inclusive%5Blocation_facet%5D%5B%5D=Education+%26+Behavioral+Sciences+Library%2C+501+Paterno+-+Juvenile&f_inclusive%5Blocation_facet%5D%5B%5D=Fayette+-+Juvenile+Literature+Collection&f_inclusive%5Blocation_facet%5D%5B%5D=Harrisburg+-+Juvenile+Literature+Collection+-+3rd+Floor&f_inclusive%5Blocation_facet%5D%5B%5D=Lehigh+Valley+-+Juvenile+Literature+Collection`
-`range%5Bpub_date_itsi%5D%5Bbegin%5D=2000`
+`subject=Climatology`
+`series=AAPG+studies+in+geology`
+`publisher=Petroleum+Geologists`
+`f_inclusive%5Blocation_facet%5D%5B%5D=Earth+%26+Mineral+Sciences+Library%2C+105+Deike+Bldg.+-+General+Collection`
+
+returns: 2250425
 
 ## Vernacular language/cjk
 
