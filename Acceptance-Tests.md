@@ -303,17 +303,17 @@ returns: 2250425
 
 field: title
 
-term: 广西壮族自治区地图
+term: [tbd]
 
-results include: 12348543
+results include: 6764402
 
 ### Feature: Search in Traditional Chinese (title)
 
 field: title
 
-term: : 廣西壯族自治區地圖
+term: : 落叶归根
 
-results include: 12348543
+results include: 6764402
 
 # Other stuff
 
