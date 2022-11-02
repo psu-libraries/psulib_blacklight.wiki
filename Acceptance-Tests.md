@@ -303,17 +303,17 @@ returns: 2250425
 
 field: title
 
-term: [tbd]
+term: 上海理论
 
-results include: 6764402
+results include: 17280643
 
 ### Feature: Search in Traditional Chinese (title)
 
 field: title
 
-term: : 落叶归根
+term: : 上海理論 
 
-results include: 6764402
+results include: 17280643
 
 # Other stuff
 
