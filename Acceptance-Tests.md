@@ -10,71 +10,63 @@ _Search box at the top of page with Keyword selected_
 
 ### Feature: Known item keyword search by title (basic)
 
-term: `Amish Quilts`
+term: `Becoming`
 
-results include: 11530547 & 11332882
-
-within: top 20 results
+results include: 24053587 & 3626147
   
 ### Feature: Known item keyword search by series title
 
-term: `Black studies & critical thinking`
+term: `IEEE standards`
 
-results include: 22861017, 22861022, & 9486620
+results include: 2290006
 
 ### Feature: Known item keyword search by catkey
 
-When I keyword search for a catkey: `4436334`
+When I keyword search for a catkey: `2290006`
 
-results include: 4436334
-
-within: top 5 results
+results include: 2290006
 
 ### Feature: Known item keyword search by ISBN
 
-term: `9780820330365`
+term: `9780738124766`
 
-results include: 4436334 (top 5)
+results include: 2290006
 
 ### Feature: Known item keyword search by ISSN
 
-term: `0003-4843` or term: `00034843`
+term: `1471-2474` or term: `14712474`
 
-results include: 717714
+results include: 2687513
 
 ### Feature: Keyword search by person author (natural order)
 
-term: `Janneken Smucker`
+term: `Michelle Obama`
 
-results include: 11530547, 9612653, & 6601584
-
-within: top 20 results
+results include: 24053587
 
 ### Feature: Keyword search by person author (inverted order)
 
-term: `Smucker, Janneken`
+term: `Obama, Michelle`
 
-results include: 11530547, 9612653, & 6601584
-
-within: top 20 results
+results include: 24053587
 
 ### Feature: Keyword search by corporate author
 
-term: `Beachy Amish Mennonite Fellowship`
+term: `Pennsylvania Institution for the Instruction of the Blind`
 
-results include: 8275414
+results include: 79172
 
 ### Feature: Keyword search by conference author
 
-term: `Conference on Mennonite Cultural Problems`
+term: `IEEE International Frequency Control Symposium`
 
-results include: 1971319
+results include: 1443986
 
 ### Feature: Keyword search by author (vernacular)
 
-term: `周启鸣`
+term: `新聞局`
 
-results include:13849669
+results include: 6844545
 
 ### Feature: Subject keyword search (fuller, no quotes)
 
