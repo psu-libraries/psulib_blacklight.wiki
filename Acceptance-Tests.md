@@ -93,29 +93,27 @@ _Search box at the top of page with Title selected_
 
 ### Feature: Title search by title
 
-term: `Amish Quilts`
+term: `Becoming`
 
-results include: 11530547 & 11332882
+results include: 24053587 & 3626147
     
 ### Feature: Title search by series title (no quotes)
 
-term: `Black studies & critical thinking`
+term: `IEEE standards`
 
-results include: 22861017, 22861022, & 9486620
+results include: 2290006
 
 ### Feature: Title Search: Alternate title
 
-term: `Running on Empty`
+term: `Blind swordsman`
 
-results include: 15194655 
-
-within: note, this will fall pretty far back in the search results, which is fine 
+results include: 12133574
 
 ### Feature: Title Search: Former title
 
-term: `Office equipment salesman` 
+term: `Washington post and times herald` 
 
-results include: `117623`
+results include: `114189`
 
 ### Feature: Title Search: Related Title
 
@@ -135,41 +133,35 @@ _Search box at the top of page with Author/Creator selected_
 
 ### Feature: Author search by person author (natural order)
 
-term: `Janneken Smucker`
+term: `Michelle Obama`
 
-results include: catkeys: 11530547, 9612653, & 6601584
-
-within: top 20 results
+results include: 24053587
 
 ### Feature: Author search by person author (inverted order)
 
-term: `Smucker, Janneken`
+term: `Obama, Michelle`
 
-results include: 1530547, 9612653, & 6601584 
-
-within: top 20 results
+results include: 24053587
 
 ### Feature: Author search by corporate author
 
-term: `Beachy Amish Mennonite Fellowship`
+term: `Pennsylvania Institution for the Instruction of the Blind`
 
-results include: 8275414
+results include: 79172
 
 within: note, this may fall farther back in the search results, which is fine 
 
 ### Feature: Author search by conference author
 
-term: `Conference on Mennonite Cultural Problems`
+term: `IEEE International Frequency Control Symposium`
 
-results include: 1971319
+results include: 1443986
 
 ### Feature: Keyword search by author (vernacular)
 
-term: `周启鸣`
+term: `新聞局`
 
-results include: 13849669
-
-within: top 20 results
+results include: 6844545
 
 ## Subject Search
 _Search box at the top of page with Subject selected_
