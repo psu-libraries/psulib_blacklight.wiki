@@ -117,13 +117,13 @@ results include: `114189`
 
 ### Feature: Title Search: Related Title
 
-term: `Convention on the Rights of the Child (1989 November 20). 1995`
+term: `Bear Cove Head to Brigus South`
 
-results include: 1993082    
+results include: 24798226    
 
-term: `Geology of the Pietersburg area`
+term: `Great dictionary of the Yiddish language`
 
-results include: 1438897
+results include: 3977112
 
 ## Author Search
 
