@@ -32,3 +32,13 @@ Video = VIDEO
 ## Title Field
 
 `TI` = `title_245ab_tsim`
+
+## Author Fields
+
+`A1` = `author_tsim`
+
+`A2` = repeat line for `author_addl_tsim`
+
+## Publication Year
+
+`PY` = `pub_date_illiad_ssm`
