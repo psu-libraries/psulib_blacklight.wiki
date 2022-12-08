@@ -1,5 +1,7 @@
 Logic to generate an RIS Citation Export for Catalog Records.
 
+Other than Type, Title, URL, and Today's Date, all others will need to be conditional. We can expect every record to have one format (and I mapped Other just in case), a title, a URL in the catalog, and then we'll grab that day's export date.
+
 ## Type Field
 
 Field `TY` contains a controlled list type. We will map from formats, whatever the first format is, for simplicity, using the following map:
@@ -56,6 +58,10 @@ Video = VIDEO
 if `issn_ssm`: `SN` = `issn_ssm`
 
 if ISBNs: `SN` = first ISBN in list
+
+## Edition
+
+`ET` = `edition_display_ssm`
 
 ## URL
 
