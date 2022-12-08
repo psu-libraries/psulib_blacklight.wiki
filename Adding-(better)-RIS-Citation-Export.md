@@ -42,3 +42,25 @@ Video = VIDEO
 ## Publication Year
 
 `PY` = `pub_date_illiad_ssm`
+
+## Place of Publication
+
+`PP` = `publication_place_ssm`
+
+## Publisher Name
+
+`PB` = `publisher_name_ssm'`
+
+## Identifier
+
+if `issn_ssm`: `SN` = `issn_ssm`
+
+if ISBNs: `SN` = first ISBN in list
+
+## URL
+
+`UR` = Catalog page URL
+
+## Access Date
+
+`Y2` = that day's date as YYYY-MM-DD 
