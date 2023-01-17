@@ -57,7 +57,6 @@
    *  [Development Strategy](Development-Strategy)
    *  [How To Use Webpacker](How-To-Use-Webpacker)
    *  [Continuous Integration](Continuous-Integration)
-   *  [Solr:-Iterate-and-import-collection](https://github.com/psu-libraries/psulib_blacklight/wiki/Solr:-Iterate-and-import-(traject-webhook))
    *  [Sample Index Data](Sample-Index-Data)
    *  [Upgrading Ruby version using rbenv](Upgrading-Ruby-Version-Using-rbenv)
    *  [Upgrading To Blacklight v7.0.0.rc1](Upgrading-To-Blacklight-v7.0.0.rc1)
@@ -66,3 +65,5 @@
    *  [Bookmarks](Bookmarks)
    *  [Linting with Niftany](Linting-with-Niftany)
    *  [MySQL on development](MySQL-on-development)
+* Deployment Notes
+   *  [Traject: Argo Workflows](https://github.com/psu-libraries/psulib_blacklight/wiki/Traject:-Argo-Workflows)
