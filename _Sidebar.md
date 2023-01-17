@@ -65,5 +65,4 @@
    *  [Solr Notes](Solr-Notes)
    *  [Bookmarks](Bookmarks)
    *  [Linting with Niftany](Linting-with-Niftany)
-   *  [Install MySQL on CentOS 7](Install-MySQL-on-CentOS-7)
    *  [MySQL on development](MySQL-on-development)
