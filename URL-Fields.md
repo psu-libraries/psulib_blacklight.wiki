@@ -7,15 +7,15 @@ We are separating two or three kinds of URLs (`856u`) for display/use in records
 | `*1` OR (`*0` AND NOT_FULLTEXT ) | Version/Partial - version of the resource.) | Online Version | not displayed |
 | `*2` | Supplemental | Related Resources | not displayed |
 | `(*0 OR *<blank> OR ** )` AND !NOT_FULLTEXT | Fulltext | Access Online | Access Online |
+| `*1` AND subfield y == `IIIF manifest` | IIIF manifest | don't display, we need to index the 856u only into a field that'll be used for the viewer | don't display |
 
+## Indexing IIIF
 
-## Indexing
-
-No indexing, just storing, because searching by URL just isn't a thing.
+As part of the IIIF project, we'll be indexing IIIF manifest URLs separately from links we display. These will be used only for the IIIF viewer, not displayed elsewhere in the record. These can be identified by being `856|41` where the subfield y == `IIIF manifest` (we may eventually be able to update the logic to identify an ARK's by its shoulder like we do for finding aids). We'll only need to index 856u from these fields. They are not likely to repeat, but _may_.
 
 ## Link Text and Display
 
-In our MVP, we used the domain as the link text. See [this record's JSTOR link for an example](https://catalog.princeton.edu/catalog/10459748). As we enhance online access display, we'll add display of link labels and notes.
+In our MVP, we used the domain as the link text. As we enhance online access display, we'll add display of link labels and notes.
 
 ### Repetition
 
