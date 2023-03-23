@@ -1,4 +1,4 @@
-We are separating two or three kinds of URLs (`856u`) for display/use in records: fulltext, version or partial, and supplemental URLs. When coded correctly, URLs can be identified by the following factors. Updated 6/18 to change ordering so that we can include `4*` as a backup if not *1 or *2.
+We are separating two or three kinds of URLs (`856u`) for display/use in records: fulltext, version or partial, and supplemental URLs. When coded correctly, URLs can be identified by the following factors. Updated 6/18/19 to change ordering so that we can include `4*` as a backup if not *1 or *2.
 
 **NOT_FULLTEXT Flag:** Sometimes links coded in ways that you might think are full text actually contain language in their opening `z` or `3` which indicate that they're not actually fulltext. Words to look for are: `addendum, appendices, appendix, appendixes, cover, excerpt, executive summary, index`. We've made this as `NOT_FULLTEXT` 
 
@@ -9,9 +9,19 @@ We are separating two or three kinds of URLs (`856u`) for display/use in records
 | `(*0 OR *<blank> OR ** )` AND !NOT_FULLTEXT | Fulltext | Access Online | Access Online |
 | `*1` AND subfield y == `IIIF manifest` | IIIF manifest | don't display, we need to index the 856u only into a field that'll be used for the viewer | don't display |
 
-## Indexing IIIF
+## Special Penn State Indexing
 
-As part of the IIIF project, we'll be indexing IIIF manifest URLs separately from links we display. These will be used only for the IIIF viewer, not displayed elsewhere in the record. These can be identified by being `856|41` where the subfield y == `IIIF manifest` (we may eventually be able to update the logic to identify an ARK's by its shoulder like we do for finding aids). We'll only need to index 856u from these fields. They are not likely to repeat, but _may_.
+### IIIF Manifests
+
+As part of the IIIF project, we'll be indexing IIIF manifest URLs separately from links we display. These will be used only for the IIIF viewer, not displayed elsewhere in the record.
+
+To begin with, these can be identified by being `856|41` where the subfield y == `IIIF manifest`.* We'll only need to index 856u from these fields. They are not likely to repeat, but _may_.
+
+\* We may also be able to identify them through ARK syntax once we've updated them with ARKs. Unlike the finding aids below, we'll still want them in their own fields because a) we're not displaying them, b) we only need 856u.
+
+## Special Collections Finding Aids
+
+Special Collections finding aids index as "Related resources." This is not wrong, but we want to separate them out for display which clearly indicates that they're a way to find more materials in our special collections and not just any old related resource. These URLs can be identified as containing `ark:/42409/fa8`. (handled in https://github.com/psu-libraries/psulib_blacklight/issues/1007)
 
 ## Link Text and Display
 
