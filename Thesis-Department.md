@@ -3,21 +3,21 @@ We record the associated department or departments for any Penn State Thesis or 
 
 It seems like it would make the most sense to index as a drop-down list, similar to what we do with locations. We wouldn't need any translation table, it would just be generated based on the text of the field, e.g. History, Meteorology, Nuclear Engineering, Plant Sciences, etc. (strip period off the end of the field if exists).
 
-Complication: there are some electronic records with a 699a in them that are not for theses and not connected to us. However we can't rule out all ONLINE records because our ETDAs are online. However, the thesis records all do have an item type of `THESIS-[BMD]` even if it's online, so we can use that for logic.
+Complication: there are some electronic records with a 699a in them that are not for theses and not connected to us. However we can't rule out all ONLINE records because our ETDAs are online. However, the thesis records all do have an item type of `THESIS-[MD]` even if it's online, so we can use that for logic.
 
 ## Indexing 
 
 ```
-if record contains a 949t == THESIS-B or THESIS-M or THESIS-D:
+if record contains a 949t == THESIS-M or THESIS-D:
   index 699a
 ```
 
 ## Searching
 
-Advanced search - controlled value dropdown field if possible (just based on indexing what's there... no translation table needed).
+Advanced search - dropdown field based on existing values.
 
 ## Display
 
-Display thesis department linked to controlled search for the field's value. Label: Thesis Department.
+Display thesis department linked to controlled search for the field's value. Label: Graduate Thesis Department.
 
-Add field under "Additional Creators" in [single item view](https://github.com/psu-libraries/psulib_blacklight/wiki/Blacklight-Catalog-Fields#single-item-view-labels).
+Add field below "Additional Creators" in [single item view](https://github.com/psu-libraries/psulib_blacklight/wiki/Blacklight-Catalog-Fields#single-item-view-labels).
