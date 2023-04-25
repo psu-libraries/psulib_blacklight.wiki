@@ -2,6 +2,8 @@ Logic to generate an RIS Citation Export for Catalog Records. [Learn more about 
 
 Other than Type, Title, URL, and Today's Date, all others will need to be conditional. We can expect every record to have one format (and I mapped Other just in case), a title, a URL in the catalog, and then we'll grab that day's export date.
 
+Multiple authors can be put in as repeating A2s, however none of the rest of the fields can repeat so we'll need to grab field[0] for any arrays.
+
 ## Type Field
 
 Field `TY` contains a controlled list type. We will map from formats, whatever the **first** format is, for simplicity, using the following map:
