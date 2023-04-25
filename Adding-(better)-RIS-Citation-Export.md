@@ -51,7 +51,7 @@ Video = VIDEO
 
 ## Publisher Name
 
-`PB` = `publisher_name_ssm'`
+`PB` = `publisher_name_ssm`
 
 ## Identifier
 
