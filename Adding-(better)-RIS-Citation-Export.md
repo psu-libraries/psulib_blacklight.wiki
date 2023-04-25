@@ -4,7 +4,7 @@ Other than Type, Title, URL, and Today's Date, all others will need to be condit
 
 ## Type Field
 
-Field `TY` contains a controlled list type. We will map from formats, whatever the first format is, for simplicity, using the following map:
+Field `TY` contains a controlled list type. We will map from formats, whatever the **first** format is, for simplicity, using the following map:
 
 ```
 Archives/Manuscripts = GEN
