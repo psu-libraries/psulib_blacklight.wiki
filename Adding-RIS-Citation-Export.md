@@ -1,4 +1,4 @@
-Logic to generate an RIS Citation Export for Catalog Records. [Learn more about RIS](https://en.wikipedia.org/wiki/RIS_(file_format)).
+Logic to generate an RIS Citation Export for Catalog Records. This will go in Share and will replace Export to Refworks and EndNote. [Learn more about RIS](https://en.wikipedia.org/wiki/RIS_(file_format)).
 
 Other than Type, Title, URL, and Today's Date, all others will need to be conditional. We can expect every record to have one format (and I mapped Other just in case), a title, a URL in the catalog, and then we'll grab that day's export date.
 
