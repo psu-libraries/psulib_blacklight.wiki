@@ -74,15 +74,11 @@ Display fields:
 
 ## Placing Holds
 
-Performed in BlackCat interface. See: [Holds documentation](https://github.com/psu-libraries/psulib_blacklight/wiki/Holds-and-ILL)
+Performed in BlackCat interface. See: [Holds documentation](https://github.com/psu-libraries/psulib_blacklight/wiki/Placing-Holds)
 
 ## Update Address
 
 Retain original form for now. Link from Account summary page. Document form's functions and update as later improvement. Note: because of security flaws, this should be done sooner rather than later after initial release.
-
-# Eventual Features
-
-* Use Illiad data to add ILLs to list of items checked out, even if this requires linking back to Illiad to manage them.
 
 # Documenting CAT's My Account
 
