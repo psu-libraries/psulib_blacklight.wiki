@@ -102,7 +102,7 @@ These require no additional processing to identify the base call number.
 
 ## Data Ordering for Display & Search
 
-Output should be searchable _and_ navigable.
+We use a [custom Solr plugin](https://github.com/psu-libraries/call_number_sort) to sort call number results and make them navigable.  
 
 Ordering should look like:
 
@@ -137,8 +137,6 @@ ASIS:
 - Microfilm F402 
 - Microfilm F402a
 
-Stanford did this as a kind of encoded figure. We might also find a way (or a gem?) to sort the call # itself. Decision to make: How do we handle spacing within the call # (and how do we handle it for search?).
-
 Search results will land us in the middle of (or a few results into) a browse result. Therefore we will need to build an index so that a call number is searchable (e.g. NK 9112) and we can move forward and backward. This link is an example of what that actually looks like in the CAT right now: https://cat.libraries.psu.edu/uhtbin/cgisirsi/x/0/0/57/25?&searchdata1=NK%209112&library=UP-PAT&class=LC&shadow=NO&item_type=&location=&icat1=&icat2=&maxskip=50&user_id=WEBSERVER
 
 ## Display
@@ -166,9 +164,9 @@ They create shelfkey and reverse shelfkey. Shelfkey is used to query forward and
 
 Resources:
 - https://github.com/sul-dlss/searchworks_traject_indexer/pull/42
-- Indexer including shelfkeys: https://github.com/sul-dlss/searchworks_traject_indexer/blob/master/lib/traject/config/sirsi_config.rb 
-- Call # and shelfkey  parsing: https://github.com/sul-dlss/searchworks_traject_indexer/tree/master/lib/call_numbers and accompanying spec: https://github.com/sul-dlss/searchworks_traject_indexer/tree/master/spec/lib/call_numbers
-- https://github.com/sul-dlss/searchworks_traject_indexer/blob/master/spec/lib/traject/config/item_info_spec.rb 
+- Indexer including shelfkeys: https://github.com/sul-dlss/searchworks_traject_indexer/blob/main/lib/traject/config/sirsi_config.rb 
+- Call # and shelfkey  parsing: https://github.com/sul-dlss/searchworks_traject_indexer/tree/main/lib/call_numbers and accompanying spec: https://github.com/sul-dlss/searchworks_traject_indexer/tree/main/spec/lib/call_numbers
+- https://github.com/sul-dlss/searchworks_traject_indexer/blob/main/spec/lib/traject/config/item_info_spec.rb 
 - examples from LC/Dewey/etc in solr docs: https://github.com/sul-dlss/searchworks_traject_indexer/tree/6ba6cbaf3453267a4a02dacdb368ac0c1542a158/spec/fixtures/files/solrmarc_example_docs 
 - https://github.com/sul-dlss/SearchWorks/search?q=shelfkeys
  
