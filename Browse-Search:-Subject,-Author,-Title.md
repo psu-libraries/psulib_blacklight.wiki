@@ -18,15 +18,15 @@ We will index the full value of the 110/111/100 or 710/711/710. This seems to be
 
 ## Indexing Title
 
-We will index the MARC 245ab for the title field. We have it in this `title_245ab_tsim` but not as a facet, so we will need to add that. 
+We will index the MARC 245ab for the title field. We have it in `title_245ab_tsim`, but we use `title_sort` which is configured as a facet but not in the Solr response. 
 
 ## Searching to Browse 
 
-We'll match the from beginning of the string and the results will be alphabetical. So "Immigr" would return something like: https://catalog.princeton.edu/browse/subjects?search_field=browse_subject&q=immigr
+We match from beginning of the string and the results will be alphabetical. So "Immigr" would return something like: https://catalog.princeton.edu/browse/subjects?search_field=browse_subject&q=immigr
 
 ## Displaying Browse Results
 
-In results, let's put a couple items before the field so that people understand they're in the middle of thing and can navigate between them. Display numbers of results next to each so that people have an idea of how many they're going to be looking at. This is most important for subject, but would be useful for author.
+In results, we put a couple items before the field so that people understand they're in the middle of thing and can navigate between them. Display numbers of results next to each so that people have an idea of how many they're going to be looking at. This is most important for subject, but would be useful for author.
 
 Results ordering: alphabetical.
 
