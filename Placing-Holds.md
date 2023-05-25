@@ -4,7 +4,7 @@ Updated document about Holds Placement which takes No Recalls Into Account.
 
 ## I Want It Button Logic
 
-If an item can be placed on hold OR requested through ILL, we display the "I Want It" button. See [https://github.com/psu-libraries/psulib_blacklight/wiki/No-Recalls-Logic No Recalls Logic]. This translates to -- if it has `holdable: true` then we can place holds, but they may need to be ILLs (or non-recalling for community/PA borrowers). If `holdable: false`, we don't display the button.
+If an item can be placed on hold OR requested through ILL, we display the "I Want It" button. See [No Recalls Logic](https://github.com/psu-libraries/psulib_blacklight/wiki/No-Recalls-Logic). This translates to -- if it has `holdable: true` then we can place holds, but they may need to be ILLs (or non-recalling for community/PA borrowers). If `holdable: false`, we don't display the button.
 
 ## Symphony Hold Placement
 
@@ -13,11 +13,11 @@ My Account hold placement against Symphony should allow the following:
 * If single item (see below) allow user to select pickup location and date no longer wanted.
 * If multiple items (see below) allow user to select which items are wanted as well as pickup location & date no longer wanted.
 * Confirm details.
-* Allow user to return to whatever they were doing or otherwise stay in the same ecosystem. (decision point: WHAT page do we load when it completes? how to they get back where they were? just use back button? Do we load their My Account when the hold has been placed?)
+* Allow user to return to the item record page or view a summary of their current holds in My Account.
 
 ## ILLiad Hold Placement
 
-[to be written]
+In cases where all local copies are unavailable and the user is eligible for ILL, the "I Want It" button will take them to the ILL hold placement page in My Account which allows them to place an ILLiad Request. If a user does not have an ILLiad account, a new one will be created for them. ILLiad hold placement has the same allowances as Symphony hold placement (see above) along with the ability to opt out of an ILLiad request if desired. 
 
 ## Determining Single and Multiple Volumes
 
@@ -40,7 +40,7 @@ On items with multiple volumes and call numbers, we will need to check that at l
 * If neither or only one is a holdable location, it should not be displayed as a possible selection.
 * If a unique call number is in two locations, one of which is holdable and one of which is not is not, per logic above (e.g. one copy is in Reference at Berks and one is in General Stacks at Harrisburg), it should be allowed to be put on hold.
 
-Earlier drafts referenced currentLocationID, however the homeLocationID seems to be of primary import when placing holds. currentLocationID does contain important CHECKEDOUT statement, which is probably the most important thing we could use it for.
+Earlier drafts referenced currentLocationID, however the homeLocationID is also used to determine availability when placing holds. currentLocationID does contain important CHECKEDOUT statement, which is probably the most important thing we could use it for.
 
 ## Putting a hold on available items
 
@@ -50,4 +50,4 @@ If some items are checked out, see next section for behavior.
 
 ## Active Holds/My Account
 
-For display of active holds (and eventually ILL) see [required components of the My Account page](https://github.com/psu-libraries/psulib_blacklight/wiki/My-Account-Components).
+For display of active holds including ILLiad holds, see [required components of the My Account page](https://github.com/psu-libraries/psulib_blacklight/wiki/My-Account-Components).
