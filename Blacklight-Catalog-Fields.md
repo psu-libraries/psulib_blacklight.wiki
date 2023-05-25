@@ -181,17 +181,17 @@ Also the fields in https://github.com/psu-libraries/psulib_traject/issues/23 |
 ## Facets 
 (by display order)
 
-- Access (In Library / Online / On Order) 
+- Access (In Library / Online / On Order)
+- Format 
 - Campus
 - UP Library
-- Format
 - Language
-- Publication Year
-- Topic
+- Subject
 - Genre
 - Media Type
 - Call Number 
   - A call number generally begins with 1-3 letters (most often 2). If an object's call number in the 050 begins with the two-letter code HM, it should be under HM and nested under H. Faceting to either H or HM should return this object.
+- Publication Year
 
 ## Sort by
 (by display order)
@@ -202,11 +202,15 @@ Also the fields in https://github.com/psu-libraries/psulib_traject/issues/23 |
   - pub date desc, title asc
 - title
   - title asc, pub date desc
+- purchase date
+  - catkey desc
 
 ## Email/SMS Body
 
-Note: unsure about email subject line.
+Subject line:
+- PSU Libraries Item Record: (Title)
 
+Body:
 - Title/author display
 - Latin Title/author display if exists
 - Author
@@ -216,4 +220,5 @@ Note: unsure about email subject line.
 - Edition
 - Language
 - Format
+- Availability at the time of email
 - Item page URL
