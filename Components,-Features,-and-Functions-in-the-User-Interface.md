@@ -30,7 +30,7 @@ The current My Account allows one to view items checked out, renew items, view/m
 
 # Holds and ILL
 
-[Functions for placing holds in the catalog and overview of how we'll redirect or link to ILL](https://github.com/psu-libraries/psulib_blacklight/wiki/Holds-and-ILL).
+[Functions for placing holds in the catalog and overview of how we'll redirect or link to ILL](https://github.com/psu-libraries/psulib_blacklight/wiki/Placing-Holds).
 
 # Aeon
 
