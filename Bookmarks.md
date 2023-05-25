@@ -16,18 +16,15 @@
 *  https://hackernoon.com/the-100-correct-way-to-split-your-chunks-with-webpack-f8a9df5b7758
 
 ## Solr
-*  [Solr in Blacklight Community "Best Practices"] (https://github.com/projectblacklight/blacklight/wiki/README_SOLR)
 *  https://github.com/hectorcorrea/solr-for-newbies
-*  [Solr 7.5 change: Solr and Optimizing Your Index: Take II](https://lucidworks.com/2018/06/20/solr-and-optimizing-your-index-take-ii/)
 *  http://blog.cloudera.com/blog/2017/06/apache-solr-memory-tuning-for-production/
 *  Index replication https://lucene.apache.org/solr/guide/7_4/index-replication.html
 
 ## rspec
-*  https://github.com/projectblacklight/blacklight/wiki/testing
+*  https://github.com/projectblacklight/blacklight/wiki/Testing-and-Developing-Blacklight
 *  https://robots.thoughtbot.com/how-we-test-rails-applications
-*  https://github.com/tulibraries/tul_cob/tree/master/spec
-*  https://github.com/Brown-University-Library/bul-search/tree/master/spec
+*  https://github.com/tulibraries/tul_cob/tree/main/spec
 *  https://github.com/pulibrary/pul_solr
 
 ## Misc
-* https://github.com/psu-stewardship/scholarsphere/wiki/How-to-Install-on-a-fresh-Mac
+*  [Blacklight Community Provided Resources](https://github.com/projectblacklight/blacklight/wiki/Blacklight-Community-Provided-Resources)
