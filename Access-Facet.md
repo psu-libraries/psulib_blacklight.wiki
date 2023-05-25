@@ -1,7 +1,8 @@
-Access facet have three possible values (displayed in this order):
+Access facet have five possible values (displayed in this order):
 
 * Online
 * In the Library
+* Free to Read
 * On Order
 * Other (will be removed)
 
@@ -39,10 +40,10 @@ The following arrays would be _invalid_:
 - ["On Order", "In the Library", "Online"]
 
 ## Access Facet Display
-Access facet is not displayed on single item view and search results view.
+Access facet is not displayed on single item view.
 
 ##  Access Facet
-Access facet is displayed in the [sidebar faceting](Blacklight-Catalog-Fields#facets) of search results. 
+Access facet is displayed in the [sidebar faceting](Blacklight-Catalog-Fields#facets) of search results and search results view. 
 
 ##  Access Facet Advanced Search
 Access facet dropdown is included in Advanced Search.
