@@ -5,7 +5,7 @@ Some of the goals of author/creator indexing:
 1. Display all the authors and responsible on item page
 2. Allow users to search for more works by a particular author, either linked from a record or in advanced search/specific field search or in keyword search.
 
-See also (Thesis Department)[https://github.com/psu-libraries/psulib_blacklight/wiki/Thesis-Department]
+See also [Thesis Department](https://github.com/psu-libraries/psulib_blacklight/wiki/Thesis-Department)
 
 ## Author/Creator Fields
 
