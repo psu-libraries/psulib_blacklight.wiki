@@ -26,7 +26,7 @@ This data an be obtained using Sirsi's Web Services. Using the catkey returns an
 
 # My Account
 
-The current My Account allows one to view items checked out, renew items, view/manage holds, and update one's address. The next My Account [should contain the same features but may streamline them and improve process](https://github.com/psu-libraries/psulib_blacklight/wiki/My-Account-Components) (includes documentation of current "My Account").
+[My Account](https://github.com/psu-libraries/psulib_blacklight/wiki/My-Account-Components) allows users to place Symphony and ILLiad holds, view items checked out, renew items, view/manage holds, view bills/fines, and view account alerts. 
 
 # Holds and ILL
 
