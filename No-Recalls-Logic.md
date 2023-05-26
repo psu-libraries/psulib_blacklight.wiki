@@ -54,8 +54,8 @@ All have at least one holdable copy on shelf:
 - 19200019
 - 2349399
 
-## Multi-Volume Works???
+## Multi-Volume Works
 
-HOW DO WE HANDLE MULTI-VOLUME WORKS? (should we do something like display "request via ILL" next to a particular volume on the volumetric page? Just default to non-recalling holds?)
+For now, all holdable multi-volume works will be sent to Symphony. It's not feasible at this time to try to separate them by ILL and Symphony holds.
 
 - https://catalog.stage.k8s.libraries.psu.edu/catalog/8040828 Volume 1 for all holdable locations is checked out (some to Ruth). One holdable of volume 2 is checked out. No holdable volume 3s are checked out.
