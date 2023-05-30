@@ -36,7 +36,7 @@ For facets, we will follow the model of IU Cat in breaking things apart by Campu
 - Dickinson
 
 **University Park Libraries:**
-- (University Park Libraries list)[https://libraries.psu.edu/about/libraries]
+- [University Park Libraries list](https://libraries.psu.edu/about/libraries)
 - Pattee Stacks
 - Penn State Law
 
@@ -48,7 +48,7 @@ Libraries (as one group, not subdivided) and Locations will be options on the Ad
 
 ### Locations Advanced Search
 
-* Index locations using the label mapping currently stored in https://github.com/psu-libraries/psulib_blacklight/blob/2eec0480a497082d71cb6063049a08205fc3625b/app/javascript/psulib_blacklight/javascripts/libraries_locations.json#L1-L702 (n.b. line numbers may change). As with libraries, an record may have items in multiple locations. Possibly move to YAML?
+* Index locations using the label mapping currently stored in https://github.com/psu-libraries/psulib_blacklight/blob/main/app/javascript/availability/libraries_locations.json#L2-L739 (n.b. line numbers may change). As with libraries, an record may have items in multiple locations. Possibly move to YAML?
 * Add controlled drop-down under Libraries on Advanced Search and allow multi-value search, again, as with libraries.
 * Order alphabetically be label in advanced search (current practice, seems like the default anyway).
 
