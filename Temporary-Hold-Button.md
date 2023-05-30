@@ -1,3 +1,6 @@
+## Archived - "I Want It" is functional. Additional information can be found on the [Placing Holds page](https://github.com/psu-libraries/psulib_blacklight/wiki/Placing-Holds)
+
+
 Until we have a working "I Want It" function in the Blacklight catalog, we'll need to redirect the "I Want It" button to Classic Cat. This will make using the Blacklight catalog a more functional experience. The link only requires the catkey, which should make it a comparatively easy button to put in place.
 
 ## Link Syntax
