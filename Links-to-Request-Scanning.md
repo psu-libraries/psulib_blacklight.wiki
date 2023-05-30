@@ -2,7 +2,7 @@ We are offering specific links to request scanning of materials which otherwise 
 
 ## News and Microforms
 
-Similar to [Aeon Links](https://github.com/psu-libraries/psulib_blacklight/wiki/Requesting-Items-with-Aeon) and [copy unavailable, request with Interlibrary Loan](https://github.com/psu-libraries/psulib_blacklight/wiki/Holdings-and-Availability-Display#copy-unavailable-request-via-interlibrary-loan), we have had a request to add links to a third subset of items, news microforms.
+Similar to [Aeon Links](https://github.com/psu-libraries/psulib_blacklight/wiki/Requesting-Items-with-Aeon), we have had a request to add links to another subset of items, news microforms.
 
 These links will go to their own Illiad form.
 
