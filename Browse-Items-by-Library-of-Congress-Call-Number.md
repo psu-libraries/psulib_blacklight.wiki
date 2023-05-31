@@ -43,9 +43,9 @@ For each record, take the 949a fields, cut off the extra stuff at the end, and d
 | LC | Library of Congress | most widely-used | https://www.ipl.org/div/farq/deweyFARQ.html (scroll down); https://usg.edu/galileo/skills/unit03/libraries03_04.phtml; https://libguides.mit.edu/callnumbers |
 | LCPER | Library of Congress Periodicals | for these purposes consider identical to LC | see above |
 | ASIS | local | think "as is." this covers a wide range of call number types | we have some internal documentation but this covers many types of call number |
-| DEWEY | Dewey Decimal | less widely used than LC here | https://guides.library.appstate.edu/dewey |
+| DEWEY | Dewey Decimal | less widely used than LC here | https://libguides.pratt.edu/finding-books/reading-dewey-call-numbers (has a decent overview of number components) |
 | NLM | National Library of Medicine | often similar to LC | https://research.lib.buffalo.edu/national-library-medicine-call-numbers |
-| SUDOC | Superintendent of Documents classification (SuDoc) | US government documents classification | https://www.fdlp.gov/about-fdlp/22-services/929-sudoc-classification-scheme |
+| SUDOC | Superintendent of Documents classification (SuDoc) | US government documents classification |https://www.fdlp.gov/cataloging-and-classification/classification-guidelines |
 
 
 ### Example Records for Call numbers
