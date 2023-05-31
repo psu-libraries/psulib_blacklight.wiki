@@ -1,6 +1,6 @@
 The Library downloads sets of Open Access records to enhance its collection. We want to be able to filter Open Access only records in the collection. These may be used by non-PSU people using our catalog, by professors who want to develop OA-centric reading lists and syllabi in order to promote reuse, etc. This also aligns with our strategic goal to promote open access.
 
-Rather than add another sidebar filter for now, it makes sense to consider Open Access as another form of Access. We may test and change this later on. We will update Access to add the field "Open Access" to "In the Library" "Online" "On Order."
+Rather than add another sidebar filter for now, it makes sense to consider Open Access as another form of Access. We may test and change this later on. We will update Access to add the field "Free to REad" to "In the Library" "Online" "On Order."
 
 Currently, we have a set of protocols for distinguishing between Open Access and things like government documents, which may be open by their nature. This indexing process will identify records which are the former.
 
