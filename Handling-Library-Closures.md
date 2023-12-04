@@ -4,7 +4,7 @@ Further information about handling library closures is specified in [ADG-01](htt
 
 ## Blacklight
 
-If an entire library is made non-holdable, that library should be added to [PLACEHOLDER]. 
+If an entire library is made non-holdable, that library should be added to `closedLibraries` in [libraries_locations.json](https://github.com/psu-libraries/psulib_blacklight/blob/0b9e6d2f18bb0eea8e26f746ec505b8e01601448/app/javascript/availability/libraries_locations.json#L794). 
 
 The product owner should be informed at least a month ahead of time and make tickets for closure and reopening with anticipated dates. The product owner should work to schedule a deploy as soon as possible after the actual closure and another as soon as possible after the actual reopening. The planned reopening day may be updated as work progresses and ADG-01 should specify that the product owner needs to be apprised of these changes.
 
