@@ -94,7 +94,9 @@ Display the values from the following XPaths in the following fields:
 | --- | --- | --- |
 | `TitleInfo/CallInfo/callNumber` | `TitleInfo/CallInfo/ItemInfo/itemTypeID` | `TitleInfo/CallInfo/ItemInfo/currentLocationID` |
 
-### Copy unavailable, request via Interlibrary Loan
+### Archived: Copy unavailable, request via Interlibrary Loan
+
+_This process is now handled through the ['I Want It' button](https://github.com/psu-libraries/psulib_blacklight/wiki/Placing-Holds). The info in this section is for archive purposes only._
 
 -  If the `currentLocationID` of an individual item is in the `request_via_ill` group below, display message `Copy unavailable, request via Interlibrary Loan` and link to Illiad.
    e.g. https://psu-illiad-oclc-org.ezaccess.libraries.psu.edu/illiad/upm/illiad.dll?Action=10&Form=30&isbn=&title=Physical%20review.%20A%2C%20General%20physics&aulast=American%20Physical%20Society.&callno=QC1.P42%20v.1%20p.1-538%201970&rfr_id=info%3Asid%2Fcat.libraries.psu.edu&date=1970-1989.
