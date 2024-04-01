@@ -33,7 +33,7 @@ This field will only be used for faceting and advanced search.
 | 538a <br> (alternate_script false) | contains `Bluray` OR `Blu-ray` OR `Blu ray` (case-insensitive) |  | Blu-ray |
 | | contains  `VHS` <br> (case-insensitive) |  | Videocassette (VHS) |
 | | contains  `DVD` <br> (case-insensitive) |  | DVD |
-| | contains  `CAV` OR `CLV` <br> (case-insensitive) |  | Laser disc
+| | ~~contains  `CAV` OR `CLV` <br> (case-insensitive)~~ |  | ~~Laser disc~~ (Fall 2023, Caving issue)
 | | contains  `VCD` OR `Video CD` OR `VideoCD` <br> (case-insensitive) |  | Video CD |
 | 300b AND 347b <br> (alternate script false) | contains MP4 <br> (case-insensitive) |  | MPEG-4 |
 |  | contains  `VCD` OR `Video CD` OR `VideoCD` <br> (case-insensitive) |  | Video CD |
