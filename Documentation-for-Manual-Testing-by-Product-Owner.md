@@ -17,7 +17,12 @@ Are the volumes of a multi-record series such as "Methods in molecular biology" 
 * Call #: QH506.M45
 * Starting volume catkey: 1903866
 
-Second page, we should see _Computer analysis of sequence data_ (1597589) - which does not display a call # because volumes 25 & 26 are on the same record. We should also see _Chromosome analysis protocol_ (1723935) - which has two different call #s and should display appropriately in the listing (as the correct call # with a dropdown) and in the record.
+### Multiple Volumes or Call Numbers on One Record
+
+Using search above, on the second page of results (by 20s), we should see:
+
+* _Computer analysis of sequence data_ (1597589) - which does not display a call # because volumes 25 & 26 are on the same record.
+* _Chromosome analysis protocol_ (1723935) - which has two different call #s and should display appropriately in the listing (as the correct call # with a dropdown) and in the record.
 
 ### Dewey Browse
 
