@@ -3,7 +3,12 @@
 
 ### Misc LC Browse
 
-SB.0409.W8
+Search for these in separate tabs:
+
+* HD31.J5974 2017 (we should have quite a few editions of this by year)
+* HD31.J815 1995 
+
+These should return different segments of one continuous list. It should be easy to visually compare the two. This pairing is based on the previous sharding issue. If we are getting issues, that's the most likely culprit.
 
 ### Volume Ordering in Browse
 
@@ -17,3 +22,5 @@ Second page, we should see _Computer analysis of sequence data_ (1597589) - whic
 ### Dewey Browse
 
 Suggested search: 745.1. A **lot** of our Dewey
+
+_This document is up-to-date as of 2024-04. It attempts to make use of things which won't be reloaded/removed, but the organic nature of our catalog means that it may have to be updated._
