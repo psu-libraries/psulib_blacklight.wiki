@@ -1,4 +1,12 @@
 
+## HathiTrust Links
+
+HathiTrust links should only be included when the materials are out of copyright and usable. HathiTrust's "search inside" does not include the same snippet option as Google Books and only tells you which pages contain a word. This is not useful to the vast majority of patrons seeking to learn more about the materials. 
+
+sample record: 871019
+
+## Google Books API
+
 ## Browse Search
 
 Browse search basic assumptions:
