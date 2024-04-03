@@ -4,9 +4,21 @@
 
 HathiTrust links should only be included when the materials are out of copyright and usable. HathiTrust's "search inside" does not include the same snippet option as Google Books and only tells you which pages contain a word. This is not useful to the vast majority of patrons seeking to learn more about the materials. 
 
+NOTE: this is based on data that was last matched in July 2021. A place for future work is replacing this with an API call. I'd been hoping we could get an overlap spreadsheet again so that we could keep this in the index for fewer calls, but that's not seeming feasible. The API call should follow the same principles as above.
+
 sample record: 871019
 
 ## Google Books API
+
+Google Books API is used for covers and preview links. See non-public documentation for the actual API call, since it includes a key.
+
+### Book Covers
+
+### Google Books Search Inside Link
+
+Links to copies on Google Books should only be shown if the book can be searched inside _and_ if the book is not in Library: ONLINE.
+
+The guiding principle is that the link should be shown _if and only if_ it is of use to the patron in either determining whether they want to check out the book or finding information from the book without needing to check it out. If the book cannot be searched inside, there is no point in sending them there. If the book is ONLINE, there is no advantage in sending them to Google Books (except in cases where it's a one-user book, but we can't programmatically identify these). 
 
 ## Browse Search
 
