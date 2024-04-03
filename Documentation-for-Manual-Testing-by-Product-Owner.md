@@ -1,6 +1,8 @@
-This documentation page is intended for anyone conducting manual testing of the Catalog. It includes expectations, example catkeys and searches, and explanations of the reasoning behind certain decisions.
+This documentation page is intended for anyone conducting manual testing of the Catalog. It includes expectations, example catkeys and searches, and explanations of the reasoning behind certain decisions. This page should primarily function as a reference for tests vs. an in-depth description of any function. More in-depth documentation may be found within the Wiki. Examples should be updates as the catalog changes over time. As much as possible, prefer examples from records that are unlikely to change.
 
 ## Symphony vs. ILL Request Functions
+
+
 
 ## HathiTrust Links
 
@@ -16,9 +18,15 @@ Google Books API is used for covers and preview links. See non-public documentat
 
 ### Book Covers
 
+The current API call matches on identifiers from the record and works as reliably as any identifier-based search. Identifiers used are, in order: OCLC #, ISBN, LCCN. Book covers should be visible and correct for most searches and there is no particular recommended search.
+
+Book cover issues may result from improper identifier grouping or from inaccurate covers at Google Books. Google Books should be notified of these issues using the Report an issue link on the page for the problem record. A separate document exists with further instruction on testing and the sample URL to use. In some cases, Google Books is either unable to fix the issue (publisher ISBN reuse) or unwilling (identifier conflation in an OCLC record, which they used as a source).
+
 ### Google Books Search Inside Link
 
-Links to copies on Google Books should only be shown if the book can be searched inside _and_ if the book is not in Library: ONLINE.
+Links to copies on Google Books should only be shown if the book can be searched inside (NOT "preview":"noview") _and_ if the book is not in Library: ONLINE.
+
+Sample record: 510015
 
 The guiding principle is that the link should be shown _if and only if_ it is of use to the patron in either determining whether they want to check out the book or finding information from the book without needing to check it out. If the book cannot be searched inside, there is no point in sending them there. If the book is ONLINE, there is no advantage in sending them to Google Books (except in cases where it's a one-user book, but we can't programmatically identify these). 
 
