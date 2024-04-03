@@ -1,3 +1,4 @@
+## Symphony vs. ILL Request Functions
 
 ## HathiTrust Links
 
@@ -45,6 +46,10 @@ Using search above, on the second page of results (by 20s), we should see:
 
 ### Dewey Browse
 
-Suggested search: 745.1. A **lot** of our Dewey
+Suggested search: 745.1. A **lot** of our Dewey call numbers are not the kind you might see in the public library and may not have any periods in them. Example: 747G41a - which is not an error on our part.
+
+## Archival Materials Request Links
+
+## Scan Links
 
 _This document is up-to-date as of 2024-04. It attempts to make use of things which won't be reloaded/removed, but the organic nature of our catalog means that it may have to be updated._
