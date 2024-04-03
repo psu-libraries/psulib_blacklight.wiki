@@ -1,5 +1,17 @@
 This documentation page is intended for anyone conducting manual testing of the Catalog. It includes expectations, example catkeys and searches, and explanations of the reasoning behind certain decisions. This page should primarily function as a reference for tests vs. an in-depth description of any function. More in-depth documentation may be found within the Wiki. Examples should be updates as the catalog changes over time. As much as possible, prefer examples from records that are unlikely to change.
 
+## Non-Latin Scripts
+
+For materials in languages which use non-Latin scripts, catalogers may enter the title and other basic descriptive info (e.g. publisher / author names) in that script. This should be indexed and displayed properly and searchable. The following tests are for elements which required interventions for proper behavior.
+
+### Traditional and Simplified Chinese
+
+These should search interchangeably. Titles to test, from when we were having issues, can be found in: https://github.com/psu-libraries/psulib_blacklight/issues/950#issuecomment-1081056198
+
+### Arabic and Hebrew Primary Fields Should Right-Align
+
+Test by searching for materials by language. One should be fine. You may find dual English/[language] materials and have to check other pages.
+
 ## Symphony vs. ILL Request Functions
 
 The "I Want It" button should appear if the overall resource is holdable: true (at least one item in a holdable location).
