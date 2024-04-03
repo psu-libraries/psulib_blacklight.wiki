@@ -63,7 +63,10 @@ Book cover issues may result from improper identifier grouping or from inaccurat
 
 ### Google Books Search Inside Link
 
-Links to copies on Google Books should only be shown if the book can be searched inside (NOT "preview":"noview") _and_ if the book is not in Library: ONLINE.
+Links to copies on Google Books should only be shown if:
+
+* the book can be searched inside (NOT "preview":"noview") _and_
+* the book is not in Library: ONLINE.
 
 Sample record: 510015
 
