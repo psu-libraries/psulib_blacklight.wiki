@@ -1,3 +1,5 @@
+This documentation page is intended for anyone conducting manual testing of the Catalog. It includes expectations, example catkeys and searches, and explanations of the reasoning behind certain decisions.
+
 ## Symphony vs. ILL Request Functions
 
 ## HathiTrust Links
