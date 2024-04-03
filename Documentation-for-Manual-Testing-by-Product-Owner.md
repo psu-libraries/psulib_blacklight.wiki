@@ -2,7 +2,32 @@ This documentation page is intended for anyone conducting manual testing of the 
 
 ## Symphony vs. ILL Request Functions
 
+The "I Want It" button should appear if the overall resource is holdable: true (at least one item in a holdable location).
 
+If _all_ copies are:
+
+* Checked out
+* In a location that's not holdable 
+* In a library that's closed
+
+**then** the I Want It button should send people to ILL. Testing this one will depend on what's currently checked out or closed. Using your own checkouts can speed up the process.
+
+Try finding:
+
+* Multiple copies, all checked out: EXPECT ILL
+* Multiple copies, one checked out and others in non-holdable locations (either closed library or unholdable single location): EXPECT ILL
+* One copy, checked out: EXPECT ILL
+* Multiple copies, one checked out and one in holdable location: EXPECT SYMPHONY
+* One copy, on shelf and holdable: EXPECT SYMPHONY
+
+### Multi-Volume Requests
+
+Works with more than one volume should display a volumetric in My Account.
+
+* 72376
+* 15513
+
+It is difficult to test this for ILL as it ONLY kicks in when _all_ copies are unavailable. So if people need to get a volume that's checked out, best they can do is a non-recalling hold.
 
 ## HathiTrust Links
 
