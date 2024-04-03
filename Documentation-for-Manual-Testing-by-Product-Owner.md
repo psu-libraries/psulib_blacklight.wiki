@@ -6,7 +6,9 @@ For materials in languages which use non-Latin scripts, catalogers may enter the
 
 ### Traditional and Simplified Chinese
 
-These should search interchangeably. Titles to test, from when we were having issues, can be found in: https://github.com/psu-libraries/psulib_blacklight/issues/950#issuecomment-1081056198
+These should be interchangeably searchable. Titles to test, from when we were having issues, can be found in: https://github.com/psu-libraries/psulib_blacklight/issues/950#issuecomment-1081056198
+
+(note, as long as at least 75% of these work, this should be considered satisfactory and any outliers added to a ticket for later review, without the initial implementation it was working for 0%)
 
 ### Arabic and Hebrew Primary Fields Should Right-Align
 
