@@ -1,7 +1,18 @@
 
 ## Browse Search
 
-### Misc LC Browse
+Browse search basic assumptions:
+
+* Browse button appears on any record with an LC or Dewey Call #
+* Browse search list is one continuous list (e.g. if you start at two points 10 call #s apart, you should see the same 10 calls between them in both lists)
+* Paging between them should result in the next call #s in order without overlap. One exception: Because of how we treat "You're Looking For" as a list item when there is no exact match to a search term, there is an overlap if you page backward and then forward again. That's known and acceptable.
+* 
+
+### Number of Results Expands and Contracts Smoothly
+
+Default # of results is 20. The results list should smoothly expand to 50 results (same as paging forward) and contract down to 10.
+
+### LC Browse Is A Continuous List
 
 Search for these in separate tabs:
 
