@@ -136,4 +136,20 @@ Sample catkeys:
 
 ## Scan Links
 
+
+
+Sample catkeys:
+
+- 8047747
+
+## IIIF Viewer
+
+Sample catkeys:
+
+- 8047747
+
+## Bookmarks
+
+Persist, email, export.
+
 _This document is up-to-date as of 2024-04. It attempts to make use of things which won't be reloaded/removed, but the organic nature of our catalog means that it may have to be updated._
