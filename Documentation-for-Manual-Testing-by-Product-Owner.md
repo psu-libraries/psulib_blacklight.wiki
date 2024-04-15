@@ -112,7 +112,27 @@ Using search above, on the second page of results (by 20s), we should see:
 
 Suggested search: 745.1. A **lot** of our Dewey call numbers are not the kind you might see in the public library and may not have any periods in them. Example: 747G41a - which is not an error on our part.
 
+## Access Link Display
+
+[various params -- ]
+
+Sample finding aid link: 7281948
+
+## Public Item Notes
+
+A public note in an item record should generate an (i) next to the call # in availability. Mouseover shows the note content.
+
+Sample catkey:
+
+- 1627247
+
 ## Archival Materials Request Links
+
+Archival Collections should generate item-by-item request links in the Availability area. These links should use OpenURL syntax to pass various fields to the Aeon request system.
+
+Sample catkeys:
+
+- 7281948
 
 ## Scan Links
 
