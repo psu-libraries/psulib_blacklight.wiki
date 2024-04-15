@@ -128,19 +128,21 @@ Sample catkey:
 
 ## Archival Materials Request Links
 
-Archival Collections should generate item-by-item request links in the Availability area. These links should use OpenURL syntax to pass various fields to the Aeon request system.
+Archival collections (item type ARCHIVES? Other elements?) should generate item-by-item request links in the Availability area. These links should use OpenURL syntax to pass various fields to the Aeon request system. If there is a sublocation, it should be passed as a parameter to Aeon but won't be visible on the form. It will be visible in the URL.
 
 Sample catkeys:
 
 - 7281948
+- 107 (check the URL ITSELF for this one, it should include sublocation data for Christmas & Nathaniel Hawthorne, the two sublocations where material is located)
 
 ## Scan Links
 
-
+Item type 'MAP' or 'MAPSPEC' in Library UP-MAPS or UP-EMS should generate a link below the item to the request scan page. It doesn't pass any parameters and, unlike other links, opens in a new window so the person can easily use the record for reference if they decide to request a scan.
 
 Sample catkeys:
 
 - 8047747
+- 24519 (only the MAPS copy should have link)
 
 ## IIIF Viewer
 
