@@ -4,7 +4,6 @@
     *  [Library Faceting and Locations Management](https://github.com/psu-libraries/psulib_blacklight/wiki/Library-Faceting-and-Locations-Management)
     *  [Advanced Search](https://github.com/psu-libraries/psulib_blacklight/wiki/Advanced-Search)
     *  [Browse Items By Library of Congress Call Number](https://github.com/psu-libraries/psulib_blacklight/wiki/Browse-Items-by-Library-of-Congress-Call-Number)
-    *  [Nearby on Shelf](https://github.com/psu-libraries/psulib_blacklight/wiki/Nearby-on-Shelf)
     *  [Browse by Subject, Author, and Title](https://github.com/psu-libraries/psulib_blacklight/wiki/Browse-Search:-Subject,-Author,-Title)
     *  [Availability Display](https://github.com/psu-libraries/psulib_blacklight/wiki/Availability-Display)
     *  [Summary Holdings Display](Summary-Holdings-Display)
