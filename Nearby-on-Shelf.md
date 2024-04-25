@@ -1,3 +1,0 @@
-The current Cat has a "Nearby Items on Shelf" link just under the "I Want It" button. We want to put something similar into our Blacklight which allows users to browse nearby items.
-
-We now have a button next to "I Want It" that says "Browse Nearby on Shelf" and links to [Browse Items by Call Number](https://github.com/psu-libraries/psulib_blacklight/wiki/Browse-Items-by-Library-of-Congress-Call-Number) for that item.
