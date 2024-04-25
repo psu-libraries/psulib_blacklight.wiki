@@ -1,16 +1,23 @@
-The Call Number is used to organize books and similar materials on the shelf and group like items in their primary topical area/with other books. Browsing by Call Number is similar to shelf browse and one way to find books related to the book in which one was interested. The most common Call Number comes from the Library of Congress (LC) and is used for most materials. Because PSU Libraries' materials are spread across over two dozen physical libraries, this function would allow one to see related materials (including Annexed items) in ways which aren't possible in the current catalog (which requires one to limit browse to just the current library) or on the physical shelf.
+The Call Number is used to organize books and similar materials on the shelf and group like items in their primary topical area/with other books. Browsing by Call Number is similar to shelf browse and one way to find books related to the book in which one was interested. The most common Call Number comes from the Library of Congress (LC) and is used for most materials. Because PSU Libraries' materials are spread across over more than two dozen physical libraries, this function allows one to see related materials (including Annexed items) in ways which aren't possible in the current catalog (which requires one to limit browse to just the current library) or on the physical shelf.
 
-Although we have other call number schemas, we can begin browse with LC Call Numbers. Note: It appears that Stanford's code for indexing can handle non-LC call numbers. This would actually be really good because we want to help people browse through other things. Let's start by seeing how many we can do and then revisit the rest.
+Although we have other call number schemas, began with LC and Dewey, as these were the most common and easiest (respectively). 
+
 
 ## Indexing
 
-Our indexing process will need to consist of identifying base call numbers; transforming them into a way that we can use them for search/browse and movement backward/forward.
+Our indexing process identifies base call numbers; transforming them into a way that we can use them for search/browse and movement backward/forward. This is called in the main traject but runs through a set of local processes. Relevant _indexing_ files:
+
+- [Call number indexing](https://github.com/psu-libraries/psulib_traject/blob/main/lib/psulib_traject/call_number.rb)
+- [Base call number creation](https://github.com/psu-libraries/psulib_traject/blob/main/lib/psulib_traject/processors/call_number/base.rb) contains lots of info about what to strip off a call number. If we find a new type of "part" we can add it here.
+- [LC call number processing](https://github.com/psu-libraries/psulib_traject/blob/main/lib/psulib_traject/processors/call_number/lc.rb)
+- [Dewey call number processing](https://github.com/psu-libraries/psulib_traject/blob/main/lib/psulib_traject/processors/call_number/dewey.rb)
+- [Other](https://github.com/psu-libraries/psulib_traject/blob/main/lib/psulib_traject/processors/call_number/other.rb) (not in use 2024-04?)
 
 ### Identify Base Call Numbers
 
-A base call number is the call number without any extra volume, number, etc. data. Identify one or more BASE call numbers for each record and use them for indexing.
+A base call number is the call number without any extra volume, number, etc. data. A record will have one or more BASE call numbers depending on how items in it are classified and shelved at our various libraries.
 
-For each record, take the 949a fields, cut off the extra stuff at the end, and determine the 1 or more base call numbers which should be assigned for search/browse purposes:
+To identify a base call #, take the 949a fields, cut off the extra stuff at the end, and determine the 1 or more base call numbers which should be assigned for search/browse purposes:
 
 * If an item location `ONLINE`, ignore in this item call number processing
 * Exclude the following exact words or forms (as qualified) from base call numbers:
@@ -21,16 +28,7 @@ For each record, take the 949a fields, cut off the extra stuff at the end, and d
 * If record has more than one item, uniq the call numbers (949a)
   * If only one unique call number, this is the "base" call number
   * If more than one unique call number:
-    * for each unique call number cut off the extra stuff at the end,
-    ```
-     VOL_PARTS = 'bd|tbd|ed|hov|iss|issue|jahrg|new ser|no|part|pts?|ser|shanah|[^a-z]t|v|vols?|vyp'
-     ADDL_VOL_PARTS = [
-      'bklet', 'box', 'carton', 'cass', 'fig', 'flat box', 'grade', 'half box',
-      'half carton', 'index', 'large folder', 'large map folder', 'lp', 'maps',
-      'map folder', 'mfilm', 'mfiche', 'os box', 'os folder', 'pl', 'reel',  'series',
-      'sheet', 'slides', 'small folder', 'small map folder', 'suppl', 'text', 'tube'
-     ]
-    ```
+    * for each unique call number cut off the extra stuff at the end - current extra stuff laid out in [base call number creation](https://github.com/psu-libraries/psulib_traject/blob/main/lib/psulib_traject/processors/call_number/base.rb)
     * uniq call numbers, 
     resulting call numbers are the "base" call numbers, process accordingly
 
@@ -38,15 +36,14 @@ For each record, take the 949a fields, cut off the extra stuff at the end, and d
 
 949w field
 
-| Code | Type | notes | URLs for guidance |
+| Code | Type | status | notes | URLs for guidance |
 | --- | --- | --- | --- | 
-| LC | Library of Congress | most widely-used | https://www.ipl.org/div/farq/deweyFARQ.html (scroll down); https://usg.edu/galileo/skills/unit03/libraries03_04.phtml; https://libguides.mit.edu/callnumbers |
-| LCPER | Library of Congress Periodicals | for these purposes consider identical to LC | see above |
-| ASIS | local | think "as is." this covers a wide range of call number types | we have some internal documentation but this covers many types of call number |
-| DEWEY | Dewey Decimal | less widely used than LC here | https://libguides.pratt.edu/finding-books/reading-dewey-call-numbers (has a decent overview of number components) |
-| NLM | National Library of Medicine | often similar to LC | https://research.lib.buffalo.edu/national-library-medicine-call-numbers |
-| SUDOC | Superintendent of Documents classification (SuDoc) | US government documents classification |https://www.fdlp.gov/cataloging-and-classification/classification-guidelines |
-
+| LC | Library of Congress | in production | most widely-used | https://www.ipl.org/div/farq/deweyFARQ.html (scroll down); https://usg.edu/galileo/skills/unit03/libraries03_04.phtml; https://libguides.mit.edu/callnumbers |
+| LCPER | Library of Congress Periodicals | in production | for these purposes consider identical to LC | see above |
+| ASIS | local | desired | think "as is." this covers a wide range of call number types | we have some internal documentation but this covers many types of call number |
+| DEWEY | Dewey Decimal | in production | less widely used than LC here | https://libguides.pratt.edu/finding-books/reading-dewey-call-numbers (has a decent overview of number components) |
+| NLM | National Library of Medicine |  | often similar to LC | https://research.lib.buffalo.edu/national-library-medicine-call-numbers |
+| SUDOC | Superintendent of Documents classification (SuDoc) | desired | US government documents classification |https://www.fdlp.gov/cataloging-and-classification/classification-guidelines |
 
 ### Example Records for Call numbers
 
@@ -102,7 +99,7 @@ These require no additional processing to identify the base call number.
 
 ## Data Ordering for Display & Search
 
-We use a [custom Solr plugin](https://github.com/psu-libraries/call_number_sort) to sort call number results and make them navigable.  
+We use a custom Solr plugin to sort call number results and make them navigable.  
 
 Ordering should look like:
 
