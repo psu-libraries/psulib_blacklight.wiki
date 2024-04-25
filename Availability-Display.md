@@ -4,7 +4,7 @@ For Bound-Withs, see [Holdings and Availability for Bound-Withs](https://github.
 
 ## Data Structure
 
-The following is an outline of the sections of the XML response from the CAT and the data you can expect. 
+The following is an outline of the sections of the XML availability response from the CAT and the data you can expect. 
 
 ### Title Info
 
@@ -12,8 +12,8 @@ TitleInfo contains:
 
 | field | description | expectation | min/max occurrences |
 | --- | --- | --- | --- |
-| titleID | the ID number of the title | always | {1,1} |
-| CallInfo | Contains info about the call number and the items in that location | always should have at least one if we have copies | {1,~} |
+| titleID | the catekey | always | {1,1} |
+| CallInfo | Contains info for each unique call number/library pairing, nested to contain items to which it applies | always should have at least one if we have copies | {1,~} |
 | numberOfBoundwithLinks | provides an integer of how many linked bound-with items are involved. 0 if none. | always occurs *if* we include parameter `&includeBoundTogether=true` | {1,1} |
 | BoundwithLinkInfo | contains brief record info about things which are bound-with the titleid, including one entry for the title itself | if some/all items are bound with, then it will occur | {0,~} |
 
