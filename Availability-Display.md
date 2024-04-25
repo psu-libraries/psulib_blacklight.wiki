@@ -1,6 +1,14 @@
 # Availability
 
-For Bound-Withs, see [Holdings and Availability for Bound-Withs](https://github.com/psu-libraries/psulib_blacklight/wiki/Holdings-and-Availability-for-Bound-Withs).
+## Display Fields
+
+Display the values from the following XPaths in the following fields:
+
+| Call Number | Material | Location |
+| --- | --- | --- |
+| `TitleInfo/CallInfo/callNumber` | `TitleInfo/CallInfo/ItemInfo/itemTypeID` | `TitleInfo/CallInfo/ItemInfo/currentLocationID` |
+
+If WebServices cannot be reached, the following error message should be displayed instead of Availability: "Please check back shortly for item availability or [ask a librarian](https://libraries.psu.edu/ask) for assistance."
 
 ## Data Structure
 
@@ -25,7 +33,7 @@ Parent XML field: `TitleAvailabilityInfo` - occurs once
 
 | field | description | expectation | anticipated trigger | min/max occurrences | 
 | --- | --- | --- | --- | --- |
-| `holdable` | value: true/false. whether **any** copies of this can be put on hold (for example, it may _also_ include copies in Reference or Special Collections). | required | this sohuld trigger whether "I Want It" appears | {1,1} |
+| `holdable` | value: true/false. whether **any** copies of this can be put on hold (for example, it may _also_ include copies in Reference or Special Collections). | required | this should trigger whether "I Want It" appears | {1,1} |
 | `totalCopiesAvailable` | The number of ITEMS (including Online holdings) attached to a record **which are currently not checked out**. It might be 800 different volumes of a serial publication. It might be 5 copies of the same item. It might have 0 copes available but we might have 20 items, all checked out. It might be 2 copies available but they're ON-ORDER or on reference. | required | not usable for hold placement or triggering ILL, this is documented so that we don't accidentally try to use it. | {1,1} |
 
 ### Call Info
@@ -38,16 +46,16 @@ Sirsi breaks down its holdings information by "Call Number" records. Each call n
 
 If 5 copies of the same book are held at 5 different libraries, it will have 5 separate call number records. If a single library has volumes 1-5 of a series (or multi-volume work), it will have separate Call Info records for each of the separate call number. If two items are in the same library but in different shelving locations, this information will be on the Item Info subsection.
 
-When using this data, we will want to group these together by library, then display info about call numbers by row.
+When using this data, we group these together by library, then display info about call numbers by row below.
 
 Parent XML field: `CallInfo` - minimum one occurrence.
 
 | field | expectation | anticipated trigger | description |
 | --- | --- | --- | --- |
 | libraryID | required | use to group into libraries | An ID code for the library in which the item(s) from this call number are held, including ONLINE. |
-| classificationID | required | we will not display this and at this time we won't act on it | describes the kind of classification used. Probably most important whether or not it's "LC" - Library of Congress or another system. |
+| classificationID | required | we don't display or act on this | describes the kind of classification used. Probably most important whether or not it's "LC" - Library of Congress or another system. |
 | callNumber | required | use to display call number | if online, Call Number is "Electronic resource" (note - we will try to do other ways of displaying online and focus on links). |
-| numberOfCopies | required | unsure | an integer of the number of items in this call number record. |
+| numberOfCopies | required | not currently beign used | an integer of the number of items in this call number record. |
 
 ### Item Info
 
@@ -55,108 +63,31 @@ Parent XML field: `ItemInfo` - minimum one occurrence? (bound-withs?)
 
 | field | expectation | anticipated trigger | description |
 | --- | --- | --- | --- |
-| homeLocationID | required | Currently not using. | the ID of the region of the library in which it could be found assuming it's available, e.g. libraryID = UP-PAT and homeLocationID = PATERNO-4.  |
-| currentLocationID | required | Use to display where it currently is | including CHECKEDOUT, etc. |
-| chargeable | required | Currently not using. | values: true/false. Essentially whether a book is on hand or not. Reference books and others which require special handling are still chargeable->true. See example below for an item which is ON-ORDER but chargeable... |
-| itemTypeID | required | use to display an item type | [map exists in system](https://cat.libraries.psu.edu/uhtbin/Lists/item_types) |
-| reserveCirculationRule | only if on course reserve | use to display information about the lending period for an item on course reserve | [map exists in system](https://cat.libraries.psu.edu/uhtbin/Lists/circrules) |
-| dueDate | only exists if item is checked out. only **use** if reserveCirculationRule exists | use to display when a checked out item on course reserve is expected back | formatted with - 2019-12-19T00:00:00.550-05:00 (this is apparently 12:22pm?) |
+| homeLocationID | required | Do we use this to group to locations? | the ID of the region of the library in which it could be found assuming it's available, e.g. libraryID = UP-PAT and homeLocationID = PATERNO-4.  |
+| currentLocationID | required | Map to handle actual item by item display. Also use to trigger the I Want It->ILL when all items have currentLocationID in locations that trigger ILL requests | including CHECKEDOUT, etc. |
+| chargeable | required | Currently not using. | values: true/false. Essentially whether a book is on hand or not. Reference books and others which require special handling are still chargeable->true. |
+| itemTypeID | required | use to display an item type | [item types](https://github.com/psu-libraries/psulib_blacklight/blob/main/app/javascript/availability/item_types.json) |
+| reserveCirculationRule | only if on course reserve | we could use this to display info about how long course reserve items can be checked out |  maps to [circ rules](https://cat.libraries.psu.edu/uhtbin/Lists/circrules) |
+| dueDate | only exists if item is checked out. | use to display when a checked out item on course reserve is expected back, only **use** if reserveCirculationRule exists? do we use this | formatted in a quasi-compliant way, check on what it shows in Workflows before implementing. |
 
-**NOTE**: reserveCollectionID is used to provide the locationID of where the book is actually on reserve. It may be worth looking into whether this always matches the currentLocationID.
-
-See [sample course reserve data](https://github.com/psu-libraries/psulib_blacklight/wiki/Holdings-and-Availability-Display#on-course-reserve-and-regular-shelf-sample-data) for sample data including due date.
-
-Reserve rules and mappings:
-
-```
-RES-24HOUR: Reserve 24 hour loan
-RES-24HRTE: Reserve 24 hour loan, no renewals, tech overdue fee, 24hr grace
-RES-2HOUR: Reserve 2 hour loan
-RES-2HRRNW: Reserve 2 hour loan w/ 1 renewal
-RES-30MIN: Reserve 30 minute loan
-RES-4HOUR: Reserve 4 hour loan
-RES-5DAY: Reserve 5 day loan
-RES-6HOUR: Reserve 6 hour loan
-RES-7DAY: Reserve 7 day loan
-RES-OVERNT: Reserve overnight loan
-```
 
 ### Bound With Info
 
-if `/numberOfBoundwithLinks` != 0, then check each for bound with in each entry field and display info about it below. We could also choose to check for `/BoundwithLinkInfo` exists.
+if `/numberOfBoundwithLinks` != 0, then check each for bound with in each entry field and display info about it below. We could also choose to check for `/BoundwithLinkInfo` exists. [update question: what are we doing now?]
 
-## Display Fields
-
-Display the values from the following XPaths in the following fields:
-
-| Call Number | Material | Location |
-| --- | --- | --- |
-| `TitleInfo/CallInfo/callNumber` | `TitleInfo/CallInfo/ItemInfo/itemTypeID` | `TitleInfo/CallInfo/ItemInfo/currentLocationID` |
-
-### Archived: Copy unavailable, request via Interlibrary Loan
-
-_This process is now handled through the ['I Want It' button](https://github.com/psu-libraries/psulib_blacklight/wiki/Placing-Holds). The info in this section is for archive purposes only._
-
--  If the `currentLocationID` of an individual item is in the `request_via_ill` group below, display message `Copy unavailable, request via Interlibrary Loan` and link to Illiad.
-   e.g. https://psu-illiad-oclc-org.ezaccess.libraries.psu.edu/illiad/upm/illiad.dll?Action=10&Form=30&isbn=&title=Physical%20review.%20A%2C%20General%20physics&aulast=American%20Physical%20Society.&callno=QC1.P42%20v.1%20p.1-538%201970&rfr_id=info%3Asid%2Fcat.libraries.psu.edu&date=1970-1989.
-
-   where variables are:
-
-   - title (title_245ab_tsim)
-   - primary author (person/corporation/meeting)
-   - isbn
-   - date: from 264|\1|c or 264|\4|c
-   - call number
-   - where did you find this item cited (the new catalog URL)
-
-- Do not display Call Number when `currentLocationID` is `ILLEND`.
-
-```
-  "request_via_ill": {
-    "BINDERY": "This copy unavailable, submit request via Interlibrary Loan",
-    "BINDPRP-DN": "Dickinson School of Law, Carlisle - Material in Bindery Prep",
-    "DARCHIVE-P": "This copy unavailable, submit request via Interlibrary Loan",
-    "DEPTCHARGE": "Material has been checked out to a department",
-    "HARSHBARGR": "Interreligious Lib. 111 Pasquerilla Spiritual Ctr. Unavailable",
-    "ILL": "On loan to another library",
-    "ILLEND": "On loan to another library",
-    "LOST": "This copy unavailable, submit request via Interlibrary Loan",
-    "MISSING": "This copy unavailable, submit request via Interlibrary Loan",
-    "REPAIR": "Material being repaired",
-    "CANCELED": "Order Canceled; see order record for details."
-  }
-```
-
-### Requestion Archival Materials Using Aeon
-
-moved here: https://github.com/psu-libraries/psulib_blacklight/wiki/Requesting-Items-with-Aeon
-
-### Request Digitization of Archival Thesis
-
-moved here: https://github.com/psu-libraries/psulib_blacklight/wiki/Requesting-Items-with-Aeon
-
-### Error Message when WebServices Not Available
-
-If WebServices cannot be reached, the following error message should be displayed instead of Availability: "Please check back shortly for item availability or [ask a librarian](https://libraries.psu.edu/ask) for assistance." (this is the first draft of error message, review with team.)
 
 ## Display on Search Results Page
 * At bottom of each record, a large button to expand to `View Availability`. 
 * Followed by a list of one library, 2 libraries, or say "Multiple Libraries.". 
-* If `totalCopiesAvailable` is 0, do not list any libraries next to availability button.
-
-Examples: Stanford's & Temple's. 
-
-* [Holdings Two Libraries](https://psu.app.box.com/file/412380755255)
-* [Holdings Multiple Libraries](https://psu.app.box.com/file/412408962637)
 
 ### Display Expanded Holdings on Search Results
 
 When you expand the Availability box in search results box, you see items grouped by library: 
 
 - Group by libraries
-- For each library, display max 4 items, with either more or link to item page.
+- For each library, display max 4 items with View More.
 - Do we have a max number of libraries before we force viewing more? 
-* If homeLocationIDs in more than one location in a single library, break into separate parts. example: a copy in Paterno stacks + a copy in Paterno leisure reading
+- If homeLocationIDs in more than one location in a single library, break into separate parts. example: a copy in Paterno stacks + a copy in Paterno leisure reading
 
 ## Display on Single Item Holdings Page
 
