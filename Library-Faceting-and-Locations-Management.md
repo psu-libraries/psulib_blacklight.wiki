@@ -3,11 +3,19 @@
 
 **Location**: Locations are very specific and may be a floor, a particular shelf, a collection, a drawer, or an administrative code like LOST-FIX.
 
-**Library Group**: There are also library groups, such as all UP libraries, or libraries + Annex (see below).
-
 **Campus**: A facet for all libraries on that campus. Other than UP, this is 1:1 Library:Campus. This will allow us to offer several different ways to approach faceting.
 
 **UP Library**: Libraries at University Park, including the broader Pattee/Paterno and Law. This will allow people to facet to a specific library located in UP.
+
+## In the Code
+
+In traject we store this data as translations which are then used to create groupings: https://github.com/psu-libraries/psulib_traject/tree/main/lib/translation_maps 
+
+- [Blacklight libraries/locations availability](https://github.com/psu-libraries/psulib_blacklight/blob/main/app/javascript/availability/libraries_locations.json)
+- [Traject list of all locations](https://github.com/psu-libraries/psulib_traject/blob/main/lib/translation_maps/locations.properties)
+- [Traject list of all libraries](https://github.com/psu-libraries/psulib_traject/blob/main/lib/translation_maps/libraries.properties)
+- [Traject list of campuses](https://github.com/psu-libraries/psulib_traject/blob/main/lib/translation_maps/campuses.properties)
+- [Traject list of UP libraries](https://github.com/psu-libraries/psulib_traject/blob/main/lib/translation_maps/up_libraries.properties)
 
 ## Libraries and Locations Mapping
 
@@ -63,7 +71,7 @@ Neither will be displayed on single item page or search results page. The data w
 
 ## Updating Locations
 
-While Libraries will rarely change name and can be done manually, Locations are frequently added, retired, or change names -- both temporarily and permanently. A list of locations and associated labels is available here: https://cat.libraries.psu.edu/uhtbin/Lists/locations 
+Libraries will rarely change names. Locations, however, are frequently added, retired, or change names -- both temporarily and permanently. Updates are currently managed through manual updates to locations files in both Traject and Blacklight. An up-to-date list of locations and associated labels is available on the Symphony server data: https://cat.libraries.psu.edu/uhtbin/Lists/locations 
 
 Because of a length limit on Description, we may make minor edits to spell out things in greater detail, e.g. ` Maps Library,Central Pattee,Basement- Electronic Res/Manuals` becomes `Maps Library, Central Pattee, Basement - Electronic Resources/Manuals`
 
