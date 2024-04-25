@@ -1,21 +1,26 @@
-We will want to offer the following advanced search fields in our Blacklight catalog:
+The Advanced Search page allows patrons/library workers to create multi-field queries or query more obscure fields, e.g. identifier or publisher.
+
+## Free Text Fields
 
 - Keyword
 - Title
-- Title starts with (post MVP)
 - Author/Creator
+- Subject
+- Identifiers (ISSN, ISBN, OCLC, LCCN, and report numbers)
 - Series
 - Publisher
-- ISBN/ISSN
-- Subject
-- Publication Year
 
-and drop-down to limit results:
+## Facet/Drop-Down fields
+
+Because many of these are more than a few values, we use a drop-down format which allows a person to begin typing and search inside the field, e.g. start typing "leisure" to bring up all leisure locations.
+
 - Access
-- Library
-- Language
-- Location (post MVP)
 - Format
+- Language
 - Media Type
+- Classification
+- Library
+- Location
+- Graduate Program (from thesis data)
 
-These fields should at least be ones we can combine by an AND or an OR, possible also a NOT.
+and publication year as two fields which can create a range at the bottom.
