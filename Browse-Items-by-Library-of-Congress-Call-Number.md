@@ -37,7 +37,7 @@ To identify a base call #, take the 949a fields, cut off the extra stuff at the 
 949w field
 
 | Code | Type | status | notes | URLs for guidance |
-| --- | --- | --- | --- | 
+| --- | --- | --- | --- | --- |
 | LC | Library of Congress | in production | most widely-used | https://www.ipl.org/div/farq/deweyFARQ.html (scroll down); https://usg.edu/galileo/skills/unit03/libraries03_04.phtml; https://libguides.mit.edu/callnumbers |
 | LCPER | Library of Congress Periodicals | in production | for these purposes consider identical to LC | see above |
 | ASIS | local | desired | think "as is." this covers a wide range of call number types | we have some internal documentation but this covers many types of call number |
@@ -96,10 +96,9 @@ These require no additional processing to identify the base call number.
 | [Legislative manual, state of Washington](https://catalog.libraries.psu.edu/catalog/478106) | JK9271.A201; Micro 4 PER | JK9271.A201 2019/20; JK9271.A201 2021/22; Micro 4 PER | LC / ASIS | 
 | [Archaeology and the religion of Israel](https://catalog.libraries.psu.edu/catalog/2488) | BS1180.A34 1956; 220.091Al15a 1956; BS1180 A342a 1956 | BS1180.A34 1956; 220.091Al15a 1956; BS1180 A342a 1956 | LC / DEWEY / NLM |
 
-
 ## Data Ordering for Display & Search
 
-We use a custom Solr plugin to sort call number results and make them navigable.  
+We use a custom Solr plugin to sort call number results and make them navigable. [needs link?]
 
 Ordering should look like:
 
@@ -134,36 +133,26 @@ ASIS:
 - Microfilm F402 
 - Microfilm F402a
 
-Search results will land us in the middle of (or a few results into) a browse result. Therefore we will need to build an index so that a call number is searchable (e.g. NK 9112) and we can move forward and backward. This link is an example of what that actually looks like in the CAT right now: https://cat.libraries.psu.edu/uhtbin/cgisirsi/x/0/0/57/25?&searchdata1=NK%209112&library=UP-PAT&class=LC&shadow=NO&item_type=&location=&icat1=&icat2=&maxskip=50&user_id=WEBSERVER
+Search result land us on the second result of a browse result from which we can move forward and backward.
 
 ## Display
 
-We should have: title, author, publication date, and image for the kind of bookshelf browse view. We'll also want to have a more normal title-based display for folks who might find that more useful (prominent image will be more helpful for some people/fields than others.).
+Call number itself, title / author display field, location, publication info block. 
+
+### Gallery / Cover image
+
+It would be nice to have a gallery browse option like at Stanford, where they embed a small gallery of surrounding titles at the bottom of records pages.
+
+- [https://searchworks.stanford.edu/view/5374885](sample record with gallery view at bottom)
+- [https://searchworks.stanford.edu/browse?start=12570385&view=gallery](sample gallery page)
 
 ### Faceting
 
-We would want to be able to facet by Library so that people can also browse, for example, just records at Fayette or at PAMS. Default would be all libraries.
+A nice to have would be faceting by library in case folks did want to only see what's at a particular location, however the unified shelf browse is much, much more valuable.
 
 ## Examples in Other Catalogs
 
 - Stanford: https://searchworks.stanford.edu/browse?start=12570385&view=gallery
 - NCSU: https://catalog.lib.ncsu.edu/browse?left=2&q=NK+9112&right=19&search_field=call_number&start=lc%3ANK.9112
 - Princeton: https://catalog.princeton.edu/browse/call_numbers?start=7443706
-- Cornell: https://newcatalog.library.cornell.edu/browse?authq=NK9112%20.H76%202020&browse_type=virtual
-
-Stanford and NCSU are both Sirsi. Princeton has a different kind of browse display but it's got a helpful publication date info field so folks could disambiguate two editions. It could be a nice way to do our alt view.
-
-Stanford also includes a box on the page for an item with a nearby on shelf gallery result. We might not immediately integrate that but it's a thing to consider for the future. We could start by include a "nearby on shelf" link.
-
-Spoke with J.K. at Stanford, who shared the following:
-
-They create shelfkey and reverse shelfkey. Shelfkey is used to query forward and the reverse backward (using the terms component). So whatever the starting doc is, they take the shelfkey and query the terms component for the next N terms (and same w/ the reverse shelfkey). So they have N reverse shelfkeys from "before" the current document and N shelfkeys "after" the current document. They use those keys to query solr to return documents. However, this was developed several iterations of Solr ago so there might be a better built-in function than the "terms" one.
-
-Resources:
-- https://github.com/sul-dlss/searchworks_traject_indexer/pull/42
-- Indexer including shelfkeys: https://github.com/sul-dlss/searchworks_traject_indexer/blob/main/lib/traject/config/sirsi_config.rb 
-- Call # and shelfkey  parsing: https://github.com/sul-dlss/searchworks_traject_indexer/tree/main/lib/call_numbers and accompanying spec: https://github.com/sul-dlss/searchworks_traject_indexer/tree/main/spec/lib/call_numbers
-- https://github.com/sul-dlss/searchworks_traject_indexer/blob/main/spec/lib/traject/config/item_info_spec.rb 
-- examples from LC/Dewey/etc in solr docs: https://github.com/sul-dlss/searchworks_traject_indexer/tree/6ba6cbaf3453267a4a02dacdb368ac0c1542a158/spec/fixtures/files/solrmarc_example_docs 
-- https://github.com/sul-dlss/SearchWorks/search?q=shelfkeys
- 
+- Cornell: https://catalog.library.cornell.edu/browse?authq=NK9112%20.H76%202020&browse_type=virtual
