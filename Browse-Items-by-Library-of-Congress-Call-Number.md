@@ -143,8 +143,8 @@ Call number itself, title / author display field, location, publication info blo
 
 It would be nice to have a gallery browse option like at Stanford, where they embed a small gallery of surrounding titles at the bottom of records pages.
 
-- [https://searchworks.stanford.edu/view/5374885](sample record with gallery view at bottom)
-- [https://searchworks.stanford.edu/browse?start=12570385&view=gallery](sample gallery page)
+- [sample record with gallery view at bottom](https://searchworks.stanford.edu/view/5374885)
+- [sample gallery page](https://searchworks.stanford.edu/browse?start=12570385&view=gallery)
 
 ### Faceting
 
