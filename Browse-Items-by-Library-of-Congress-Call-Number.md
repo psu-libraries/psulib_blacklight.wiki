@@ -86,7 +86,7 @@ These require no additional processing to identify the base call number.
 | [Nutrient requirements of swing](https://catalog.libraries.psu.edu/catalog/285275) | SF396.5.N87 | SF396.5.N87 2012; SF396.5.N87 1953; SF396.5.N87 1959; SF396.5.N87 1964; SF396.5.N87 1968; SF396.5.N87 1973; SF396.5.N87 1979; SF396.5.N87 1988; SF396.5.N87 1998 | LC |
 | [Applied linguistics review](https://catalog.libraries.psu.edu/catalog/6514822) | P129.A67 | P129.A67 v.1 2010; P129.A67 v.2 2011 | LC |
 | [Ukraine 1:25 000 topographic map set](https://catalog.libraries.psu.edu/catalog/5622587) (this is an unsolved one because it's got location names) | G7101.C2 s25.V4 | G7101.C2 s25.V4 Bulganak; G7101.C2 s25.V4 Eltigen; G7101.C2 s25.V4 Kap Shelesnyj Rog; G7101.C2 s25.V4 Kap Takyl; G7101.C2 s25.V4 Kertsch; G7101.C2 s25.V4 Kossa Tschuschka; G7101.C2 s25.V4 Kutschugury; G7101.C2 s25.V4 Ljachowka; G7101.C2 s25.V4 Saporoshskaja; G7101.C2 s25.V4 Weselowka; G7101.C2 s25.V4 Wyschestebliewskaja | LC |
-| [Newsletter of the Jewish Right](https://catalog.libraries.psu.edu/catalog/2729497) | Microfilm D289 | Microfilm D289 reel.65; Microfilm D289 reel.165 | ASIS | 
+| [Common sense](https://catalog.libraries.psu.edu/catalog/2729339) | Microfilm D289 | Microfilm D289 reel.30; Microfilm D289 reel.31 | ASIS | 
 | [Middle and junior high core collection](https://catalog.libraries.psu.edu/catalog/5894269) | HZ1037.W765 (various editions and years and supplement are all stripped) | HZ1037.W765 13th.ed. 2018; Z1037.W765 12th.ed. 2016; Z1037.W765 11th.ed. 2014; Z1037.W765 10th.ed. 2012 suppl.; Z1037.W765 10th.ed. 2011 suppl.; Z1037.W765 10th.ed. 2010 suppl.; Z1037.W765 10th.ed. 2009 | LC |
 
 #### Records with multiple BASE call numbers
