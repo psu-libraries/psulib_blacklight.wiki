@@ -865,6 +865,8 @@ Label: Availability
 
 ## In Transit Info
 
+Note: this is an old request and still not something we do -- leaving it documented because it's documented and potentially of interest.
+
 We've had a request from some circulation workers that we show what "In Transit" actually means. Right now, we just have the field currentLocationID = "INTRANSIT" which has no real content they can use. Students ask things like where it's going and when. We have system type information in the following fields:
 
 | code | definition | sample value |
