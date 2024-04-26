@@ -34,4 +34,4 @@ Results ordering: alphabetical.
 
 - https://catalog.princeton.edu/browse/subjects?search_field=browse_subject&q=immigration
 - https://iucat.iu.edu/browse?utf8=%E2%9C%93&q=immigration&type=subject
-- https://newcatalog.library.cornell.edu/browse?authq=quilting&start=0&browse_type=Subject
+- https://catalog.library.cornell.edu/browse?authq=quilting&start=0&browse_type=Subject
