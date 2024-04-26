@@ -87,7 +87,7 @@ These require no additional processing to identify the base call number.
 | [Applied linguistics review](https://catalog.libraries.psu.edu/catalog/6514822) | P129.A67 | P129.A67 v.1 2010; P129.A67 v.2 2011 | LC |
 | [Ukraine 1:25 000 topographic map set](https://catalog.libraries.psu.edu/catalog/5622587) (this is an unsolved one because it's got location names) | G7101.C2 s25.V4 | G7101.C2 s25.V4 Bulganak; G7101.C2 s25.V4 Eltigen; G7101.C2 s25.V4 Kap Shelesnyj Rog; G7101.C2 s25.V4 Kap Takyl; G7101.C2 s25.V4 Kertsch; G7101.C2 s25.V4 Kossa Tschuschka; G7101.C2 s25.V4 Kutschugury; G7101.C2 s25.V4 Ljachowka; G7101.C2 s25.V4 Saporoshskaja; G7101.C2 s25.V4 Weselowka; G7101.C2 s25.V4 Wyschestebliewskaja | LC |
 | [Newsletter of the Jewish Right](https://catalog.libraries.psu.edu/catalog/2729497) | Microfilm D289 | Microfilm D289 reel.65; Microfilm D289 reel.165 | ASIS | 
-| [American economic journal. Economic policy](https://catalog.libraries.psu.edu/catalog/4670378) (note, it only has ONE base call number because we are excluding "Periodical" see below) | HD87.A515 | HD87.A515 v.3 no.1-2 2011; HD87.A515 v.3 no.3-4 2011; HD87.A515 v.4 no.1-2 2012; HD87.A515 v.4 no.3-4 2012; HD87.A515 v.5 no.1-2 2013; HD87.A515 v.5 no.3-4 2013; HD87.A515 v.6 no.1-2 2014; HD87.A515 v.6 no.3-4 2014; Periodical; Periodical | LC |
+| [Middle and junior high core collection](https://catalog.libraries.psu.edu/catalog/5894269) | HZ1037.W765 (various editions and years and supplement are all stripped) | HZ1037.W765 13th.ed. 2018; Z1037.W765 12th.ed. 2016; Z1037.W765 11th.ed. 2014; Z1037.W765 10th.ed. 2012 suppl.; Z1037.W765 10th.ed. 2011 suppl.; Z1037.W765 10th.ed. 2010 suppl.; Z1037.W765 10th.ed. 2009 | LC |
 
 #### Records with multiple BASE call numbers
 
