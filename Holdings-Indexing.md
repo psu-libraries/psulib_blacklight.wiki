@@ -1,5 +1,7 @@
 # Indexing Summary Holdings
 
+Currently handled by [a special processor](https://github.com/psu-libraries/psulib_traject/blob/main/lib/psulib_traject/processors/summary_holdings.rb) **2024-04**
+
 First, what are summary holdings? Summary holdings provide information "at a glance" regarding our journals, magazines, newspapers, and other periodicals. For example, if we have over 100 volumes, the summary holdings could provide you with the basic, helpful information: 1893-1922; 1931-1935; 1937-1992; Indexes to 1980-1990. --- which helps you know you won't find anything more recent than 1992 and there are some gaps.
 
 It might also explain what a call number like "Periodical" means -- e.g. that we have "Current issue" or "Current year only."
@@ -78,6 +80,72 @@ These are things we should be able to expect when parsing holdings:
 It is _unlikely_ that a unit will be just 852 and 867 or that it will contain repeating 867s or 868s, but we should not rule out these possibilities. Repetition is primarily based around any differentiation in the data, not length. Note: I don't have proof that 867 or 868 ever repeat within a unit, I just also don't have proof that they don't--we could analyze the data if that would be helpful, but since 866 can also repeat it makes about as much sense just to plan for three possibly-repeating fields.
 
 ## Sample Data
+
+### Edge Cases
+
+These edge cases were handled in 2023.
+
+#### 126670
+
+Location is same, but call # is different (Dewey vs. LC
+
+```json
+[
+  {
+    "UP-ANNEX": {
+      "ANNEX": [
+        {
+          "call_number": "TN823.P4 M3",
+          "summary": [
+            "1952, 1957, 1962"
+          ],
+          "supplement": [],
+          "index": []
+        },
+        {
+          "call_number": "338.272 An86m",
+          "summary": [
+            "1948, 1953, 1955, 1958, 1960"
+          ],
+          "supplement": [],
+          "index": []
+        }
+      ]
+    }
+  }
+]
+```
+
+#### 3865799
+
+Everything except |i ("Item part") repeats:
+
+```json
+[
+  {
+    "UP-MICRO": {
+      "MFILM-NML": [
+        {
+          "call_number": "AN302.B48 B48",
+          "summary": [
+            "Jan.1906-Apr.1906"
+          ],
+          "supplement": [],
+          "index": []
+        },
+        {
+          "call_number": "AN302.B48 D35",
+          "summary": [],
+          "supplement": [
+            "Bridge suppl. (Nov.16,1921)"
+          ],
+          "index": []
+        }
+      ]
+    }
+  }
+]
+```
 
 ### Structured Fields
 
@@ -389,7 +457,8 @@ These were the records originally used as structures. This is the current indexe
       ]
     }
   }
-]```
+]
+```
 
 #### 1994409
 
