@@ -7,7 +7,7 @@ In order to get Bound-With records, the parameter: `&includeBoundTogether=true` 
 
 ## Identifying Parent Items
 
-In Holdings and Availability for bound-withs, all we need to display is the parent record's holdings/availability. We should also display the parent's title, so that the patron can verify they've found the correct book on the shelf. This is an example of how a simple bound-with looks in the current cat: https://cat.libraries.psu.edu/uhtbin/cgisirsi/x/0/0/57/5/0?searchdata1=1006921%7BCKEY%7D&searchfield1=GENERAL%5ESUBJECT%5EGENERAL%5E%5E&user_id=WEBSERVER Below the availability item, it displays the text: `(Bound in: Decennial census data for selected health occupation : United States 1980 / G. Gloria Kapantais./Kapantais, Gloria Hollis. )`
+In Holdings and Availability for bound-withs, we display results from the availability response with the item they're tied to. Maryam has devised a special extract from Symphony to add parent record's title and catkey data in a way that means we can actually use it. During indexing, we create a bound with structured field. This is then used to generate a link to the parent item.
 
 All parent items will have the field `<linkedAsParent>true</linkedAsParent>` and all non-parent items will have `<linkedAsParent>false</linkedAsParent>`. The following is an example of the BoundwithLinkInfo response:
 
@@ -38,16 +38,6 @@ In some cases, the record will be _for_ the parent item. `1006984` is only a par
 
 -  If the `BoundwithLinkInfo/linkedTitle/titleID` is the same as `TitleInfo/titleID`, then that particular linkedTitle should be skipped. 
 -  If it is the only linkedTitle where linkedAsParent == true, then no more processing need be done. However, some may be both parents and children, e.g. `2679972`.
-
-### Retrieving the Parent's Item Info
-
-To get the parent's item info, example: https://cat.libraries.psu.edu:9443/symwsbc/rest/standard/lookupTitleInfo?clientID=BCPAC&itemID=000051903985&includeAvailabilityInfo=true&includeItemInfo=true
-
-Note that this call uses itemID and doesn't include bound togethers.
-
--  Find ItemInfo WHERE `BoundwithLinkInfo/itemID == TitleInfo/CallInfo/ItemInfo/itemID`
--  Retrieve values for: `itemTypeID`, `currentLocationID`
-
 ## Sample Data
 
 Hypothetical result for `1006921`:
