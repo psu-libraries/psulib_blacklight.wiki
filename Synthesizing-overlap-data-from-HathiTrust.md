@@ -1,4 +1,4 @@
-We are providing links for full text online digital copies of physical books in our collection that may not be checked out physically due to the COVID 19 pandemic through checking out digitally from HathiTrust. This document explains where the data comes from and how it is processed to create links to checkout a version of a digitized item.
+This documentation was created when we were getting monthly HathiTrust holdings overlap files. These allowed us to provide links allowing patrons to check out digitized HathiTrust copies of physical books in our collection that could not be checked out physically due to the COVID 19 lockdown. 
 
 Thanks to Chad Nelson from Temple University Libraries for posting [this article](https://chads.space/words/libraries/2020/04/27/temple-libraries-hathi-trust.html) on his process for this which we cribbed from heavily. Below are steps very similar to Chad's with a couple small changes:
 
