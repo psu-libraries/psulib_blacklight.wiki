@@ -10,7 +10,6 @@
     *  [Holdings and Availability for Bound-Withs](https://github.com/psu-libraries/psulib_blacklight/wiki/Holdings-and-Availability-for-Bound-Withs)
     *  [Holds and ILL](https://github.com/psu-libraries/psulib_blacklight/wiki/Placing-Holds)
       * [No Recalls Logic](https://github.com/psu-libraries/psulib_blacklight/wiki/No-Recalls-Logic)
-    *  [Temporary Hold Button](https://github.com/psu-libraries/psulib_blacklight/wiki/Temporary-Hold-Button)
     *  [Requesting Items with Aeon](https://github.com/psu-libraries/psulib_blacklight/wiki/Requesting-Items-with-Aeon)
     *  [Course Reserves](https://github.com/psu-libraries/psulib_blacklight/wiki/Course-Reserves)
     *  [Contextual Links / Continue Your Search In](https://github.com/psu-libraries/psulib_blacklight/wiki/Contextual-Links-and-Continue-Your-Search-In)
