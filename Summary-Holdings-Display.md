@@ -88,6 +88,8 @@ Annexed Material: Holdings Summary
 
 same location, dewey call #
 
+**126670**
+
 ```
 [library name and number of items]
 Annexed Material: Holdings Summary
@@ -97,7 +99,7 @@ Annexed Material: Holdings Summary
             1948, 1953, 1955, 1958, 1960
 ```
 
-subfield i variation
+**3865799** subfield i variation
 
 ```
 [library name and number of items]
