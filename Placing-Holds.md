@@ -41,21 +41,7 @@ If a record has multiple volumes (whether one or many copies), the hold placemen
 
 ## Missing, Lost, and Other UnHoldable Items
 
-Some items attached to a "holdable" record may not be put on hold. This may occur when copies are missing, when copies are in reference, when they're on course reserve, etc. If the record has multiple copies of a single volume, _this is not an issue_ if at least **one copy** is holdable. This should be something we can determine by checking holdable status at the TitleInfo level of the response.
-
-On items with multiple volumes and call numbers, we will need to check that at least one item of each call number is available before displaying the checkbox to put that item on hold. This should be determined by consulting the currentLocationID and homeLocationIDs:
-
-* If an item's homeLocationID and currentLocationID are [holdable locations](https://cat.libraries.psu.edu/uhtbin/Lists/locations), it should be displayed as a possible selection.
-* If neither or only one is a holdable location, it should not be displayed as a possible selection.
-* If a unique call number is in two locations, one of which is holdable and one of which is not is not, per logic above (e.g. one copy is in Reference at Berks and one is in General Stacks at Harrisburg), it should be allowed to be put on hold.
-
-Earlier drafts referenced currentLocationID, however the homeLocationID is also used to determine availability when placing holds. currentLocationID does contain important CHECKEDOUT statement, which is probably the most important thing we could use it for.
-
-## Putting a hold on available items
-
-If there are multiple call number records attached to a bib record, the user should have a chance to use check boxes to select which items they want to put on hold. Example catkey: c135532.
-
-If some items are checked out, see next section for behavior.
+The problem of holdable items which are missing or lost was solved by the ILL placement option.
 
 ## Active Holds/My Account
 
