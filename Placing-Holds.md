@@ -17,7 +17,16 @@ My Account hold placement against Symphony should allow the following:
 
 ## ILLiad Hold Placement
 
-In cases where all local copies are unavailable and the user is eligible for ILL, the "I Want It" button will take them to the ILL hold placement page in My Account which allows them to place an ILLiad Request. If a user does not have an ILLiad account, a new one will be created for them. ILLiad hold placement has the same allowances as Symphony hold placement (see above) along with the ability to opt out of an ILLiad request if desired. 
+In cases where all local copies are unavailable and the patron is eligible for ILL, the "I Want It" button will take them to the ILL hold placement page in My Account which allows them to place an ILLiad Request.
+
+### Determining ILLiad Hold Placement
+
+1. Is item `holdable:true`?
+2. Are all copies in locations in the `non_holdable` array OR in libraries that are in the `closed_libraries` array in [our libraries/locations list](https://github.com/psu-libraries/psulib_blacklight/blob/main/app/javascript/availability/libraries_locations.json)?
+3. Generate the ILL-based link for I Want It Button
+4. When patron clicks and authenticates, double-check that they're ILL-eligible, otherwise redirect them to the Symphony hold page.
+
+If a user does not have an ILLiad account, a new one will be created for them. ILLiad hold placement has the same allowances as Symphony hold placement (see above) along with a link letting them know they can put a hold on a local copy instead _if they're willing to wait_.
 
 ## Determining Single and Multiple Volumes
 
