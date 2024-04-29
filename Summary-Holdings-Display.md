@@ -10,12 +10,15 @@ These are displayed in our Availability structure. We did a decent amount of wor
 
 ### Contain 866: Main use case
 
+**1846251**
+
 ```
 [library name and number of items]
 Stored offsite. Ask at Special Collections, 104 Paterno: Holdings Summary
         v.12(1956/57)-v.40:1-7/8(1984)
 ```
 
+**762960**
 
 ```
 
@@ -26,6 +29,8 @@ Annexed Material: Holdings Summary
 
 ### Contain 867: Supplements
 
+**1681275**
+
 ```
 [library name and number of items]
 Rare Books & Manuscripts, 1st Floor Paterno: Holdings Summary
@@ -34,6 +39,7 @@ Rare Books & Manuscripts, 1st Floor Paterno: Holdings Summary
             Jan.1927
 ```
 
+**2065914**
 
 ```
 [library name and number of items]
@@ -43,6 +49,7 @@ Annexed Material: Holdings Summary
             Suppl.1974 buyers guide, Suppl.2000-2002, 2004-2006
 ```
 
+**15417373**
 
 ```
 [library name and number of items]
@@ -54,6 +61,8 @@ Annexed Material: Holdings Summary
 
 ### Contain 868: Index
 
+**821732**
+
 ```
 [library name and number of items]
 Annexed Material: Holdings Summary
@@ -62,7 +71,7 @@ Annexed Material: Holdings Summary
             v.1(1965)-v.20(1984); 1994-1996; v.33(1997)-v.36(2000)
 ```
 
-this one has EVERYTHING
+**189479** - has everything!
 
 ```
 [library name and number of items]
