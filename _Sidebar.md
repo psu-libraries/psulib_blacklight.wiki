@@ -14,6 +14,7 @@
     *  [Google Books and HathiTrust Integration](https://github.com/psu-libraries/psulib_blacklight/wiki/Google-Books-and-HathiTrust-Integration-Links)
     *  [Bento Integration](https://github.com/psu-libraries/psulib_blacklight/wiki/Blacklight-Search-in-Bento)
 *  Indexing and Display
+   *  [Sources of Catalog Data](https://github.com/psu-libraries/psulib_blacklight/wiki/Sources-of-Catalog-Data)
    *  [Display Fields](Blacklight-Catalog-Fields)
    *  [Title Fields](Title-Fields-Indexing-and-Display)
    *  [Author and Creator Fields](Author-Creator-Fields-Indexing-and-Display)
