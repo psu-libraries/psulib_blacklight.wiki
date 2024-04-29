@@ -13,9 +13,7 @@
     *  [Course Reserves](https://github.com/psu-libraries/psulib_blacklight/wiki/Course-Reserves)
     *  [Google Books and HathiTrust Integration](https://github.com/psu-libraries/psulib_blacklight/wiki/Google-Books-and-HathiTrust-Integration-Links)
     *  [Bento Integration](https://github.com/psu-libraries/psulib_blacklight/wiki/Blacklight-Search-in-Bento)
-    *  [Synthesizing overlap data from HathiTrust](https://github.com/psu-libraries/psulib_blacklight/wiki/Synthesizing-overlap-data-from-HathiTrust)
-*  [Indexing and Display](Indexing-and-Display)
-   *  [Sources of CAT data](Sources-of-Data-in-The-CAT)
+*  Indexing and Display
    *  [Display Fields](Blacklight-Catalog-Fields)
    *  [Title Fields](Title-Fields-Indexing-and-Display)
    *  [Author and Creator Fields](Author-Creator-Fields-Indexing-and-Display)
