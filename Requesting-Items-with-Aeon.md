@@ -1,17 +1,22 @@
 Some materials managed within Special Collections must be requested through Aeon, rather than through our current system. This is done at the item level for things like archival/manuscript collections and other materials which can only be used in the Special Collections Library's reading room.
 
-Instead of displaying "I want it," we should display links per item to request the material be held in the SCL reading room.
+Instead of displaying "I Want It" (these are not holdable:true, or if they are it's because there's an item in the record that's holdable and only that will be put on hold) we should display links per item to request the material be held in the SCL reading room.
 
-Example of materials which need to be requested through Aeon, the _Journal of Archival Organization_ catkey: c2347715
+Example of materials which need to be requested through Aeon:
+
+- https://catalog.libraries.psu.edu/catalog/2347715
+- https://catalog.libraries.psu.edu/catalog/7286903
+- https://catalog.libraries.psu.edu/catalog/8038640
 
 See the [holds and ILL page](https://github.com/psu-libraries/psulib_blacklight/wiki/Placing-Holds) for other ways to request material. 
 
 ## Request Archival Materials Using Aeon
 
-* If the item is in library `UP-SPECCOL`, add a link to "Request Material" to each item. (leave current location text too). e.g. https://cat.libraries.psu.edu/uhtbin/cgisirsi/x/0/0/57/5/0?searchdata1=22076422%7BCKEY%7D&searchfield1=GENERAL%5ESUBJECT%5EGENERAL%5E%5E&user_id=WEBSERVER 
-* If the item currentLocationID is `ARKTHESES` or `AH-X-TRANS`, keep current linking (note -- I don't know if these two have overlaps, it's possible there are no ARKTHESES or AH-X-TRANS in UP-SPECCOL?)
+* If the item is in library `UP-SPECCOL`, add a link to "Request Material" to each item. (leave current location text too)
+* If the item currentLocationID is `ARKTHESES` or `AH-X-TRANS`, these currently have scan request links AND Aeon links -- this may be something
 
 ### Aeon mappings for Archival Materials:
+
 - ReferenceNumber: catkey
 - ItemTitle: 245ab title
 - ItemAuthor: personal, corporate, or meeting author (1xx, not 7xx)
@@ -24,7 +29,7 @@ See the [holds and ILL page](https://github.com/psu-libraries/psulib_blacklight/
 - ItemInfo1: restrictions_access_note_ssm
 - Genre: See below
 - Value: See below
-- **(new)** SubLocation: 799a field if it exists, can be multivalued and joined with separator `; `. See `Rare Book sample` below.
+- SubLocation: 799a field if it exists, can be multivalued and joined with separator `; `. See `Rare Book sample` below. **new Spring 2024** - we are adding 857a if it begins with our ARK prefix `ark:/42409` in order to support new LIBSAFE links.
 
 Genre & Value logic:
 
