@@ -1,5 +1,7 @@
 # Displaying Summary Holdings
 
+See [Summary Holdings Indexing](https://github.com/psu-libraries/psulib_blacklight/wiki/Holdings-Indexing) for info about indexing summary holdings and examples.
+
 These are displayed in our Availability structure. We did a decent amount of work and testing to ensure that they are handled accessibly. Some relevant issues:
 
 - [Improving screen reader holdings display](https://github.com/psu-libraries/psulib_blacklight/issues/504#issuecomment-1092958145)
