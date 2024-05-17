@@ -1,6 +1,6 @@
 When a record does **not** have a link to access ONLINE materials, we will check to see whether there are scanned copies in HathiTrust or in Google Books. This link will only show on the record page, not on the search results page.
 
-Logic should be:
+Logic should be (note, waiting on this: https://github.com/psu-libraries/psulib_blacklight/issues/1298):
 
 * If an item is ONLINE then we don't display HathiTrust or Google Books links.
 * If we get a full copy from HathiTrust, generate link and don't link to Google Books
