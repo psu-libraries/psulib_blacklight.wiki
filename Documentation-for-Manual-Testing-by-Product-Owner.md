@@ -14,6 +14,18 @@ These should be interchangeably searchable. Titles to test, from when we were ha
 
 Test by searching for materials by language. One should be fine. You may find dual English/[language] materials and have to check other pages.
 
+## Search Weight Testing
+
+### Title
+
+Title search for `doomsday machine` - https://catalog.qa.k8s.libraries.psu.edu/?search_field=title&q=doomsday+machine
+
+* Top result should be: `The doomsday machine : confessions of a nuclear war planner / Daniel Ellsberg` because it's in the first part of the title and elsewhere in the record
+* Then: `The doomsday machine : the high price of nuclear energy, the world's most dangerous fuel / Martin Cohen and Andrew McKillop` because it's in the first part of the title and **not** elsewhere in the record
+* Then: `The big short : inside the doomsday machine / Michael Lewis` because it's in the second part of the title.
+
+### 
+
 ## Symphony vs. ILL Request Functions
 
 The "I Want It" button should appear if the overall resource is holdable: true (at least one item in a holdable location).
