@@ -24,7 +24,13 @@ Title search for `doomsday machine` - https://catalog.qa.k8s.libraries.psu.edu/?
 * Then: `The doomsday machine : the high price of nuclear energy, the world's most dangerous fuel / Martin Cohen and Andrew McKillop` because it's in the first part of the title and **not** elsewhere in the record
 * Then: `The big short : inside the doomsday machine / Michael Lewis` because it's in the second part of the title.
 
-### 
+### Combo fields
+
+Advanced search:
+
+author: Clemson AND publisher: Weinstein 
+
+should find: `'The Collegian incident' at the Pennsylvania State University, 1970-1971` catkey: 44284320
 
 ## Symphony vs. ILL Request Functions
 
