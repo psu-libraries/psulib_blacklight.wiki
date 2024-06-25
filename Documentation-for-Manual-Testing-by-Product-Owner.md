@@ -14,6 +14,10 @@ These should be interchangeably searchable. Titles to test, from when we were ha
 
 Test by searching for materials by language. One should be fine. You may find dual English/[language] materials and have to check other pages.
 
+## Publication Facet
+
+Try using publication facets.
+
 ## Search Weight Testing
 
 ### Title
