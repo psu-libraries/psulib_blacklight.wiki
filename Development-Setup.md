@@ -20,7 +20,7 @@ There are a number of different version managers you can use:
 
 ### Docker
 
-We use docker, by way of docker-compose, to manage dependencies such as Redis and Solr. You can even run the entire Rails app in its own container and eliminate the need for any local Ruby management and homebrew libraries; however, the performance it noticeably faster if you use your local machine for Ruby, Rails, and gems, while using docker for ancillary dependencies such as Solr and Redis.
+We use docker, by way of docker-compose, to manage dependencies such as Mariadb and Solr. You can even run the entire Rails app in its own container and eliminate the need for any local Ruby management and homebrew libraries; however, the performance it noticeably faster if you use your local machine for Ruby, Rails, and gems, while using docker for ancillary dependencies such as Solr and Redis.
 
 Docker can be installed different ways. The easiest is probably to just use Docker Desktop.
 See https://www.docker.com/products/docker-desktop
