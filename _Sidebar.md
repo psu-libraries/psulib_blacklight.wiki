@@ -59,6 +59,5 @@
    *  [Solr Notes](Solr-Notes)
    *  [Bookmarks](Bookmarks)
    *  [Linting with Niftany](Linting-with-Niftany)
-   *  [MySQL on development](MySQL-on-development)
 * Deployment Notes
    *  [Traject: Argo Workflows](https://github.com/psu-libraries/psulib_blacklight/wiki/Traject:-Argo-Workflows)
