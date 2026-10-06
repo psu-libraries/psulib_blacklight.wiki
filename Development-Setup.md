@@ -56,9 +56,9 @@ The bundler gem is usually installed when you install Ruby, but a `gem install b
 
 ### Start Dependencies
 
-If you want to use docker for Solr and Mysql:
+If you want to use docker for Solr and Mariadb:
 
-    docker-compose up --build solr mysql
+    docker-compose up --build solr db
 
 If you've already built them, the omit the `--build` flag
 
