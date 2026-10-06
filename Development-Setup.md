@@ -56,17 +56,17 @@ The bundler gem is usually installed when you install Ruby, but a `gem install b
 
 ### Start Dependencies
 
-If you want to use docker for Redis and Solr:
+If you want to use docker for Solr and Mysql:
 
-    docker-compose up --build redis solr
+    docker-compose up --build solr mysql
 
 If you've already built them, the omit the `--build` flag
 
-If you want to use Redis locally via homebrew, then just start solr
+To run everything (including the web container) in the background:
 
-    docker-compose up solr
+    docker-compose up -d
 
-Changes in the ports or hosts of these services is specified in `settings.yml` but all of them are set to their defaults and should not need changing.
+Changes in the ports or hosts of these services is specified in `settings.yml` or environment variables but all of them are set to their defaults in the docker-compose.yml and should not need changing.
 
 ## Setup and Testing                                                                                                                                                                                                                                                                                       
                                                                                                                                                               
