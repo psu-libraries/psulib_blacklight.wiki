@@ -58,7 +58,7 @@ The bundler gem is usually installed when you install Ruby, but a `gem install b
 
 If you want to use docker for Solr and Mariadb:
 
-    docker-compose up --build solr db
+    docker-compose up --build solr db web
 
 If you've already built them, the omit the `--build` flag
 
@@ -69,7 +69,13 @@ To run everything (including the web container) in the background:
 Changes in the ports or hosts of these services is specified in `settings.yml` or environment variables but all of them are set to their defaults in the docker-compose.yml and should not need changing.
 
 ## Setup and Testing                                                                                                                                                                                                                                                                                       
-                                                                                                                                                              
+
+To get inside the container, run:
+
+```bash
+docker compose exec web bash
+```
+
 Initialize the database and load the test data into Solr:
                                                                                                                                                                                                                                                                                          
     bundle exec rake db:create db:migrate
